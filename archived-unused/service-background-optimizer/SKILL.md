@@ -1,0 +1,20 @@
+---
+name: service-background-optimizer
+description: "Penyusunan profil Windows Services, penonaktifan service telemetri."
+---
+
+# 🛠️ Windows Service Optimization & Debloating
+
+Skill khusus ini membekali agen AI dengan panduan operasional mendalam untuk domain: **Windows Service Optimization & Debloating**.
+
+## 1. Lingkup Keahlian
+- **Fokus Utama:** Penyusunan profil Windows Services, penonaktifan service telemetri, dan isolasi resource gaming.
+- **Penggunaan:** Otomatis aktif saat pengguna meminta tugas teknis, troubleshooting, modding, atau optimasi terkait bidang ini.
+
+## 2. Praktik Terbaik & Panduan Eksekusi
+1. Selalu utamakan keselamatan data pengguna (buat backup sebelum eksekusi file kritis).
+2. Terapkan pendekatan langkah demi langkah (step-by-step verification).
+3. Gunakan command line non-interaktif agar tidak mengalami hanging pada terminal.
+
+---
+*Dikelola oleh DAFFA AI BRAIN Architecture.*
