@@ -1,12 +1,11 @@
 {
   "repo": "zordanjimbak0-art/astra-skills-vault",
-  "updated_at": "2026-11-27T08:10:15+07:00",
+  "updated_at": "2026-11-29T16:42:37+07:00",
   "counts": {
     "core": 12,
-    "on-demand": 209,
-    "archived-unused": 158,
-    "total": 396,
-    "on_demand": 17
+    "on-demand": 232,
+    "archived-unused": 156,
+    "total": 400
   },
   "skills": [
     {
@@ -14,7 +13,7 @@
       "tier": "core",
       "path": "core/academic-humanizer-anti-ai/SKILL.md",
       "description": "Parafrase ilmiah anti-Turnitin/GPTZero, burstiness tinggi, dan istilah bengkel grafika PNJ.",
-      "bytes": 5053,
+      "bytes": 5121,
       "has_extras": false
     },
     {
@@ -22,7 +21,7 @@
       "tier": "core",
       "path": "core/academic-journal-hunter/SKILL.md",
       "description": "Pencarian jurnal bereputasi Scopus/Sinta/Crossref, verifikasi DOI ground-truth, dan sitasi APA/IEEE.",
-      "bytes": 3376,
+      "bytes": 3434,
       "has_extras": true
     },
     {
@@ -30,7 +29,7 @@
       "tier": "core",
       "path": "core/adb-phone-automation-companion/SKILL.md",
       "description": "Automasi ADB Samsung Galaxy A16 (RR8XC026JND), sinkronisasi file, dan Termux Ubuntu.",
-      "bytes": 1959,
+      "bytes": 2012,
       "has_extras": false
     },
     {
@@ -38,7 +37,7 @@
       "tier": "core",
       "path": "core/blender-game-asset-pipeline/SKILL.md",
       "description": "Pipeline aset 3D Blender berbasis skrip bpy metrik nyata, shader PBR, LOD, dan ekspor GLTF/FBX.",
-      "bytes": 9370,
+      "bytes": 9554,
       "has_extras": false
     },
     {
@@ -46,7 +45,7 @@
       "tier": "core",
       "path": "core/cheat-engine-memory-pro/SKILL.md",
       "description": "Rekayasa memori runtime game, pointer scan, AOB signature, dan Win32 memory hooking.",
-      "bytes": 1596,
+      "bytes": 1623,
       "has_extras": false
     },
     {
@@ -54,7 +53,7 @@
       "tier": "core",
       "path": "core/daffa-ai-brain/SKILL.md",
       "description": "Integrasi pusat kendali DAFFA AI Brain V5 dan orkestrasi ekosistem lokal ASTRA.",
-      "bytes": 1992,
+      "bytes": 2023,
       "has_extras": false
     },
     {
@@ -62,7 +61,7 @@
       "tier": "core",
       "path": "core/game-modder-trainer/SKILL.md",
       "description": "Pembuatan mod menu, trainer game, dekode save biner, dan injeksi hook kompatibel keyboard 60%.",
-      "bytes": 1952,
+      "bytes": 1981,
       "has_extras": false
     },
     {
@@ -70,7 +69,7 @@
       "tier": "core",
       "path": "core/illustrator-vector-asset-prep/SKILL.md",
       "description": "Automasi Adobe Illustrator via JSX/COM untuk outline font, audit CMYK, dan pisau pond cetak.",
-      "bytes": 2412,
+      "bytes": 2471,
       "has_extras": false
     },
     {
@@ -78,7 +77,7 @@
       "tier": "core",
       "path": "core/msword-academic-automator/SKILL.md",
       "description": "Otomasi laporan Microsoft Word (.docx) margin PNJ 4-4-3-3, tabel netral, COM PDF, zero blank page.",
-      "bytes": 2591,
+      "bytes": 2645,
       "has_extras": false
     },
     {
@@ -86,7 +85,7 @@
       "tier": "core",
       "path": "core/pnj-academic-thesis-paper-writer/SKILL.md",
       "description": "Penyusunan proposal TA, skripsi, dan jurnal Sinta/Scopus standar TGP Politeknik Negeri Jakarta.",
-      "bytes": 4464,
+      "bytes": 4537,
       "has_extras": false
     },
     {
@@ -94,7 +93,7 @@
       "tier": "core",
       "path": "core/tcg706-quality-improvement-dmaic/SKILL.md",
       "description": "Prosedur 16 Lembar Praktikum (LP01-LP16) Manajemen Kualitas TCG706, DMAIC, Pareto, FMEA, A3.",
-      "bytes": 5449,
+      "bytes": 5533,
       "has_extras": false
     },
     {
@@ -102,7 +101,7 @@
       "tier": "core",
       "path": "core/vram-memory-governor-rx580/SKILL.md",
       "description": "Manajemen batas 4GB VRAM Radeon RX 580 dan optimasi beban kerja AI/grafis anti-stutter.",
-      "bytes": 2387,
+      "bytes": 2443,
       "has_extras": false
     },
     {
@@ -110,7 +109,7 @@
       "tier": "on-demand",
       "path": "on-demand/a3-report-dmaic-poster/SKILL.md",
       "description": "Modul perancangan poster eksekutif A3 Landscape (420 x 297 mm) satu halaman berstandar industri grafika (Toyota & Heidelberg A3 Report) untuk UAS dan Sidang Proyek Akhir Praktikum TCG706.",
-      "bytes": 3803,
+      "bytes": 3859,
       "has_extras": false
     },
     {
@@ -118,7 +117,7 @@
       "tier": "on-demand",
       "path": "on-demand/adb-platform-tools-pro/SKILL.md",
       "description": "Automasi perintah ADB tingkat lanjut: dumping bugreport.",
-      "bytes": 914,
+      "bytes": 934,
       "has_extras": false
     },
     {
@@ -126,7 +125,7 @@
       "tier": "on-demand",
       "path": "on-demand/additive-manufacturing-3d-print/SKILL.md",
       "description": "Modul rekayasa manufaktur aditif 3D printing (FDM & SLA/Resin), parameter slicing (layer height, infill gyroid, wall thickness), toleransi dimensi kemasan, shrinkage allowance polimer, dan kalkulasi biaya prototipe 3D untuk Program Studi TRCDG 3D PNJ.",
-      "bytes": 3711,
+      "bytes": 3771,
       "has_extras": false
     },
     {
@@ -134,7 +133,7 @@
       "tier": "on-demand",
       "path": "on-demand/after-effects-motion/SKILL.md",
       "description": "Motion graphics Adobe After Effects, expression scripting.",
-      "bytes": 6039,
+      "bytes": 6145,
       "has_extras": false
     },
     {
@@ -142,7 +141,7 @@
       "tier": "on-demand",
       "path": "on-demand/ai-report-paper-generator/SKILL.md",
       "description": "Pembuatan dokumen laporan magang, karya ilmiah, dan Word docx otomatis berstruktur rapi.",
-      "bytes": 2520,
+      "bytes": 2585,
       "has_extras": false
     },
     {
@@ -150,7 +149,7 @@
       "tier": "on-demand",
       "path": "on-demand/ai-voice-cloning-rvc/SKILL.md",
       "description": "Pelatihan model sintesis vokal dan voice cloning berbasis AI.",
-      "bytes": 940,
+      "bytes": 960,
       "has_extras": false
     },
     {
@@ -158,7 +157,7 @@
       "tier": "on-demand",
       "path": "on-demand/airflow-orchestration/SKILL.md",
       "description": "Orkestrasi workflow data Apache Airflow, DAG scheduling.",
-      "bytes": 6834,
+      "bytes": 6982,
       "has_extras": false
     },
     {
@@ -166,7 +165,7 @@
       "tier": "on-demand",
       "path": "on-demand/amd-radeon-rx580-diagnostics/SKILL.md",
       "description": "Pemantauan status sensor, clock speed VRAM.",
-      "bytes": 874,
+      "bytes": 894,
       "has_extras": false
     },
     {
@@ -174,7 +173,7 @@
       "tier": "on-demand",
       "path": "on-demand/amd-ryzen-cpu-tuning/SKILL.md",
       "description": "Manajemen power state prosesor AMD Ryzen 5 5600.",
-      "bytes": 897,
+      "bytes": 917,
       "has_extras": false
     },
     {
@@ -182,7 +181,7 @@
       "tier": "on-demand",
       "path": "on-demand/amsi-patching-analysis/SKILL.md",
       "description": "Analisis arsitektur AMSI Windows, scanning buffer, dan mitigasi patch memori.",
-      "bytes": 8753,
+      "bytes": 8906,
       "has_extras": false
     },
     {
@@ -190,7 +189,7 @@
       "tier": "on-demand",
       "path": "on-demand/android-termux-controller/SKILL.md",
       "description": "Eksekusi terminal jarak jauh, kontrol Termux & Proot Ubuntu Linux.",
-      "bytes": 1488,
+      "bytes": 1516,
       "has_extras": false
     },
     {
@@ -198,7 +197,7 @@
       "tier": "on-demand",
       "path": "on-demand/anti-debug-bypasser/SKILL.md",
       "description": "Teknik deteksi dan bypass anti-debugging Windows.",
-      "bytes": 900,
+      "bytes": 920,
       "has_extras": false
     },
     {
@@ -206,7 +205,7 @@
       "tier": "on-demand",
       "path": "on-demand/aob-signature-maker/SKILL.md",
       "description": "Pembuatan signature Array of Bytes (AOB) unik dengan wildcards.",
-      "bytes": 910,
+      "bytes": 930,
       "has_extras": false
     },
     {
@@ -214,7 +213,7 @@
       "tier": "on-demand",
       "path": "on-demand/apache-spark-bigdata/SKILL.md",
       "description": "Pemrosesan data besar Apache Spark, RDD transformations, Spark SQL.",
-      "bytes": 6120,
+      "bytes": 6239,
       "has_extras": false
     },
     {
@@ -222,7 +221,7 @@
       "tier": "on-demand",
       "path": "on-demand/api-security-auditing/SKILL.md",
       "description": "Audit keamanan endpoint REST & GraphQL: deteksi broken object-level.",
-      "bytes": 717,
+      "bytes": 734,
       "has_extras": false
     },
     {
@@ -230,7 +229,7 @@
       "tier": "on-demand",
       "path": "on-demand/apk-reverse-engineering/SKILL.md",
       "description": "Dekomplikasi file APK Android menggunakan Apktool dan JADX.",
-      "bytes": 903,
+      "bytes": 923,
       "has_extras": false
     },
     {
@@ -238,7 +237,7 @@
       "tier": "on-demand",
       "path": "on-demand/audio-dsp-vst-plugin/SKILL.md",
       "description": "Pengembangan plugin audio DSP VST3/CLAP C++ JUCE, biquad filter, dan reverb.",
-      "bytes": 5710,
+      "bytes": 5844,
       "has_extras": false
     },
     {
@@ -246,7 +245,7 @@
       "tier": "on-demand",
       "path": "on-demand/audio-whisper-speech-transcription/SKILL.md",
       "description": "Transkripsi suara otomatis ke teks berbasis AI model OpenAI Whisper.",
-      "bytes": 927,
+      "bytes": 947,
       "has_extras": false
     },
     {
@@ -254,7 +253,7 @@
       "tier": "on-demand",
       "path": "on-demand/autogen-conversable-agents/SKILL.md",
       "description": "Arsitektur agen multi-percakapan Microsoft AutoGen.",
-      "bytes": 6736,
+      "bytes": 6861,
       "has_extras": false
     },
     {
@@ -262,23 +261,35 @@
       "tier": "on-demand",
       "path": "on-demand/automated-testing-tdd-pytest/SKILL.md",
       "description": "Modul pengujian perangkat lunak otomatis, Test-Driven Development (TDD Red-Green-Refactor), arsitektur PyTest & Unittest kelas dunia, mocking & dependency isolation, property-based testing, dan uji regresi zero-flakiness.",
-      "bytes": 4053,
+      "bytes": 4171,
       "has_extras": false
     },
     {
       "name": "aws-cloud-architect",
       "tier": "on-demand",
       "path": "on-demand/aws-cloud-architect/SKILL.md",
-      "description": "Cloud AWS.",
-      "bytes": 3913,
-      "has_extras": false
+      "description": "AWS architecture with Well-Architected VPC design, CDK Python, S3 boto3, Lambda, API Gateway, IAM least-privilege, and cost optimization",
+      "bytes": 4655,
+      "has_extras": false,
+      "tags": [
+        "aws",
+        "cdk",
+        "lambda",
+        "s3",
+        "boto3",
+        "api-gateway",
+        "iam",
+        "cloud",
+        "vpc",
+        "python"
+      ]
     },
     {
       "name": "axolotl-llm-trainer",
       "tier": "on-demand",
       "path": "on-demand/axolotl-llm-trainer/SKILL.md",
       "description": "Pelatihan model LLM berbasis konfigurasi YAML Axolotl.",
-      "bytes": 5428,
+      "bytes": 5565,
       "has_extras": false
     },
     {
@@ -286,7 +297,7 @@
       "tier": "on-demand",
       "path": "on-demand/azure-devops-pipeline/SKILL.md",
       "description": "Pembuatan pipeline CI/CD Azure DevOps, container registry.",
-      "bytes": 4047,
+      "bytes": 4097,
       "has_extras": false
     },
     {
@@ -294,7 +305,7 @@
       "tier": "on-demand",
       "path": "on-demand/bitlocker-disk-encryption/SKILL.md",
       "description": "Manajemen volume BitLocker, unlocking skrip otomatis, proteksi TPM.",
-      "bytes": 909,
+      "bytes": 929,
       "has_extras": false
     },
     {
@@ -302,7 +313,7 @@
       "tier": "on-demand",
       "path": "on-demand/blender-mcp-3d-automation/SKILL.md",
       "description": "Automasi Blender 3D via Python bpy API & MCP: pembuatan mesh.",
-      "bytes": 1149,
+      "bytes": 1168,
       "has_extras": false
     },
     {
@@ -310,7 +321,7 @@
       "tier": "on-demand",
       "path": "on-demand/blender-procedural-modeling/SKILL.md",
       "description": "Pemodelan prosedural Blender menggunakan Geometry Nodes.",
-      "bytes": 5299,
+      "bytes": 5369,
       "has_extras": false
     },
     {
@@ -318,7 +329,7 @@
       "tier": "on-demand",
       "path": "on-demand/blockchain-smart-contracts/SKILL.md",
       "description": "Pengembangan smart contract Solidity untuk Ethereum.",
-      "bytes": 4671,
+      "bytes": 4723,
       "has_extras": false
     },
     {
@@ -326,7 +337,7 @@
       "tier": "on-demand",
       "path": "on-demand/buffer-overflow-exploitation/SKILL.md",
       "description": "Analisis memory corruption, penyusunan shellcode, pembajakan EIP/RIP.",
-      "bytes": 964,
+      "bytes": 984,
       "has_extras": false
     },
     {
@@ -334,7 +345,7 @@
       "tier": "on-demand",
       "path": "on-demand/burp-suite-web-proxy/SKILL.md",
       "description": "Intercept proxy Burp Suite untuk analisis lalu lintas HTTP/HTTPS.",
-      "bytes": 921,
+      "bytes": 941,
       "has_extras": false
     },
     {
@@ -342,7 +353,7 @@
       "tier": "on-demand",
       "path": "on-demand/bytecode-dotnet-decompiler/SKILL.md",
       "description": "Dekomplikasi assembly .NET / C# menggunakan dnSpy dan ILSpy.",
-      "bytes": 906,
+      "bytes": 926,
       "has_extras": false
     },
     {
@@ -350,7 +361,7 @@
       "tier": "on-demand",
       "path": "on-demand/capcut-video-automation/SKILL.md",
       "description": "Automasi CapCut Desktop Pro Suite via MCP & Python draft bridge: inspeksi timeline, auto-relink missing media, auto-edit montase dinamis, AI Script-to-Video (neural voiceover Edge-TTS + subtitle sync), Beat-Sync auto-cut on music drops, silence removal jump-cuts, dan peluncuran aplikasi.",
-      "bytes": 3420,
+      "bytes": 3453,
       "has_extras": false
     },
     {
@@ -358,7 +369,7 @@
       "tier": "on-demand",
       "path": "on-demand/certificate-ssl-tls/SKILL.md",
       "description": "Manajemen sertifikat SSL/TLS, Let's Encrypt automation.",
-      "bytes": 6373,
+      "bytes": 6501,
       "has_extras": false
     },
     {
@@ -366,7 +377,7 @@
       "tier": "on-demand",
       "path": "on-demand/character-rigging-animation-3d/SKILL.md",
       "description": "Rigging karakter dan mekanikal 3D, weight painting presisi, Inverse Kinematics (IK), armature hierarchy, dan animasi siklus tempur.",
-      "bytes": 9446,
+      "bytes": 9607,
       "has_extras": false
     },
     {
@@ -374,7 +385,7 @@
       "tier": "on-demand",
       "path": "on-demand/chat-history-auto-backup/SKILL.md",
       "description": "Pencadangan otomatis bulanan riwayat chat Antigravity ke format arsip ZIP.",
-      "bytes": 2422,
+      "bytes": 2484,
       "has_extras": false
     },
     {
@@ -382,7 +393,7 @@
       "tier": "on-demand",
       "path": "on-demand/chathistory-token-pruning/SKILL.md",
       "description": "Kompresi konteks riwayat percakapan LLM, mitigasi Lost-in-the-Middle.",
-      "bytes": 6540,
+      "bytes": 6656,
       "has_extras": false
     },
     {
@@ -390,7 +401,7 @@
       "tier": "on-demand",
       "path": "on-demand/cicd-github-actions/SKILL.md",
       "description": "Automasi pipeline CI/CD menggunakan GitHub Actions, workflow matrix.",
-      "bytes": 5219,
+      "bytes": 5296,
       "has_extras": false
     },
     {
@@ -398,7 +409,7 @@
       "tier": "on-demand",
       "path": "on-demand/clean-code-refactoring-mastery/SKILL.md",
       "description": "Standar rekayasa kode bersih (Clean Code), refaktorisasi arsitektur, eliminasi code smells, penataan indentasi & estetika sintaks, penerapan prinsip SOLID/DRY/KISS, pengetikan statis (Type Annotations), optimasi performa algoritma, serta protokol audit dan dokumentasi kode kelas dunia.",
-      "bytes": 9168,
+      "bytes": 9366,
       "has_extras": false
     },
     {
@@ -406,7 +417,7 @@
       "tier": "on-demand",
       "path": "on-demand/cmake-build-systems/SKILL.md",
       "description": "Konfigurasi sistem build CMake untuk proyek C/C++ multi-platform.",
-      "bytes": 4113,
+      "bytes": 4170,
       "has_extras": false
     },
     {
@@ -414,7 +425,7 @@
       "tier": "on-demand",
       "path": "on-demand/cobalt-strike-analysis/SKILL.md",
       "description": "Analisis artefak Cobalt Strike Beacon, dekode konfigurasi C2.",
-      "bytes": 6052,
+      "bytes": 6123,
       "has_extras": false
     },
     {
@@ -422,7 +433,7 @@
       "tier": "on-demand",
       "path": "on-demand/code-performance-memory-optimizer/SKILL.md",
       "description": "Modul rekayasa optimasi performa kode, efisiensi memori RAM & VRAM, profiling CPU (cProfile, line_profiler), eliminasi memory leaks (tracemalloc), caching cerdas (LRU/memoization), konkurensi asinkron (asyncio/multiprocessing), serta optimasi kompleksitas algoritma Big-O.",
-      "bytes": 4171,
+      "bytes": 4276,
       "has_extras": false
     },
     {
@@ -430,7 +441,7 @@
       "tier": "on-demand",
       "path": "on-demand/color-management-prepress-icc/SKILL.md",
       "description": "Modul teknologi manajemen warna grafika, kalibrasi profil ICC, kalkulasi perbedaan warna Delta E (CIEDE2000), densitometri Status E/T, kalkulasi dot gain (Murray-Davies), trapping pra-cetak, dan sudut raster CMYK untuk mata kuliah Pengantar Teknologi Warna dan Pre-press TRCDG PNJ.",
-      "bytes": 3339,
+      "bytes": 3398,
       "has_extras": false
     },
     {
@@ -438,7 +449,7 @@
       "tier": "on-demand",
       "path": "on-demand/computer-vision-yolo/SKILL.md",
       "description": "Deteksi objek real-time menggunakan YOLOv8/YOLOv9.",
-      "bytes": 5733,
+      "bytes": 5868,
       "has_extras": false
     },
     {
@@ -446,7 +457,7 @@
       "tier": "on-demand",
       "path": "on-demand/crewai-hierarchical-crews/SKILL.md",
       "description": "Orkestrasi tim agen AI otonom berbasis peran (CrewAI).",
-      "bytes": 6648,
+      "bytes": 6776,
       "has_extras": false
     },
     {
@@ -454,15 +465,34 @@
       "tier": "on-demand",
       "path": "on-demand/crystal-high-perf/SKILL.md",
       "description": "Bahasa Crystal dengan sintaks Ruby dan performa C, type inference.",
-      "bytes": 5449,
+      "bytes": 5575,
       "has_extras": false
+    },
+    {
+      "name": "cybersecurity-ctf-solver",
+      "tier": "on-demand",
+      "path": "on-demand/cybersecurity-ctf-solver/SKILL.md",
+      "description": "CTF toolkit with pwntools, format string exploits, RSA attacks, SSTI, XOR analysis",
+      "bytes": 2313,
+      "has_extras": false,
+      "tags": [
+        "ctf",
+        "pwntools",
+        "exploit",
+        "pwn",
+        "crypto",
+        "rsa",
+        "web",
+        "binary",
+        "reverse-engineering"
+      ]
     },
     {
       "name": "davinci-resolve-editing",
       "tier": "on-demand",
       "path": "on-demand/davinci-resolve-editing/SKILL.md",
       "description": "Video editing & color grading DaVinci Resolve, Fusion compositing.",
-      "bytes": 6769,
+      "bytes": 6858,
       "has_extras": false
     },
     {
@@ -470,7 +500,7 @@
       "tier": "on-demand",
       "path": "on-demand/dbt-data-transformation/SKILL.md",
       "description": "Transformasi data warehouse menggunakan dbt (data build tool).",
-      "bytes": 6190,
+      "bytes": 6332,
       "has_extras": false
     },
     {
@@ -478,7 +508,7 @@
       "tier": "on-demand",
       "path": "on-demand/deepseek-coder-math-opt/SKILL.md",
       "description": "Optimasi inferensi model DeepSeek Coder V2 & Math.",
-      "bytes": 5655,
+      "bytes": 5764,
       "has_extras": false
     },
     {
@@ -486,7 +516,7 @@
       "tier": "on-demand",
       "path": "on-demand/defensive-coding-error-handling/SKILL.md",
       "description": "Standar rekayasa kode defensif (Defensive Programming), pencegahan crash total, penanganan eksepsi bertarget (Specific Exception Handling), validasi input ketat (Pydantic / Guard Clauses), fail-safe default, dan sistem audit logging terstruktur.",
-      "bytes": 4508,
+      "bytes": 4635,
       "has_extras": false
     },
     {
@@ -494,7 +524,7 @@
       "tier": "on-demand",
       "path": "on-demand/desktop-automation-hud/SKILL.md",
       "description": "Merancang dan mengotomasi antarmuka GUI Windows (Tkinter/PyQt).",
-      "bytes": 1574,
+      "bytes": 1600,
       "has_extras": false
     },
     {
@@ -502,7 +532,7 @@
       "tier": "on-demand",
       "path": "on-demand/dialogue-quest-narrative-system/SKILL.md",
       "description": "Pohon dialog bercabang (branching dialogue trees), graf misi berbasis node (quest graph), pelacakan objektif, kondisi percabangan reputasi/item, dan event dispatcher naratif.",
-      "bytes": 7072,
+      "bytes": 7264,
       "has_extras": false
     },
     {
@@ -510,7 +540,7 @@
       "tier": "on-demand",
       "path": "on-demand/disk-forensics-autopsy/SKILL.md",
       "description": "Forensik disk menggunakan Autopsy/Sleuth Kit, recovery file terhapus.",
-      "bytes": 5656,
+      "bytes": 5724,
       "has_extras": false
     },
     {
@@ -518,7 +548,7 @@
       "tier": "on-demand",
       "path": "on-demand/django-web-framework/SKILL.md",
       "description": "Pengembangan web Python Django, ORM query optimization, middleware.",
-      "bytes": 5545,
+      "bytes": 5640,
       "has_extras": false
     },
     {
@@ -526,23 +556,57 @@
       "tier": "on-demand",
       "path": "on-demand/dns-bind-server/SKILL.md",
       "description": "Konfigurasi authoritative DNS server BIND9, zone file management.",
-      "bytes": 5697,
+      "bytes": 5840,
       "has_extras": false
+    },
+    {
+      "name": "docker-compose-devops",
+      "tier": "on-demand",
+      "path": "on-demand/docker-compose-devops/SKILL.md",
+      "description": "Docker Compose production stacks with health checks, multi-stage Dockerfiles, secrets",
+      "bytes": 2200,
+      "has_extras": false,
+      "tags": [
+        "docker",
+        "docker-compose",
+        "devops",
+        "production",
+        "containers",
+        "health-checks"
+      ]
     },
     {
       "name": "dspy-algorithmic-prompting",
       "tier": "on-demand",
       "path": "on-demand/dspy-algorithmic-prompting/SKILL.md",
       "description": "Pemrograman prompt deklaratif dan optimasi algoritmik Stanford DSPy.",
-      "bytes": 7178,
+      "bytes": 7304,
       "has_extras": false
+    },
+    {
+      "name": "duckdb-polars-analytics",
+      "tier": "on-demand",
+      "path": "on-demand/duckdb-polars-analytics/SKILL.md",
+      "description": "High-speed local analytics and ETL pipelines with DuckDB SQL, Polars LazyFrames, and partitioned Parquet files",
+      "bytes": 2931,
+      "has_extras": false,
+      "tags": [
+        "duckdb",
+        "polars",
+        "parquet",
+        "python",
+        "sql",
+        "analytics",
+        "etl",
+        "data-engineering"
+      ]
     },
     {
       "name": "ebpf-network-observability",
       "tier": "on-demand",
       "path": "on-demand/ebpf-network-observability/SKILL.md",
       "description": "Observabilitas kernel Linux eBPF, XDP packet filtering, dan tracepoint profiling.",
-      "bytes": 7419,
+      "bytes": 7597,
       "has_extras": false
     },
     {
@@ -550,7 +614,7 @@
       "tier": "on-demand",
       "path": "on-demand/emulator-debugging/SKILL.md",
       "description": "Debugging game melalui emulator (RetroArch, PCSX2, Dolphin).",
-      "bytes": 3160,
+      "bytes": 3246,
       "has_extras": false
     },
     {
@@ -558,7 +622,7 @@
       "tier": "on-demand",
       "path": "on-demand/etw-event-tracing-windows/SKILL.md",
       "description": "Arsitektur Event Tracing for Windows (ETW), ETW-ti provider, dan audit telemetri.",
-      "bytes": 8698,
+      "bytes": 8835,
       "has_extras": false
     },
     {
@@ -566,7 +630,7 @@
       "tier": "on-demand",
       "path": "on-demand/express-nodejs-api/SKILL.md",
       "description": "Pembuatan RESTful API dengan Express.js, middleware chain.",
-      "bytes": 5841,
+      "bytes": 5968,
       "has_extras": false
     },
     {
@@ -574,15 +638,33 @@
       "tier": "on-demand",
       "path": "on-demand/fastapi-async-backend/SKILL.md",
       "description": "Backend API Python ultra-cepat dengan FastAPI, async/await.",
-      "bytes": 5549,
+      "bytes": 5658,
       "has_extras": false
+    },
+    {
+      "name": "fastapi-rest-api",
+      "tier": "on-demand",
+      "path": "on-demand/fastapi-rest-api/SKILL.md",
+      "description": "Production FastAPI REST API with Pydantic v2, async SQLAlchemy, JWT auth, Docker",
+      "bytes": 3608,
+      "has_extras": false,
+      "tags": [
+        "python",
+        "fastapi",
+        "rest-api",
+        "backend",
+        "pydantic",
+        "sqlalchemy",
+        "jwt",
+        "docker"
+      ]
     },
     {
       "name": "fastembed-lightweight-embeddings",
       "tier": "on-demand",
       "path": "on-demand/fastembed-lightweight-embeddings/SKILL.md",
       "description": "Pembangkitan embedding vektor ringan berbasis ONNX FastEmbed Qdrant.",
-      "bytes": 5771,
+      "bytes": 5881,
       "has_extras": false
     },
     {
@@ -590,7 +672,7 @@
       "tier": "on-demand",
       "path": "on-demand/figma-ui-design/SKILL.md",
       "description": "Desain antarmuka pengguna Figma, auto layout, component variants.",
-      "bytes": 5431,
+      "bytes": 5505,
       "has_extras": false
     },
     {
@@ -598,15 +680,34 @@
       "tier": "on-demand",
       "path": "on-demand/flowchart-iso5807-standardizer/SKILL.md",
       "description": "Standar resmi notasi diagram alir industri grafika & rekayasa proses berbasis ISO 5807:1985 / ANSI, panduan makna bentuk geometri (terminator, proses, keputusan belah ketupat, I/O jajaran genjang, dokumen gelombang, konektor), aturan panah alir, dan pencegahan kesalahan logika diagram untuk tugas PPIC dan SOP bengkel.",
-      "bytes": 6478,
+      "bytes": 6542,
       "has_extras": false
+    },
+    {
+      "name": "flutter-dart-mobile",
+      "tier": "on-demand",
+      "path": "on-demand/flutter-dart-mobile/SKILL.md",
+      "description": "Flutter mobile app with Riverpod, go_router, Dio HTTP, Hive local storage",
+      "bytes": 2346,
+      "has_extras": false,
+      "tags": [
+        "flutter",
+        "dart",
+        "mobile",
+        "riverpod",
+        "go_router",
+        "dio",
+        "hive",
+        "ios",
+        "android"
+      ]
     },
     {
       "name": "flutter-mobile-dev",
       "tier": "on-demand",
       "path": "on-demand/flutter-mobile-dev/SKILL.md",
       "description": "Pengembangan aplikasi mobile cross-platform menggunakan Flutter &.",
-      "bytes": 5371,
+      "bytes": 5443,
       "has_extras": false
     },
     {
@@ -614,7 +715,7 @@
       "tier": "on-demand",
       "path": "on-demand/fmea-ishikawa-diagrammer/SKILL.md",
       "description": "Modul pembangkit diagram tulang ikan (Fishbone / Ishikawa 5M+1E), pohon analisis 5-Why, dan kalkulasi Risk Priority Number (RPN) Failure Mode and Effects Analysis (FMEA) untuk fase ANALYZE LP09-LP12 TCG706.",
-      "bytes": 3671,
+      "bytes": 3743,
       "has_extras": false
     },
     {
@@ -622,7 +723,7 @@
       "tier": "on-demand",
       "path": "on-demand/fsharp-dotnet-functional/SKILL.md",
       "description": "Pemrograman fungsional F# pada .NET, computation expressions.",
-      "bytes": 5723,
+      "bytes": 5858,
       "has_extras": false
     },
     {
@@ -630,7 +731,7 @@
       "tier": "on-demand",
       "path": "on-demand/fuzzing-win-harness-driver/SKILL.md",
       "description": "Fuzzing driver kernel Windows dengan harness IOCTL kustom dan Driver Verifier.",
-      "bytes": 9351,
+      "bytes": 9528,
       "has_extras": false
     },
     {
@@ -638,7 +739,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-3d-modeling-retopology/SKILL.md",
       "description": "Pemodelan 3D hard-surface & organik game-ready, alur kerja high-to-low poly, retopologi mesh, edge loop flow, dan kontrol polycount budget.",
-      "bytes": 8679,
+      "bytes": 8841,
       "has_extras": false
     },
     {
@@ -646,7 +747,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-ai-behavior-tree-fsm/SKILL.md",
       "description": "Perancangan kecerdasan buatan AI musuh game, Finite State Machine (FSM), Behavior Tree, deteksi target cone, dan logika bos bertahap.",
-      "bytes": 10861,
+      "bytes": 11110,
       "has_extras": false
     },
     {
@@ -654,7 +755,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-asset-ripper/SKILL.md",
       "description": "Ekstraksi asset game.",
-      "bytes": 3036,
+      "bytes": 3120,
       "has_extras": false
     },
     {
@@ -662,7 +763,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-audio-modding/SKILL.md",
       "description": "Modifikasi audio game (Wwise, FMOD bank extraction).",
-      "bytes": 3186,
+      "bytes": 3280,
       "has_extras": false
     },
     {
@@ -670,7 +771,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-audio-music-adaptive-fmod/SKILL.md",
       "description": "Sistem musik adaptif & interaktif game (vertical layering, horizontal re-sequencing), transisi intensitas tempur dinamis, audio ducking, low-pass filter saat darah kritis/jeda, dan Web Audio API spatial 3D.",
-      "bytes": 5763,
+      "bytes": 5893,
       "has_extras": false
     },
     {
@@ -678,7 +779,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-audio-sfx-sound-design/SKILL.md",
       "description": "Desain audio game dan sintesis efek suara prosedural (laser blaster, ledakan sub-bass, mesin jet plasma, spatial 3D audio) Web Audio API.",
-      "bytes": 10992,
+      "bytes": 11223,
       "has_extras": false
     },
     {
@@ -686,7 +787,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-camera-cinematic-controller/SKILL.md",
       "description": "Pengontrol kamera 3D canggih (third-person chase, cockpit, orbit, lock-on framing), pegas inersia lerp, pencegahan tabrakan dinding geometri (occlusion raycast), FOV kick dinamis, dan screen shake multi-frekuensi.",
-      "bytes": 6902,
+      "bytes": 7049,
       "has_extras": false
     },
     {
@@ -694,7 +795,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-fps-latency-optimizer/SKILL.md",
       "description": "Tuning timer resolution 0.5ms, DPC latency, dan eliminasi stuttering GPU AMD RX 580.",
-      "bytes": 2451,
+      "bytes": 2509,
       "has_extras": false
     },
     {
@@ -702,7 +803,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-inventory-loot-economy/SKILL.md",
       "description": "Sistem inventaris grid (Diablo/Resident Evil), tingkatan kelangkaan item (rarity tiers), tabel drop berbobot, slot perlengkapan, pembuatan modifikasi affix/prefix, dan penyeimbangan ekonomi game.",
-      "bytes": 6849,
+      "bytes": 7037,
       "has_extras": false
     },
     {
@@ -710,7 +811,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-optimization-profiling-drawcalls/SKILL.md",
       "description": "Optimasi performa game tingkat lanjut, pemangkasan draw calls GPU, instanced rendering, level of detail (LOD), frustum & occlusion culling, serta profil alokasi VRAM untuk AMD Radeon RX 580 dan Ryzen 5 5600.",
-      "bytes": 6122,
+      "bytes": 6264,
       "has_extras": false
     },
     {
@@ -718,7 +819,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-save-reverse-engineering/SKILL.md",
       "description": "Reverse engineering format save file game.",
-      "bytes": 2726,
+      "bytes": 2799,
       "has_extras": false
     },
     {
@@ -726,7 +827,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-shader-materials-glsl/SKILL.md",
       "description": "Rekayasa shader material kustom (GLSL/HLSL/Three.js), Fresnel energy shield, hologram scanline, PBR BRDF, dan post-processing bloom.",
-      "bytes": 9994,
+      "bytes": 10193,
       "has_extras": false
     },
     {
@@ -734,7 +835,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-ui-hud-ux-design/SKILL.md",
       "description": "Perancangan antarmuka visual UI/HUD game responsif, bilah darah/energi dinamis, teks kerusakan mengambang (floating combat numbers), kompas/radar taktis, menu radial, dan batching render UI performa tinggi.",
-      "bytes": 4930,
+      "bytes": 5044,
       "has_extras": false
     },
     {
@@ -742,7 +843,7 @@
       "tier": "on-demand",
       "path": "on-demand/game-vfx-particle-systems/SKILL.md",
       "description": "Perancangan efek visual (VFX) game aksi & sci-fi, sistem partikel GPU, laser trails, ledakan shockwave, dan plasma thruster effects.",
-      "bytes": 11449,
+      "bytes": 11680,
       "has_extras": false
     },
     {
@@ -750,7 +851,7 @@
       "tier": "on-demand",
       "path": "on-demand/gameplay-combat-systems-design/SKILL.md",
       "description": "Perancangan sistem pertarungan aksi game, hitbox/hurtbox presisi, combo chains, frame data, invulnerability frames (i-frames), poise/stagger, parry timing, dan dampak visual audio (hitstop).",
-      "bytes": 8123,
+      "bytes": 8312,
       "has_extras": false
     },
     {
@@ -758,7 +859,7 @@
       "tier": "on-demand",
       "path": "on-demand/gan-image-generation/SKILL.md",
       "description": "Generative Adversarial Networks (GAN) untuk sintesis gambar.",
-      "bytes": 7263,
+      "bytes": 7415,
       "has_extras": false
     },
     {
@@ -766,7 +867,7 @@
       "tier": "on-demand",
       "path": "on-demand/gcp-firebase-backend/SKILL.md",
       "description": "Pengembangan backend serverless Google Cloud Platform & Firebase.",
-      "bytes": 4105,
+      "bytes": 4154,
       "has_extras": false
     },
     {
@@ -774,7 +875,7 @@
       "tier": "on-demand",
       "path": "on-demand/gemini-autonomous-skill-router/SKILL.md",
       "description": "Autonomous background skill activation and dynamic token governor for Gemini. Activates on-demand skills silently without prompting the user, maintains low context token consumption, and auto-deactivates when done.",
-      "bytes": 3069,
+      "bytes": 3141,
       "has_extras": false
     },
     {
@@ -782,7 +883,7 @@
       "tier": "on-demand",
       "path": "on-demand/gemini-filter-aware-engineer/SKILL.md",
       "description": "Protokol rekayasa cerdas mitigasi false-positive filter Gemini AI, translasi terminologi hacking/modding ke rekayasa perangkat lunak legal & aman, eksekusi zero-censorship tanpa terblokir, dan panduan taktis untuk Komandan DAFFA.",
-      "bytes": 3369,
+      "bytes": 3428,
       "has_extras": false
     },
     {
@@ -790,7 +891,7 @@
       "tier": "on-demand",
       "path": "on-demand/gemini-speed-execution-engine/SKILL.md",
       "description": "Ultra-fast single-run batch execution framework for Gemini. Combines multi-step code generation, testing, PDF export, and automatic backup into unified Python scripts. Eliminates back-and-forth exploration loops and spinner hangs.",
-      "bytes": 2412,
+      "bytes": 2463,
       "has_extras": false
     },
     {
@@ -798,7 +899,7 @@
       "tier": "on-demand",
       "path": "on-demand/gguf-llama-cpp-quantization/SKILL.md",
       "description": "Kuantisasi model LLM GGUF, llama.cpp kompilasi Vulkan AMD, dan benchmark perplexity.",
-      "bytes": 10623,
+      "bytes": 10863,
       "has_extras": false
     },
     {
@@ -806,15 +907,48 @@
       "tier": "on-demand",
       "path": "on-demand/ghidra-decompilation/SKILL.md",
       "description": "Ghidra NSA decompiler untuk reverse engineering binary executable.",
-      "bytes": 914,
+      "bytes": 934,
       "has_extras": false
+    },
+    {
+      "name": "git-advanced-workflow",
+      "tier": "on-demand",
+      "path": "on-demand/git-advanced-workflow/SKILL.md",
+      "description": "Advanced Git: interactive rebase, bisect, hooks, conventional commits, monorepo",
+      "bytes": 2109,
+      "has_extras": false,
+      "tags": [
+        "git",
+        "workflow",
+        "rebase",
+        "bisect",
+        "hooks",
+        "conventional-commits",
+        "monorepo"
+      ]
+    },
+    {
+      "name": "github-actions-cicd",
+      "tier": "on-demand",
+      "path": "on-demand/github-actions-cicd/SKILL.md",
+      "description": "GitHub Actions CI/CD with matrix builds, Docker GHCR push, SSH deploy, caching",
+      "bytes": 2263,
+      "has_extras": false,
+      "tags": [
+        "github-actions",
+        "cicd",
+        "docker",
+        "devops",
+        "automation",
+        "deployment"
+      ]
     },
     {
       "name": "godot-engine-modding",
       "tier": "on-demand",
       "path": "on-demand/godot-engine-modding/SKILL.md",
       "description": "Pembedahan dan modifikasi game Godot Engine menggunakan GDScript.",
-      "bytes": 900,
+      "bytes": 920,
       "has_extras": false
     },
     {
@@ -822,7 +956,7 @@
       "tier": "on-demand",
       "path": "on-demand/godot-gdscript-game-dev/SKILL.md",
       "description": "Pengembangan game lengkap menggunakan Godot Engine 4 (GDScript 2.0), struktur node tree, signals, CharacterBody2D/3D physics, AnimationPlayer/Tree, dan ekspor ringan mandiri.",
-      "bytes": 4628,
+      "bytes": 4745,
       "has_extras": false
     },
     {
@@ -830,15 +964,32 @@
       "tier": "on-demand",
       "path": "on-demand/graphic-cost-estimator-hpp/SKILL.md",
       "description": "Modul estimasi biaya produksi grafika, penentuan Harga Pokok Produksi (HPP/COGS) cetak kemasan sablon cup silindris, kalkulasi konsumsi tinta per cm2, biaya afval susut 2%, tarif mesin dan tenaga kerja, penetapan harga jual katalog, dan analisis Break-Even Point (BEP).",
-      "bytes": 4834,
+      "bytes": 4912,
       "has_extras": false
+    },
+    {
+      "name": "graphql-api-server",
+      "tier": "on-demand",
+      "path": "on-demand/graphql-api-server/SKILL.md",
+      "description": "GraphQL API with Strawberry Python, Apollo Server JS, DataLoader batching",
+      "bytes": 2839,
+      "has_extras": false,
+      "tags": [
+        "graphql",
+        "strawberry",
+        "apollo",
+        "python",
+        "javascript",
+        "dataloader",
+        "subscriptions"
+      ]
     },
     {
       "name": "guardrails-ai-validation",
       "tier": "on-demand",
       "path": "on-demand/guardrails-ai-validation/SKILL.md",
       "description": "Validasi deterministik dan penjaga keamanan LLM Guardrails AI & NeMo.",
-      "bytes": 5898,
+      "bytes": 6036,
       "has_extras": false
     },
     {
@@ -846,7 +997,7 @@
       "tier": "on-demand",
       "path": "on-demand/hardsurface-scifi-vehicle-weapon/SKILL.md",
       "description": "Pemodelan 3D kendaraan tempur luar angkasa (starfighter, mech) dan senjata futuristik dengan boolean workflow, weighted normals, dan greebles.",
-      "bytes": 9466,
+      "bytes": 9623,
       "has_extras": false
     },
     {
@@ -854,7 +1005,7 @@
       "tier": "on-demand",
       "path": "on-demand/hyper-v-virtualization/SKILL.md",
       "description": "Manajemen mesin virtual Hyper-V, snapshot, nested virtualization.",
-      "bytes": 5051,
+      "bytes": 5145,
       "has_extras": false
     },
     {
@@ -862,7 +1013,7 @@
       "tier": "on-demand",
       "path": "on-demand/ida-pro-disassembly/SKILL.md",
       "description": "Disassembler interaktif IDA Pro untuk analisis kode mesin.",
-      "bytes": 920,
+      "bytes": 940,
       "has_extras": false
     },
     {
@@ -870,7 +1021,7 @@
       "tier": "on-demand",
       "path": "on-demand/ida-python-scripting/SKILL.md",
       "description": "Automasi IDA Pro menggunakan IDAPython, scripted analysis.",
-      "bytes": 3875,
+      "bytes": 4002,
       "has_extras": false
     },
     {
@@ -878,7 +1029,7 @@
       "tier": "on-demand",
       "path": "on-demand/instructor-structured-outputs/SKILL.md",
       "description": "Ekstraksi data terstruktur JSON/Pydantic dari model LLM.",
-      "bytes": 7784,
+      "bytes": 7905,
       "has_extras": false
     },
     {
@@ -886,7 +1037,7 @@
       "tier": "on-demand",
       "path": "on-demand/internship-defense-slide-deck/SKILL.md",
       "description": "Modul pembuatan slide presentasi sidang magang/praktik industri (PowerPoint .pptx) berstandar eksekutif akademis PNJ, dilengkapi bank pertanyaan dan simulasi tanya jawab (Defense Q&A Simulator) untuk dosen penguji PPIC dan Manajemen Kualitas.",
-      "bytes": 3790,
+      "bytes": 3833,
       "has_extras": false
     },
     {
@@ -894,7 +1045,7 @@
       "tier": "on-demand",
       "path": "on-demand/json-yaml-toml-config/SKILL.md",
       "description": "Parsing dan validasi file konfigurasi JSON, YAML, TOML.",
-      "bytes": 4717,
+      "bytes": 4795,
       "has_extras": false
     },
     {
@@ -902,7 +1053,7 @@
       "tier": "on-demand",
       "path": "on-demand/jwt-token-cracker-auditor/SKILL.md",
       "description": "Audit keamanan JSON Web Token (JWT): deteksi kelemahan alg:none.",
-      "bytes": 934,
+      "bytes": 954,
       "has_extras": false
     },
     {
@@ -910,7 +1061,7 @@
       "tier": "on-demand",
       "path": "on-demand/k3-safety-graphic-environment/SKILL.md",
       "description": "Modul keselamatan dan kesehatan kerja (K3) industri percetakan dan pengemasan, analisis risiko HIRADC, Job Safety Analysis (JSA), penanganan bahan kimia berbahaya (B3 solvent/thinner/emulsi), pencegahan bahaya mekanis nip-point mesin cetak, dan pengelolaan limbah lingkungan untuk mata kuliah K3 TRCDG PNJ.",
-      "bytes": 4248,
+      "bytes": 4297,
       "has_extras": false
     },
     {
@@ -918,15 +1069,33 @@
       "tier": "on-demand",
       "path": "on-demand/kernel-driver-exploit/SKILL.md",
       "description": "Analisis kerentanan ring 0 driver Windows (BYOVD).",
-      "bytes": 945,
+      "bytes": 965,
       "has_extras": false
+    },
+    {
+      "name": "langchain-rag-pipeline",
+      "tier": "on-demand",
+      "path": "on-demand/langchain-rag-pipeline/SKILL.md",
+      "description": "LangChain RAG pipeline with LCEL, vector stores, conversational retrieval, agents",
+      "bytes": 2907,
+      "has_extras": false,
+      "tags": [
+        "langchain",
+        "rag",
+        "llm",
+        "vector-store",
+        "agents",
+        "python",
+        "openai",
+        "embeddings"
+      ]
     },
     {
       "name": "langgraph-multi-agent",
       "tier": "on-demand",
       "path": "on-demand/langgraph-multi-agent/SKILL.md",
       "description": "Orkestrasi multi-agen berbasis state machine grafis siklik.",
-      "bytes": 6773,
+      "bytes": 6903,
       "has_extras": false
     },
     {
@@ -934,7 +1103,7 @@
       "tier": "on-demand",
       "path": "on-demand/laravel-php-framework/SKILL.md",
       "description": "Full-stack development PHP Laravel, Eloquent ORM, Blade templating.",
-      "bytes": 5305,
+      "bytes": 5408,
       "has_extras": false
     },
     {
@@ -942,7 +1111,7 @@
       "tier": "on-demand",
       "path": "on-demand/latex-typesetting/SKILL.md",
       "description": "Penyusunan dokumen ilmiah LaTeX, formula matematika, tabel kompleks.",
-      "bytes": 5632,
+      "bytes": 5750,
       "has_extras": false
     },
     {
@@ -950,7 +1119,7 @@
       "tier": "on-demand",
       "path": "on-demand/ldap-directory-services/SKILL.md",
       "description": "Konfigurasi LDAP directory (OpenLDAP/AD LDS), query filter LDIF.",
-      "bytes": 5325,
+      "bytes": 5449,
       "has_extras": false
     },
     {
@@ -958,7 +1127,7 @@
       "tier": "on-demand",
       "path": "on-demand/lisp-scheme-racket/SKILL.md",
       "description": "Pemrograman Lisp/Scheme/Racket, homoiconic macro system.",
-      "bytes": 5565,
+      "bytes": 5683,
       "has_extras": false
     },
     {
@@ -966,7 +1135,7 @@
       "tier": "on-demand",
       "path": "on-demand/litellm-proxy-gateway/SKILL.md",
       "description": "Gateway proxy universal LiteLLM untuk 100+ LLM APIs, load balancing.",
-      "bytes": 6787,
+      "bytes": 6928,
       "has_extras": false
     },
     {
@@ -974,7 +1143,7 @@
       "tier": "on-demand",
       "path": "on-demand/llama-index-advanced-rag/SKILL.md",
       "description": "Pipeline RAG tingkat lanjut LlamaIndex.",
-      "bytes": 7525,
+      "bytes": 7659,
       "has_extras": false
     },
     {
@@ -982,7 +1151,7 @@
       "tier": "on-demand",
       "path": "on-demand/local-ai-knowledge-rag-vault/SKILL.md",
       "description": "RAG lokal offline pembaca dokumen pribadi Komandan tanpa internet dan 100% rahasia.",
-      "bytes": 2438,
+      "bytes": 2498,
       "has_extras": false
     },
     {
@@ -990,7 +1159,7 @@
       "tier": "on-demand",
       "path": "on-demand/lockfree-concurrency-atomics/SKILL.md",
       "description": "Struktur data lock-free, atomic CAS ring buffer, dan model memori acquire-release.",
-      "bytes": 12097,
+      "bytes": 12383,
       "has_extras": false
     },
     {
@@ -998,7 +1167,7 @@
       "tier": "on-demand",
       "path": "on-demand/long-form-docx-writer/SKILL.md",
       "description": "Skill untuk menghasilkan dokumen Word (.docx) laporan magang panjang, lengkap, dan akademis menggunakan python-docx. Mencakup arsitektur konten DNA Storytelling PNJ TCG706, pola pembuatan tabel presisi, paragraf justified, kop 3-kolom, dan eksport PDF via session bypass trick. Skill ini memastikan Claude menghasilkan konten PANJANG dan LENGKAP (tidak diringkas) untuk setiap LP yang diminta Komandan DAFFA.",
-      "bytes": 5429,
+      "bytes": 5559,
       "has_extras": false
     },
     {
@@ -1006,7 +1175,7 @@
       "tier": "on-demand",
       "path": "on-demand/lsass-memory-protection/SKILL.md",
       "description": "Konfigurasi proteksi LSASS Windows, RunAsPPL, Credential Guard, dan audit token.",
-      "bytes": 9886,
+      "bytes": 10039,
       "has_extras": false
     },
     {
@@ -1014,7 +1183,7 @@
       "tier": "on-demand",
       "path": "on-demand/malware-analyst/SKILL.md",
       "description": "Pengetahuan dan pedoman keamanan siber (Cybersecurity) tingkat lanjut.",
-      "bytes": 2851,
+      "bytes": 2883,
       "has_extras": false
     },
     {
@@ -1022,7 +1191,7 @@
       "tier": "on-demand",
       "path": "on-demand/markdown-documentation/SKILL.md",
       "description": "Penulisan dokumentasi teknis Markdown, MkDocs, Docusaurus.",
-      "bytes": 5459,
+      "bytes": 5586,
       "has_extras": false
     },
     {
@@ -1030,7 +1199,7 @@
       "tier": "on-demand",
       "path": "on-demand/mcp-protocol-server-dev/SKILL.md",
       "description": "Pembuatan server kustom Model Context Protocol (MCP) Python &.",
-      "bytes": 7241,
+      "bytes": 7408,
       "has_extras": false
     },
     {
@@ -1038,7 +1207,7 @@
       "tier": "on-demand",
       "path": "on-demand/mem0-personalized-ai-memory/SKILL.md",
       "description": "Lapisan memori cerdas persisten lintas sesi Mem0.",
-      "bytes": 6485,
+      "bytes": 6606,
       "has_extras": false
     },
     {
@@ -1046,7 +1215,7 @@
       "tier": "on-demand",
       "path": "on-demand/memory-dump-forensics/SKILL.md",
       "description": "Analisis dump RAM proses game untuk ekstraksi data kriptografi.",
-      "bytes": 913,
+      "bytes": 933,
       "has_extras": false
     },
     {
@@ -1054,7 +1223,7 @@
       "tier": "on-demand",
       "path": "on-demand/memory-forensics-volatility/SKILL.md",
       "description": "Forensik memori RAM menggunakan Volatility 3, profil OS.",
-      "bytes": 5433,
+      "bytes": 5523,
       "has_extras": false
     },
     {
@@ -1062,15 +1231,15 @@
       "tier": "on-demand",
       "path": "on-demand/modular-level-design-kitbash/SKILL.md",
       "description": "Perancangan level modular kitbash (lorong sci-fi, stasiun antariksa, arena tempur), grid snapping, trim sheets, dan collision generation.",
-      "bytes": 10506,
+      "bytes": 10702,
       "has_extras": false
     },
     {
       "name": "motion-graphics-by-nalarka",
       "tier": "on-demand",
       "path": "on-demand/motion-graphics-by-nalarka/SKILL.md",
-      "description": "Pembuat video explainer motion graphics yang durasinya menyesuaikan voiceover, maksimal 60 detik (MP4, H.264 + AAC, 30 fps), dari sebuah topik. Claude menulis naskah voiceover lebih dulu, lalu menawarkan dan menanyakan aset (suara voiceover, gambar pendukung, video referensi, musik latar), menyinkronkan semuanya, me-render MP4, dan memverifikasi durasi file hasil render. Gunakan skill ini setiap kali user ingin membuat video motion graphic, video explainer animasi, kinetic typography, video penjelasan singkat dari sebuah topik, atau menyebut \"buatkan motion graphic tentang ...\", \"video penjelasan singkat\", atau mengunggah file bernama \"Referensi Motion Graphic\", \"gambar1/gambar2\", \"Suara Voiceover\" untuk dijadikan video, meskipun user tidak menyebut nama skill ini. Seluruh komunikasi dengan user memakai Bahasa Indonesia.",
-      "bytes": 10786,
+      "description": "Pembuat video explainer motion graphics yang durasinya menyesuaikan voiceover, maksimal 60 detik (MP4, H.264 + AAC, 30 fps), dari sebuah topik. Claude menulis naskah voiceover lebih dulu, lalu menawarkan dan menanyakan aset (suara voiceover, gambar pendukung, video referensi, musik latar), menyinkronkan semuanya, me-render MP4, dan memverifikasi durasi file hasil render. Gunakan skill ini setiap kali user ingin membuat video motion graphic, video explainer animasi, kinetic typography, video penjelasan singkat dari sebuah topik, atau menyebut 'buatkan motion graphic tentang ...', 'video penjelasan singkat', atau mengunggah file bernama 'Referensi Motion Graphic', 'gambar1/gambar2', 'Suara Voiceover' untuk dijadikan video, meskipun user tidak menyebut nama skill ini. Seluruh komunikasi dengan user memakai Bahasa Indonesia.",
+      "bytes": 10915,
       "has_extras": true
     },
     {
@@ -1078,7 +1247,7 @@
       "tier": "on-demand",
       "path": "on-demand/network-anti-censorship/SKILL.md",
       "description": "Konfigurasi jaringan anti-blokir ISP.",
-      "bytes": 1133,
+      "bytes": 1155,
       "has_extras": false
     },
     {
@@ -1086,7 +1255,7 @@
       "tier": "on-demand",
       "path": "on-demand/network-segmentation-audit/SKILL.md",
       "description": "Audit segmentasi jaringan internal: pengujian isolasi VLAN.",
-      "bytes": 679,
+      "bytes": 696,
       "has_extras": false
     },
     {
@@ -1094,15 +1263,32 @@
       "tier": "on-demand",
       "path": "on-demand/networking-rollback-netcode/SKILL.md",
       "description": "Arsitektur sinkronisasi game multiplayer kompetitif berbasis.",
-      "bytes": 956,
+      "bytes": 976,
       "has_extras": false
+    },
+    {
+      "name": "nextjs-fullstack",
+      "tier": "on-demand",
+      "path": "on-demand/nextjs-fullstack/SKILL.md",
+      "description": "Next.js 14+ App Router with Server Components, Prisma, NextAuth v5, Tailwind",
+      "bytes": 2473,
+      "has_extras": false,
+      "tags": [
+        "nextjs",
+        "react",
+        "typescript",
+        "fullstack",
+        "prisma",
+        "nextauth",
+        "app-router"
+      ]
     },
     {
       "name": "nginx-load-balancer-ha",
       "tier": "on-demand",
       "path": "on-demand/nginx-load-balancer-ha/SKILL.md",
       "description": "Arsitektur load balancing multi-server dengan Nginx upstream.",
-      "bytes": 4747,
+      "bytes": 4814,
       "has_extras": false
     },
     {
@@ -1110,7 +1296,7 @@
       "tier": "on-demand",
       "path": "on-demand/nginx-web-reverse-proxy/SKILL.md",
       "description": "Konfigurasi server web Nginx sebagai reverse proxy performa tinggi.",
-      "bytes": 908,
+      "bytes": 928,
       "has_extras": false
     },
     {
@@ -1118,7 +1304,7 @@
       "tier": "on-demand",
       "path": "on-demand/nim-metaprogramming/SKILL.md",
       "description": "Bahasa Nim untuk metaprogramming, macro hygenic.",
-      "bytes": 4974,
+      "bytes": 5086,
       "has_extras": false
     },
     {
@@ -1126,7 +1312,7 @@
       "tier": "on-demand",
       "path": "on-demand/nlp-text-processing/SKILL.md",
       "description": "Natural Language Processing (NLP) dengan spaCy/NLTK, tokenisasi, NER.",
-      "bytes": 6013,
+      "bytes": 6140,
       "has_extras": false
     },
     {
@@ -1134,7 +1320,7 @@
       "tier": "on-demand",
       "path": "on-demand/numpy-scientific-computing/SKILL.md",
       "description": "Komputasi numerik NumPy, operasi array multidimensi, aljabar linear.",
-      "bytes": 5119,
+      "bytes": 5221,
       "has_extras": false
     },
     {
@@ -1142,7 +1328,7 @@
       "tier": "on-demand",
       "path": "on-demand/oauth2-jwt-authentication/SKILL.md",
       "description": "Implementasi autentikasi OAuth 2.0, JWT token management.",
-      "bytes": 4614,
+      "bytes": 4666,
       "has_extras": false
     },
     {
@@ -1150,7 +1336,7 @@
       "tier": "on-demand",
       "path": "on-demand/ocaml-functional/SKILL.md",
       "description": "Pemrograman fungsional OCaml, pattern matching, algebraic data types.",
-      "bytes": 5310,
+      "bytes": 5423,
       "has_extras": false
     },
     {
@@ -1158,7 +1344,7 @@
       "tier": "on-demand",
       "path": "on-demand/offset-litho-press-troubleshooting/SKILL.md",
       "description": "Modul teknologi dan pemecahan masalah cetak offset litografi (Heidelberg Speedmaster SM 74 / GTO 52), kendali kesetimbangan tinta-air (ink-water balance), parameter air pembasah (fountain solution pH & konduktivitas), dan kalkulasi plano kertas untuk Praktikum Cetak Offset TRCDG PNJ.",
-      "bytes": 4487,
+      "bytes": 4544,
       "has_extras": false
     },
     {
@@ -1166,7 +1352,7 @@
       "tier": "on-demand",
       "path": "on-demand/open-interpreter-os-agent/SKILL.md",
       "description": "Agen eksekusi sistem lokal Open Interpreter.",
-      "bytes": 4681,
+      "bytes": 4767,
       "has_extras": false
     },
     {
@@ -1174,7 +1360,7 @@
       "tier": "on-demand",
       "path": "on-demand/outlines-guided-generation/SKILL.md",
       "description": "Generasi terstruktur FSM regex dan skema JSON bebas error berbasis Outlines.",
-      "bytes": 9097,
+      "bytes": 9288,
       "has_extras": false
     },
     {
@@ -1182,7 +1368,7 @@
       "tier": "on-demand",
       "path": "on-demand/packaging-lab-quality-testing/SKILL.md",
       "description": "Standar operasional dan evaluasi laboratorium kendali mutu kemasan plastik: uji adhesi tinta ASTM D3359 Cross-Hatch Tape Test, tegangan permukaan Dyne pen ASTM D2578 (cup PP vs PET), viskositas tinta sablon Zahn/Ford Cup, dan ketahanan gesek Sutherland Rub Test ASTM D5264.",
-      "bytes": 4260,
+      "bytes": 4317,
       "has_extras": false
     },
     {
@@ -1190,7 +1376,7 @@
       "tier": "on-demand",
       "path": "on-demand/pandas-data-analysis/SKILL.md",
       "description": "Manipulasi dan analisis data tabular Python Pandas.",
-      "bytes": 5438,
+      "bytes": 5560,
       "has_extras": false
     },
     {
@@ -1198,7 +1384,7 @@
       "tier": "on-demand",
       "path": "on-demand/pbr-texture-baking-mapping/SKILL.md",
       "description": "Baking tekstur PBR industri (Normal map, AO, Curvature, Roughness, Metalness), UV unwrapping tanpa distorsi, texel density, dan texture packing.",
-      "bytes": 9428,
+      "bytes": 9596,
       "has_extras": false
     },
     {
@@ -1206,7 +1392,7 @@
       "tier": "on-demand",
       "path": "on-demand/pdf-export-win-session/SKILL.md",
       "description": "Skill bypass Word COM session isolation di Windows. Saat AI background task tidak bisa mengakses sesi GUI pengguna (error RPC, hang), gunakan teknik 'cmd /c start' untuk spawn proses Python baru di sesi desktop interaktif, sehingga win32com Word COM dapat mengakses GUI tanpa hang.",
-      "bytes": 3747,
+      "bytes": 3853,
       "has_extras": false
     },
     {
@@ -1214,7 +1400,7 @@
       "tier": "on-demand",
       "path": "on-demand/pentesting-methodology/SKILL.md",
       "description": "Metodologi penetration testing terstruktur.",
-      "bytes": 5761,
+      "bytes": 5826,
       "has_extras": false
     },
     {
@@ -1222,7 +1408,7 @@
       "tier": "on-demand",
       "path": "on-demand/photoshop-automation/SKILL.md",
       "description": "Automasi Adobe Photoshop via ExtendScript/UXP, batch processing layer.",
-      "bytes": 5984,
+      "bytes": 6100,
       "has_extras": false
     },
     {
@@ -1230,7 +1416,7 @@
       "tier": "on-demand",
       "path": "on-demand/physics-jolt-engine/SKILL.md",
       "description": "Integrasi physics engine Jolt C++, rigid body collision, dan character virtual.",
-      "bytes": 5639,
+      "bytes": 5758,
       "has_extras": false
     },
     {
@@ -1238,15 +1424,32 @@
       "tier": "on-demand",
       "path": "on-demand/podman-container-rootless/SKILL.md",
       "description": "Container runtime tanpa root daemon menggunakan Podman.",
-      "bytes": 5323,
+      "bytes": 5432,
       "has_extras": false
+    },
+    {
+      "name": "postgresql-advanced-sql",
+      "tier": "on-demand",
+      "path": "on-demand/postgresql-advanced-sql/SKILL.md",
+      "description": "Advanced PostgreSQL CTEs, window functions, JSONB, full-text search, EXPLAIN, indexing",
+      "bytes": 2585,
+      "has_extras": false,
+      "tags": [
+        "postgresql",
+        "sql",
+        "advanced",
+        "window-functions",
+        "jsonb",
+        "full-text-search",
+        "indexing"
+      ]
     },
     {
       "name": "powershell-offensive",
       "tier": "on-demand",
       "path": "on-demand/powershell-offensive/SKILL.md",
       "description": "Skrip PowerShell untuk audit keamanan ofensif, AMSI analysis.",
-      "bytes": 6961,
+      "bytes": 7050,
       "has_extras": false
     },
     {
@@ -1254,7 +1457,7 @@
       "tier": "on-demand",
       "path": "on-demand/ppic-scheduling-mrp-calculator/SKILL.md",
       "description": "Modul perencanaan produksi grafika (PPIC), Master Production Schedule (MPS), Material Requirement Planning (MRP), kalkulasi Economic Order Quantity (EOQ), Safety Stock & Reorder Point (ROP), penjadwalan mesin (Gantt Chart), dan Line Balancing stasiun sablon kemasan silindris untuk praktikum PPIC TCG PNJ.",
-      "bytes": 5053,
+      "bytes": 5146,
       "has_extras": false
     },
     {
@@ -1262,7 +1465,7 @@
       "tier": "on-demand",
       "path": "on-demand/procedural-dungeon-world-generation/SKILL.md",
       "description": "Pembangkitan level prosedural (PCG), pembagian ruang BSP tree, cellular automata untuk gua alami, Voronoi noise biomes, deterministic seed, dan tilemap autotiling.",
-      "bytes": 7523,
+      "bytes": 7713,
       "has_extras": false
     },
     {
@@ -1270,7 +1473,7 @@
       "tier": "on-demand",
       "path": "on-demand/process-hollowing-injection/SKILL.md",
       "description": "Analisis mekanisme process hollowing, Early Bird APC, dan deteksi unmapping memori.",
-      "bytes": 8858,
+      "bytes": 9001,
       "has_extras": false
     },
     {
@@ -1278,23 +1481,75 @@
       "tier": "on-demand",
       "path": "on-demand/prolog-logic-programming/SKILL.md",
       "description": "Pemrograman logika Prolog, unifikasi, backtracking.",
-      "bytes": 5675,
+      "bytes": 5780,
       "has_extras": false
+    },
+    {
+      "name": "prometheus-grafana-observability",
+      "tier": "on-demand",
+      "path": "on-demand/prometheus-grafana-observability/SKILL.md",
+      "description": "Observability stack with Prometheus metrics, PromQL queries, Alertmanager rules, Grafana dashboards, and FastAPI/Node instrumentation",
+      "bytes": 3326,
+      "has_extras": false,
+      "tags": [
+        "prometheus",
+        "grafana",
+        "observability",
+        "monitoring",
+        "promql",
+        "alerting",
+        "docker"
+      ]
     },
     {
       "name": "protobuf-flatbuffers",
       "tier": "on-demand",
       "path": "on-demand/protobuf-flatbuffers/SKILL.md",
       "description": "Serialisasi data biner efisien Protocol Buffers & FlatBuffers.",
-      "bytes": 4815,
+      "bytes": 4929,
       "has_extras": false
+    },
+    {
+      "name": "python-uv-ruff-tooling",
+      "tier": "on-demand",
+      "path": "on-demand/python-uv-ruff-tooling/SKILL.md",
+      "description": "Modern ultra-fast Python project setup with uv package manager, ruff linter/formatter, pyproject.toml, and pyright typing",
+      "bytes": 2542,
+      "has_extras": false,
+      "tags": [
+        "python",
+        "uv",
+        "ruff",
+        "pyproject",
+        "pyright",
+        "linting",
+        "packaging",
+        "tooling"
+      ]
+    },
+    {
+      "name": "python-web-scraping",
+      "tier": "on-demand",
+      "path": "on-demand/python-web-scraping/SKILL.md",
+      "description": "Python web scraping with httpx async, Playwright, BeautifulSoup, selectolax, anti-bot",
+      "bytes": 2706,
+      "has_extras": false,
+      "tags": [
+        "python",
+        "scraping",
+        "playwright",
+        "httpx",
+        "beautifulsoup",
+        "async",
+        "anti-bot"
+      ]
     },
     {
       "name": "qemu-kvm-emulation",
       "tier": "on-demand",
       "path": "on-demand/qemu-kvm-emulation/SKILL.md",
       "description": "Emulasi arsitektur multi-platform QEMU/KVM (ARM, MIPS, RISC-V).",
-      "bytes": 4873,
+      "bytes": 4971,
       "has_extras": false
     },
     {
@@ -1302,7 +1557,7 @@
       "tier": "on-demand",
       "path": "on-demand/quic-http3-transport/SKILL.md",
       "description": "Protokol transport QUIC UDP, HTTP/3 0-RTT handshake, dan multiplexing stream.",
-      "bytes": 8463,
+      "bytes": 8693,
       "has_extras": false
     },
     {
@@ -1310,7 +1565,7 @@
       "tier": "on-demand",
       "path": "on-demand/ragatouille-colbert-rag/SKILL.md",
       "description": "Implementasi RAG berkecepatan tinggi dengan RAGatouille ColBERT.",
-      "bytes": 5453,
+      "bytes": 5548,
       "has_extras": false
     },
     {
@@ -1318,7 +1573,7 @@
       "tier": "on-demand",
       "path": "on-demand/raycasting-25d-retro-fps-engine/SKILL.md",
       "description": "Pembuatan engine game pseudo-3D 2.5D retro (gaya DOOM dan Wolfenstein 3D) berbasis algoritma DDA raycasting, perataan distorsi mata ikan (fisheye correction), tekstur dinding, dan sprite billboarding.",
-      "bytes": 6427,
+      "bytes": 6583,
       "has_extras": false
     },
     {
@@ -1326,15 +1581,32 @@
       "tier": "on-demand",
       "path": "on-demand/react-native-mobile/SKILL.md",
       "description": "Pembuatan aplikasi mobile React Native dengan hot reload.",
-      "bytes": 5455,
+      "bytes": 5537,
       "has_extras": false
+    },
+    {
+      "name": "redis-caching-patterns",
+      "tier": "on-demand",
+      "path": "on-demand/redis-caching-patterns/SKILL.md",
+      "description": "Redis patterns: cache-aside, pub/sub, rate limiting, streams, distributed locks",
+      "bytes": 3052,
+      "has_extras": false,
+      "tags": [
+        "redis",
+        "caching",
+        "pubsub",
+        "rate-limiting",
+        "streams",
+        "python",
+        "distributed-lock"
+      ]
     },
     {
       "name": "regex-pattern-matching",
       "tier": "on-demand",
       "path": "on-demand/regex-pattern-matching/SKILL.md",
       "description": "Penguasaan Regular Expression lintas bahasa.",
-      "bytes": 4944,
+      "bytes": 5018,
       "has_extras": false
     },
     {
@@ -1342,7 +1614,7 @@
       "tier": "on-demand",
       "path": "on-demand/reinforcement-learning/SKILL.md",
       "description": "Pembelajaran penguatan (RL) dengan Gymnasium/Stable-Baselines3.",
-      "bytes": 6196,
+      "bytes": 6335,
       "has_extras": false
     },
     {
@@ -1350,7 +1622,7 @@
       "tier": "on-demand",
       "path": "on-demand/reranker-colbert-late-interaction/SKILL.md",
       "description": "Sistem pencarian semantik late-interaction token-level ColBERTv2.",
-      "bytes": 6134,
+      "bytes": 6248,
       "has_extras": false
     },
     {
@@ -1358,7 +1630,7 @@
       "tier": "on-demand",
       "path": "on-demand/reverse-proxy-tunneling/SKILL.md",
       "description": "Konfigurasi reverse tunnel.",
-      "bytes": 4907,
+      "bytes": 5003,
       "has_extras": false
     },
     {
@@ -1366,7 +1638,7 @@
       "tier": "on-demand",
       "path": "on-demand/reverse-shell-payload-gen/SKILL.md",
       "description": "Penyusunan reverse shell multi-platform.",
-      "bytes": 894,
+      "bytes": 914,
       "has_extras": false
     },
     {
@@ -1374,15 +1646,33 @@
       "tier": "on-demand",
       "path": "on-demand/rpg-maker-modding/SKILL.md",
       "description": "Modifikasi game RPG Maker (MV/MZ), plugin JavaScript.",
-      "bytes": 2917,
+      "bytes": 3009,
       "has_extras": false
+    },
+    {
+      "name": "rust-systems-programming",
+      "tier": "on-demand",
+      "path": "on-demand/rust-systems-programming/SKILL.md",
+      "description": "Rust ownership, lifetimes, traits, async Tokio, error handling, reqwest HTTP",
+      "bytes": 2796,
+      "has_extras": false,
+      "tags": [
+        "rust",
+        "systems",
+        "ownership",
+        "async",
+        "tokio",
+        "traits",
+        "error-handling",
+        "cargo"
+      ]
     },
     {
       "name": "save-game-auto-backup-cloud",
       "tier": "on-demand",
       "path": "on-demand/save-game-auto-backup-cloud/SKILL.md",
       "description": "Daemon pemantau save game real-time, auto-versioning ZIP, dan proteksi korupsi file.",
-      "bytes": 2533,
+      "bytes": 2597,
       "has_extras": false
     },
     {
@@ -1390,15 +1680,32 @@
       "tier": "on-demand",
       "path": "on-demand/scikit-learn-ml/SKILL.md",
       "description": "Machine learning klasik Scikit-learn, preprocessing.",
-      "bytes": 6108,
+      "bytes": 6244,
       "has_extras": false
+    },
+    {
+      "name": "selenium-browser-automation",
+      "tier": "on-demand",
+      "path": "on-demand/selenium-browser-automation/SKILL.md",
+      "description": "Browser automation with Playwright (sync/async), Selenium, anti-detection, file download",
+      "bytes": 2919,
+      "has_extras": false,
+      "tags": [
+        "selenium",
+        "playwright",
+        "automation",
+        "browser",
+        "scraping",
+        "testing",
+        "anti-detect"
+      ]
     },
     {
       "name": "serious-sam-2-expert",
       "tier": "on-demand",
       "path": "on-demand/serious-sam-2-expert/SKILL.md",
       "description": "Pengetahuan mendalam tentang struktur folder, engine, dan modding untuk game Serious Sam 2. Gunakan skill ini setiap kali USER meminta untuk menganalisis, memodifikasi, atau membedah Serious Sam 2.",
-      "bytes": 2233,
+      "bytes": 2262,
       "has_extras": false
     },
     {
@@ -1406,7 +1713,7 @@
       "tier": "on-demand",
       "path": "on-demand/simd-avx2-vectorization/SKILL.md",
       "description": "Vektorisasi SIMD AVX2/SSE intrinsics C++ dan paralelisasi data komputasi intensif.",
-      "bytes": 10366,
+      "bytes": 10583,
       "has_extras": false
     },
     {
@@ -1414,7 +1721,7 @@
       "tier": "on-demand",
       "path": "on-demand/six-sigma-spc-analytics/SKILL.md",
       "description": "Modul kalkulasi statistika kendali mutu industri grafika (SPC), analisis Pareto 80/20, peta kendali atribut p-chart/np-chart, kapabilitas proses Cp/Cpk, DPMO, dan plotting grafik resolusi tinggi untuk LP05-LP08 TCG706.",
-      "bytes": 3018,
+      "bytes": 3095,
       "has_extras": false
     },
     {
@@ -1422,7 +1729,7 @@
       "tier": "on-demand",
       "path": "on-demand/smali-dex-bytecode-patcher/SKILL.md",
       "description": "Pengeditan instruksi bytecode Smali/DEX Android untuk modifikasi.",
-      "bytes": 901,
+      "bytes": 921,
       "has_extras": false
     },
     {
@@ -1430,7 +1737,7 @@
       "tier": "on-demand",
       "path": "on-demand/snmp-network-monitoring/SKILL.md",
       "description": "Pemantauan jaringan SNMP v2c/v3, MIB browsing, trap receiver.",
-      "bytes": 5133,
+      "bytes": 5241,
       "has_extras": false
     },
     {
@@ -1438,7 +1745,7 @@
       "tier": "on-demand",
       "path": "on-demand/social-engineering-defense/SKILL.md",
       "description": "Analisis dan pertahanan terhadap serangan social engineering.",
-      "bytes": 5480,
+      "bytes": 5545,
       "has_extras": false
     },
     {
@@ -1446,7 +1753,7 @@
       "tier": "on-demand",
       "path": "on-demand/solidity-defi-protocol/SKILL.md",
       "description": "Pengembangan protokol DeFi Solidity, yield farming, AMM, flash loans.",
-      "bytes": 6909,
+      "bytes": 7055,
       "has_extras": false
     },
     {
@@ -1454,7 +1761,7 @@
       "tier": "on-demand",
       "path": "on-demand/speculative-decoding-draft/SKILL.md",
       "description": "Spekulasi decoding akselerasi inferensi LLM 2x-3x via model draft dan Medusa.",
-      "bytes": 11804,
+      "bytes": 12036,
       "has_extras": false
     },
     {
@@ -1462,7 +1769,7 @@
       "tier": "on-demand",
       "path": "on-demand/spring-boot-java/SKILL.md",
       "description": "Arsitektur microservices Java Spring Boot, dependency injection.",
-      "bytes": 5768,
+      "bytes": 5878,
       "has_extras": false
     },
     {
@@ -1470,7 +1777,7 @@
       "tier": "on-demand",
       "path": "on-demand/sqlite-database-forensics/SKILL.md",
       "description": "Query dan ekstraksi data dari file database SQLite (*.db) lokal.",
-      "bytes": 909,
+      "bytes": 929,
       "has_extras": false
     },
     {
@@ -1478,15 +1785,66 @@
       "tier": "on-demand",
       "path": "on-demand/ssrf-exploitation-defense/SKILL.md",
       "description": "Deteksi dan remediasi Server-Side Request Forgery (SSRF) terhadap.",
-      "bytes": 911,
+      "bytes": 931,
       "has_extras": false
+    },
+    {
+      "name": "stable-diffusion-comfyui",
+      "tier": "on-demand",
+      "path": "on-demand/stable-diffusion-comfyui/SKILL.md",
+      "description": "ComfyUI API automation, txt2img workflow, LoRA loading, batch generation via Python",
+      "bytes": 3419,
+      "has_extras": false,
+      "tags": [
+        "stable-diffusion",
+        "comfyui",
+        "sdxl",
+        "lora",
+        "image-generation",
+        "python",
+        "api"
+      ]
+    },
+    {
+      "name": "stripe-payments-webhooks",
+      "tier": "on-demand",
+      "path": "on-demand/stripe-payments-webhooks/SKILL.md",
+      "description": "Production Stripe API integration with Checkout Sessions, Subscriptions, PaymentIntents, webhook signature verification, and idempotency",
+      "bytes": 3568,
+      "has_extras": false,
+      "tags": [
+        "stripe",
+        "payments",
+        "webhooks",
+        "subscriptions",
+        "billing",
+        "fastapi",
+        "typescript"
+      ]
+    },
+    {
+      "name": "supabase-backend",
+      "tier": "on-demand",
+      "path": "on-demand/supabase-backend/SKILL.md",
+      "description": "Supabase backend with RLS policies, Auth, Realtime subscriptions, Storage, TypeScript SDK",
+      "bytes": 2742,
+      "has_extras": false,
+      "tags": [
+        "supabase",
+        "postgresql",
+        "rls",
+        "auth",
+        "realtime",
+        "storage",
+        "typescript"
+      ]
     },
     {
       "name": "suricata-ids-rule-engine",
       "tier": "on-demand",
       "path": "on-demand/suricata-ids-rule-engine/SKILL.md",
       "description": "Engine deteksi intrusi jaringan Suricata IDS/IPS, ruleset signature, dan EVE JSON.",
-      "bytes": 7370,
+      "bytes": 7509,
       "has_extras": false
     },
     {
@@ -1494,7 +1852,7 @@
       "tier": "on-demand",
       "path": "on-demand/svelte-sveltekit/SKILL.md",
       "description": "Framework web reaktif Svelte & SvelteKit, compile-time optimization.",
-      "bytes": 5415,
+      "bytes": 5508,
       "has_extras": false
     },
     {
@@ -1502,7 +1860,7 @@
       "tier": "on-demand",
       "path": "on-demand/system-file-purger-uninstaller/SKILL.md",
       "description": "Protokol penghapusan file permanen, shredder data, uninstaller game/aplikasi tuntas, pembersihan sisa cache/registry, dan force-delete file terkunci untuk sistem Komandan DAFFA.",
-      "bytes": 3524,
+      "bytes": 3623,
       "has_extras": false
     },
     {
@@ -1510,15 +1868,32 @@
       "tier": "on-demand",
       "path": "on-demand/system-tuner-optimizer/SKILL.md",
       "description": "Optimasi performa tingkat lanjut untuk Windows 11.",
-      "bytes": 1449,
+      "bytes": 1476,
       "has_extras": false
+    },
+    {
+      "name": "telegram-bot-python",
+      "tier": "on-demand",
+      "path": "on-demand/telegram-bot-python/SKILL.md",
+      "description": "Telegram bot with python-telegram-bot v20+, ConversationHandler FSM, webhooks",
+      "bytes": 2915,
+      "has_extras": false,
+      "tags": [
+        "telegram",
+        "bot",
+        "python",
+        "python-telegram-bot",
+        "fsm",
+        "webhook",
+        "async"
+      ]
     },
     {
       "name": "temporal-workflow-orchestration",
       "tier": "on-demand",
       "path": "on-demand/temporal-workflow-orchestration/SKILL.md",
       "description": "Orkestrasi alur kerja terdistribusi Temporal.io, durable execution, dan saga pattern.",
-      "bytes": 9835,
+      "bytes": 10038,
       "has_extras": false
     },
     {
@@ -1526,7 +1901,7 @@
       "tier": "on-demand",
       "path": "on-demand/termux-linux-poweruser/SKILL.md",
       "description": "Pemanfaatan maksimal Termux Android: kompilasi C/Python.",
-      "bytes": 907,
+      "bytes": 927,
       "has_extras": false
     },
     {
@@ -1534,7 +1909,7 @@
       "tier": "on-demand",
       "path": "on-demand/text-embeddings-inference-tei/SKILL.md",
       "description": "Serving embedding teks ultra-cepat Hugging Face TEI dengan dynamic batching.",
-      "bytes": 10204,
+      "bytes": 10415,
       "has_extras": false
     },
     {
@@ -1542,7 +1917,7 @@
       "tier": "on-demand",
       "path": "on-demand/texture-upscaling-ai/SKILL.md",
       "description": "Upscaling tekstur game menggunakan AI (ESRGAN, Real-ESRGAN).",
-      "bytes": 3464,
+      "bytes": 3559,
       "has_extras": false
     },
     {
@@ -1550,7 +1925,7 @@
       "tier": "on-demand",
       "path": "on-demand/tpm-oee-machine-maintenance/SKILL.md",
       "description": "Modul rekayasa perawatan mesin grafika, Total Productive Maintenance (TPM 8 Pilar), Autonomous Maintenance (Jishu Hozen), kalkulasi Overall Equipment Effectiveness (OEE), MTBF, MTTR, dan jadwal preventif pelumasan untuk Praktikum Perawatan Mesin TRCDG PNJ.",
-      "bytes": 3733,
+      "bytes": 3792,
       "has_extras": false
     },
     {
@@ -1558,7 +1933,7 @@
       "tier": "on-demand",
       "path": "on-demand/trainer-maker-autohotkey/SKILL.md",
       "description": "Pembuatan game trainer AutoHotkey, hotkey-driven memory editing.",
-      "bytes": 3813,
+      "bytes": 3964,
       "has_extras": false
     },
     {
@@ -1566,15 +1941,31 @@
       "tier": "on-demand",
       "path": "on-demand/triton-custom-gpu-kernels/SKILL.md",
       "description": "Pemrograman kernel GPU OpenAI Triton, fused attention, dan optimasi memori SRAM.",
-      "bytes": 12432,
+      "bytes": 12716,
       "has_extras": false
+    },
+    {
+      "name": "typescript-advanced",
+      "tier": "on-demand",
+      "path": "on-demand/typescript-advanced/SKILL.md",
+      "description": "Advanced TypeScript generics, mapped types, conditional types, decorators, utility types",
+      "bytes": 2692,
+      "has_extras": false,
+      "tags": [
+        "typescript",
+        "generics",
+        "type-system",
+        "decorators",
+        "utility-types",
+        "advanced"
+      ]
     },
     {
       "name": "unity-csharp-game-dev",
       "tier": "on-demand",
       "path": "on-demand/unity-csharp-game-dev/SKILL.md",
       "description": "Pengembangan game Unity C# dari nol, physics system.",
-      "bytes": 6314,
+      "bytes": 6409,
       "has_extras": false
     },
     {
@@ -1582,7 +1973,7 @@
       "tier": "on-demand",
       "path": "on-demand/unreal-blueprint-visual/SKILL.md",
       "description": "Pemrograman visual Unreal Engine Blueprint, event graph.",
-      "bytes": 6405,
+      "bytes": 6475,
       "has_extras": false
     },
     {
@@ -1590,7 +1981,7 @@
       "tier": "on-demand",
       "path": "on-demand/unsloth-efficient-finetuning/SKILL.md",
       "description": "Fine-tuning LLM ultra-cepat 5x lebih hemat VRAM dengan Unsloth.",
-      "bytes": 7750,
+      "bytes": 7901,
       "has_extras": false
     },
     {
@@ -1598,7 +1989,7 @@
       "tier": "on-demand",
       "path": "on-demand/v-lang-rapid-dev/SKILL.md",
       "description": "Bahasa V untuk rapid development, compile instan.",
-      "bytes": 5124,
+      "bytes": 5262,
       "has_extras": false
     },
     {
@@ -1606,15 +1997,33 @@
       "tier": "on-demand",
       "path": "on-demand/vagrant-dev-environment/SKILL.md",
       "description": "Provisi lingkungan development otomatis Vagrant.",
-      "bytes": 5093,
+      "bytes": 5219,
       "has_extras": false
+    },
+    {
+      "name": "vim-neovim-mastery",
+      "tier": "on-demand",
+      "path": "on-demand/vim-neovim-mastery/SKILL.md",
+      "description": "Vim/Neovim motions, macros, lazy.nvim, LSP, Telescope, productivity workflows",
+      "bytes": 2217,
+      "has_extras": false,
+      "tags": [
+        "vim",
+        "neovim",
+        "lua",
+        "lsp",
+        "telescope",
+        "lazy.nvim",
+        "editor",
+        "productivity"
+      ]
     },
     {
       "name": "vllm-high-throughput-inference",
       "tier": "on-demand",
       "path": "on-demand/vllm-high-throughput-inference/SKILL.md",
       "description": "Engine inferensi LLM throughput ekstrem dengan PagedAttention.",
-      "bytes": 7053,
+      "bytes": 7183,
       "has_extras": false
     },
     {
@@ -1622,7 +2031,7 @@
       "tier": "on-demand",
       "path": "on-demand/vulkan-ray-tracing-vkray/SKILL.md",
       "description": "Pipeline ray tracing Vulkan KHR, struktur akselerasi BLAS/TLAS, dan hit shaders.",
-      "bytes": 11256,
+      "bytes": 11494,
       "has_extras": false
     },
     {
@@ -1630,7 +2039,7 @@
       "tier": "on-demand",
       "path": "on-demand/vulnerability-disclosure-reporting/SKILL.md",
       "description": "Penyusunan laporan audit keamanan berstandar CVSS v3.1: dokumentasi.",
-      "bytes": 754,
+      "bytes": 771,
       "has_extras": false
     },
     {
@@ -1638,7 +2047,7 @@
       "tier": "on-demand",
       "path": "on-demand/wasm-edge-runtime/SKILL.md",
       "description": "Runtime WASM di edge computing (WasmEdge, Wasmer).",
-      "bytes": 5736,
+      "bytes": 5843,
       "has_extras": false
     },
     {
@@ -1646,7 +2055,7 @@
       "tier": "on-demand",
       "path": "on-demand/web-performance-core-vitals/SKILL.md",
       "description": "Audit dan optimasi performa web (LCP, FID, CLS, TTFB), tree-shaking.",
-      "bytes": 974,
+      "bytes": 994,
       "has_extras": false
     },
     {
@@ -1654,7 +2063,7 @@
       "tier": "on-demand",
       "path": "on-demand/web-security-owasp-audit/SKILL.md",
       "description": "Audit kerentanan aplikasi web berbasis OWASP Top 10.",
-      "bytes": 1585,
+      "bytes": 1615,
       "has_extras": false
     },
     {
@@ -1662,7 +2071,7 @@
       "tier": "on-demand",
       "path": "on-demand/webassembly-wasm/SKILL.md",
       "description": "Kompilasi dan eksekusi modul WebAssembly (WASM) untuk performa native.",
-      "bytes": 4645,
+      "bytes": 4718,
       "has_extras": false
     },
     {
@@ -1670,7 +2079,7 @@
       "tier": "on-demand",
       "path": "on-demand/websocket-realtime-comm/SKILL.md",
       "description": "Implementasi komunikasi real-time WebSocket.",
-      "bytes": 4279,
+      "bytes": 4331,
       "has_extras": false
     },
     {
@@ -1678,7 +2087,7 @@
       "tier": "on-demand",
       "path": "on-demand/whisperx-forced-alignment/SKILL.md",
       "description": "Transkripsi suara akurasi tinggi dengan WhisperX.",
-      "bytes": 4923,
+      "bytes": 5027,
       "has_extras": false
     },
     {
@@ -1686,7 +2095,7 @@
       "tier": "on-demand",
       "path": "on-demand/windows-auto-cleaner-debloat/SKILL.md",
       "description": "Pembersihan cache DirectX, file temp, dan debloat background Windows 11 otomatis.",
-      "bytes": 2084,
+      "bytes": 2134,
       "has_extras": false
     },
     {
@@ -1694,7 +2103,7 @@
       "tier": "on-demand",
       "path": "on-demand/windows-defender-config/SKILL.md",
       "description": "Konfigurasi lanjutan Windows Defender, exclusion rules, ASR rules.",
-      "bytes": 6419,
+      "bytes": 6515,
       "has_extras": false
     },
     {
@@ -1702,7 +2111,7 @@
       "tier": "on-demand",
       "path": "on-demand/windows-registry-architect/SKILL.md",
       "description": "Manipulasi dan optimalisasi hive Windows Registry.",
-      "bytes": 896,
+      "bytes": 916,
       "has_extras": false
     },
     {
@@ -1710,7 +2119,7 @@
       "tier": "on-demand",
       "path": "on-demand/windows-sandbox-isolation/SKILL.md",
       "description": "Konfigurasi Windows Sandbox (.wsb) untuk eksekusi aman file.",
-      "bytes": 4677,
+      "bytes": 4769,
       "has_extras": false
     },
     {
@@ -1718,7 +2127,7 @@
       "tier": "on-demand",
       "path": "on-demand/windows-wmi-automation/SKILL.md",
       "description": "Automasi sistem Windows via WMI/CIM queries.",
-      "bytes": 4994,
+      "bytes": 5084,
       "has_extras": false
     },
     {
@@ -1726,7 +2135,7 @@
       "tier": "on-demand",
       "path": "on-demand/wireguard-kernel-mesh/SKILL.md",
       "description": "Jaringan mesh VPN WireGuard kernel, crypto-key routing, dan tunnel keepalive.",
-      "bytes": 7273,
+      "bytes": 7428,
       "has_extras": false
     },
     {
@@ -1734,7 +2143,7 @@
       "tier": "on-demand",
       "path": "on-demand/wireshark-packet-sniffer/SKILL.md",
       "description": "Analisis protokol paket jaringan real-time, inspeksi payload TCP/UDP.",
-      "bytes": 933,
+      "bytes": 953,
       "has_extras": false
     },
     {
@@ -1742,7 +2151,7 @@
       "tier": "on-demand",
       "path": "on-demand/x64dbg-debugger/SKILL.md",
       "description": "Debugging dinamis x64/x32 menggunakan x64dbg, breakpoint hardware.",
-      "bytes": 902,
+      "bytes": 922,
       "has_extras": false
     },
     {
@@ -1750,7 +2159,7 @@
       "tier": "on-demand",
       "path": "on-demand/xss-payload-bypass-filter/SKILL.md",
       "description": "Konstruksi payload XSS berbasis konteks, audit filter WAF.",
-      "bytes": 914,
+      "bytes": 934,
       "has_extras": false
     },
     {
@@ -1758,7 +2167,7 @@
       "tier": "on-demand",
       "path": "on-demand/yara-rules-malware-detection/SKILL.md",
       "description": "Penulisan YARA rules untuk identifikasi malware, scanning binary.",
-      "bytes": 5854,
+      "bytes": 5957,
       "has_extras": false
     },
     {
@@ -1766,7 +2175,7 @@
       "tier": "on-demand",
       "path": "on-demand/zfs-btrfs-filesystem/SKILL.md",
       "description": "Administrasi filesystem modern ZFS/Btrfs, snapshot otomatis.",
-      "bytes": 4670,
+      "bytes": 4762,
       "has_extras": false
     },
     {
@@ -1774,7 +2183,7 @@
       "tier": "on-demand",
       "path": "on-demand/zig-systems-programming/SKILL.md",
       "description": "Pemrograman sistem Zig, compile-time evaluation, interop C.",
-      "bytes": 5325,
+      "bytes": 5443,
       "has_extras": false
     },
     {
@@ -1782,7 +2191,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/active-directory-auditing/SKILL.md",
       "description": "Audit keamanan Active Directory, analisis hak delegasi Kerberos.",
-      "bytes": 905,
+      "bytes": 925,
       "has_extras": false
     },
     {
@@ -1790,7 +2199,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/active-directory-kerberoasting/SKILL.md",
       "description": "Audit tiket SPN Kerberos (Kerberoasting), deteksi AS-REP roasting.",
-      "bytes": 919,
+      "bytes": 939,
       "has_extras": false
     },
     {
@@ -1798,7 +2207,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ai-pathfinding-navmesh/SKILL.md",
       "description": "Implementasi algoritma navigasi AI cerdas.",
-      "bytes": 931,
+      "bytes": 951,
       "has_extras": false
     },
     {
@@ -1806,7 +2215,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ansible-playbook-config/SKILL.md",
       "description": "Server tanpa agent (agentless) menggunakan Ansible playbook.",
-      "bytes": 957,
+      "bytes": 977,
       "has_extras": false
     },
     {
@@ -1814,7 +2223,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/anthropic-sdk-python-ts/SKILL.md",
       "description": "Anthropic SDK (Python & TypeScript), streaming event responses.",
-      "bytes": 1441,
+      "bytes": 1462,
       "has_extras": false
     },
     {
@@ -1822,7 +2231,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/apache-server-config/SKILL.md",
       "description": "Konfigurasi web server Apache, modul rewrite .htaccess, virtual host.",
-      "bytes": 906,
+      "bytes": 926,
       "has_extras": false
     },
     {
@@ -1830,7 +2239,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/assembly-x86-x64/SKILL.md",
       "description": "Pemahaman instruksi mesin Assembly x86/x64, register CPU.",
-      "bytes": 910,
+      "bytes": 930,
       "has_extras": false
     },
     {
@@ -1838,7 +2247,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/audio-noise-suppression/SKILL.md",
       "description": "Penyetelan peredam bising audio mic real-time menggunakan AMD Noise.",
-      "bytes": 911,
+      "bytes": 931,
       "has_extras": false
     },
     {
@@ -1846,7 +2255,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/bash-shell-scripting/SKILL.md",
       "description": "Pembuatan skrip bash Linux tangguh, manipulasi stream.",
-      "bytes": 897,
+      "bytes": 917,
       "has_extras": false
     },
     {
@@ -1854,7 +2263,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/bloodhound-ad-mapping/SKILL.md",
       "description": "Pemetaan jalur serangan Active Directory.",
-      "bytes": 911,
+      "bytes": 931,
       "has_extras": false
     },
     {
@@ -1862,7 +2271,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/c-baremetal-systems/SKILL.md",
       "description": "Pemrograman bahasa C murni, manipulasi bitwise, buffer management.",
-      "bytes": 929,
+      "bytes": 949,
       "has_extras": false
     },
     {
@@ -1870,7 +2279,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/claude-artifacts-engineer/SKILL.md",
       "description": "Perancangan dokumen Artifacts interaktif tingkat tinggi.",
-      "bytes": 1447,
+      "bytes": 1468,
       "has_extras": false
     },
     {
@@ -1878,7 +2287,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/claude-code-style-architect/SKILL.md",
       "description": "Penerapan standar penulisan kode elegan versi Anthropic: clean code.",
-      "bytes": 1446,
+      "bytes": 1467,
       "has_extras": false
     },
     {
@@ -1886,7 +2295,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/claude-mcp-server-integrator/SKILL.md",
       "description": "Pengembangan dan integrasi server Model Context Protocol (MCP) kustom.",
-      "bytes": 1461,
+      "bytes": 1482,
       "has_extras": false
     },
     {
@@ -1894,7 +2303,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/claude-opus-deep-reasoning/SKILL.md",
       "description": "Pemanfaatan kemampuan deep thinking Claude Opus untuk pemecahan.",
-      "bytes": 1468,
+      "bytes": 1489,
       "has_extras": false
     },
     {
@@ -1902,7 +2311,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/claude-opus-turbo-accelerator/SKILL.md",
       "description": "Akselerator respon super cepat, eliminasi jeda thinking, dan optimasi pemanggilan tool untuk Claude Opus & Claude Sonnet pada sistem Komandan DAFFA.",
-      "bytes": 2009,
+      "bytes": 2037,
       "has_extras": false
     },
     {
@@ -1910,7 +2319,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/claude-prompt-caching-optimizer/SKILL.md",
       "description": "Strategi penyusunan struktur prompt, penempatan breakpoint cache.",
-      "bytes": 1445,
+      "bytes": 1466,
       "has_extras": false
     },
     {
@@ -1918,7 +2327,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/claude-subagent-orchestrator/SKILL.md",
       "description": "Orkestrasi sub-agen Claude secara hierarkis.",
-      "bytes": 1427,
+      "bytes": 1448,
       "has_extras": false
     },
     {
@@ -1926,7 +2335,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/claude-vision-multimodal-analyzer/SKILL.md",
       "description": "Optimasi input visual multimodal.",
-      "bytes": 1411,
+      "bytes": 1432,
       "has_extras": false
     },
     {
@@ -1934,7 +2343,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/clickhouse-olap-analytics/SKILL.md",
       "description": "Pemrosesan analitik data besar berbasis kolom (OLAP) dengan kecepatan.",
-      "bytes": 959,
+      "bytes": 979,
       "has_extras": false
     },
     {
@@ -1942,7 +2351,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/cloud-iam-hardening/SKILL.md",
       "description": "Audit hak akses Identity & Access Management (IAM) cloud: analisis.",
-      "bytes": 663,
+      "bytes": 680,
       "has_extras": false
     },
     {
@@ -1950,7 +2359,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/cloudflare-workers-edge/SKILL.md",
       "description": "Komputasi serverless tepi (edge computing) berlatensi ultra-rendah.",
-      "bytes": 954,
+      "bytes": 974,
       "has_extras": false
     },
     {
@@ -1958,7 +2367,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/codebase-knowledge-graph/SKILL.md",
       "description": "Pemetaan graf pengetahuan codebase dari DeusData/codebase-memory-mcp.",
-      "bytes": 1172,
+      "bytes": 1192,
       "has_extras": false
     },
     {
@@ -1966,7 +2375,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/container-escape-defense/SKILL.md",
       "description": "Audit isolasi container Docker & Kubernetes: deteksi miskonfigurasi.",
-      "bytes": 706,
+      "bytes": 723,
       "has_extras": false
     },
     {
@@ -1974,7 +2383,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/cpp-lowlevel-systems/SKILL.md",
       "description": "Pemrograman C++ modern (C++20), alokasi memori manual, RAII.",
-      "bytes": 921,
+      "bytes": 941,
       "has_extras": false
     },
     {
@@ -1982,7 +2391,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/critical-truth-advisor/SKILL.md",
       "description": "Protokol evaluasi kritis, bantahan berbasis fakta teknis, dan koreksi kesalahan instruksi.",
-      "bytes": 3424,
+      "bytes": 3489,
       "has_extras": false
     },
     {
@@ -1990,7 +2399,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/cron-job-automation/SKILL.md",
       "description": "Otomasi jadwal pemeliharaan dan backup berkala pada Linux.",
-      "bytes": 892,
+      "bytes": 912,
       "has_extras": false
     },
     {
@@ -1998,7 +2407,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/cryptography-ciphers/SKILL.md",
       "description": "Penerapan algoritma enkripsi modern.",
-      "bytes": 884,
+      "bytes": 904,
       "has_extras": false
     },
     {
@@ -2006,7 +2415,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/csharp-dotnet-mastery/SKILL.md",
       "description": "Pengembangan aplikasi C# .NET Core, LINQ performa tinggi, async/await.",
-      "bytes": 906,
+      "bytes": 926,
       "has_extras": false
     },
     {
@@ -2014,7 +2423,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/cursorrules-fullstack-expert/SKILL.md",
       "description": "Pedoman konfigurasi kecerdasan coding.",
-      "bytes": 1136,
+      "bytes": 1156,
       "has_extras": false
     },
     {
@@ -2022,7 +2431,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/data-engineering-etl/SKILL.md",
       "description": "Pembuatan pipeline ETL.",
-      "bytes": 910,
+      "bytes": 930,
       "has_extras": false
     },
     {
@@ -2030,7 +2439,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/directx-vulkan-tuning/SKILL.md",
       "description": "Optimasi API grafis DirectX 11/12 dan Vulkan, shader caching.",
-      "bytes": 910,
+      "bytes": 930,
       "has_extras": false
     },
     {
@@ -2038,7 +2447,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/discord-bot-developer/SKILL.md",
       "description": "Pengembangan bot Discord interaktif berbasis Python (discord.py).",
-      "bytes": 911,
+      "bytes": 931,
       "has_extras": false
     },
     {
@@ -2046,7 +2455,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/dll-injection-hooking/SKILL.md",
       "description": "Metode DLL injection.",
-      "bytes": 875,
+      "bytes": 895,
       "has_extras": false
     },
     {
@@ -2054,7 +2463,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/docker-container-master/SKILL.md",
       "description": "Pengelolaan container Docker, penulisan Dockerfile efisien.",
-      "bytes": 905,
+      "bytes": 925,
       "has_extras": false
     },
     {
@@ -2062,7 +2471,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/driver-device-management/SKILL.md",
       "description": "Pengelolaan driver hardware Windows, verifikasi digital signature.",
-      "bytes": 914,
+      "bytes": 934,
       "has_extras": false
     },
     {
@@ -2070,7 +2479,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ecc-research-first-coding/SKILL.md",
       "description": "Protokol riset menyeluruh sebelum pengkodean dari affaan-m/ECC.",
-      "bytes": 1156,
+      "bytes": 1176,
       "has_extras": false
     },
     {
@@ -2078,7 +2487,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/elasticsearch-kibana/SKILL.md",
       "description": "Pengindeksan teks penuh (full-text search).",
-      "bytes": 937,
+      "bytes": 957,
       "has_extras": false
     },
     {
@@ -2086,7 +2495,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/electron-desktop-apps/SKILL.md",
       "description": "Pembuatan aplikasi desktop cross-platform berbasis web technologies.",
-      "bytes": 960,
+      "bytes": 980,
       "has_extras": false
     },
     {
@@ -2094,7 +2503,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/evasion-edr-antivirus/SKILL.md",
       "description": "Teknik analisis mekanisme deteksi EDR/AV.",
-      "bytes": 915,
+      "bytes": 935,
       "has_extras": false
     },
     {
@@ -2102,7 +2511,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/event-viewer-log-auditor/SKILL.md",
       "description": "Audit dan analisis mendalam log event Windows.",
-      "bytes": 897,
+      "bytes": 917,
       "has_extras": false
     },
     {
@@ -2110,7 +2519,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/executive-presentation-powerpoint-designer/SKILL.md",
       "description": "Modul standar perancangan presentasi visual eksekutif kelas dunia (Apple Keynote, McKinsey, Tesla, dan Industrial Engineering standard) untuk PowerPoint (.pptx). Mengeliminasi desain amatir, monoton, dan kaku, serta menerapkan arsitektur layout Bento-Grid, tipografi presisi, micro-components (pill badges, KPI hero metrics, visual steppers), dan palet warna kontras tinggi.",
-      "bytes": 2139,
+      "bytes": 2168,
       "has_extras": false
     },
     {
@@ -2118,7 +2527,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/fastboot-bootloader-unlock/SKILL.md",
       "description": "Prosedur flashing partisi firmware Android, boot image patching.",
-      "bytes": 917,
+      "bytes": 937,
       "has_extras": false
     },
     {
@@ -2126,7 +2535,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ffmpeg-video-transcoder/SKILL.md",
       "description": "Konversi format, re-encoding kompresi tinggi (H.264/HEVC/AV1).",
-      "bytes": 914,
+      "bytes": 934,
       "has_extras": false
     },
     {
@@ -2134,7 +2543,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/firewall-hardening/SKILL.md",
       "description": "Konfigurasi aturan firewall Windows Defender dan iptables.",
-      "bytes": 911,
+      "bytes": 931,
       "has_extras": false
     },
     {
@@ -2142,7 +2551,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/flash-actionscript-hacking/SKILL.md",
       "description": "Dekompilasi file SWF, pengeditan bytecode ActionScript 2/3.",
-      "bytes": 913,
+      "bytes": 933,
       "has_extras": false
     },
     {
@@ -2150,7 +2559,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/fuzzing-afl-libfuzzer/SKILL.md",
       "description": "Pencarian bug dan crash otomatis pada binary tertutup.",
-      "bytes": 940,
+      "bytes": 960,
       "has_extras": false
     },
     {
@@ -2158,7 +2567,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/fuzzing-api-ffuf-gobuster/SKILL.md",
       "description": "Fuzzing direktori dan endpoint API berkecepatan tinggi.",
-      "bytes": 905,
+      "bytes": 925,
       "has_extras": false
     },
     {
@@ -2166,7 +2575,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/game-engine-editor-mcp/SKILL.md",
       "description": "Kontrol editor game engine (Unity & Unreal Engine) via remote API &.",
-      "bytes": 710,
+      "bytes": 723,
       "has_extras": false
     },
     {
@@ -2174,7 +2583,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/gemini-hardware-telemetry-governor/SKILL.md",
       "description": "Autonomous hardware resource and constraint supervisor for Gemini. Governs AMD Ryzen 5 5600, RX 580 4GB VRAM ceiling, 16GB dual-channel RAM, 60% keyboard restrictions, BitLocker D: status, and ADB Samsung Galaxy A16 connection.",
-      "bytes": 2132,
+      "bytes": 2165,
       "has_extras": false
     },
     {
@@ -2182,7 +2591,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/git-version-control-pro/SKILL.md",
       "description": "Manajemen repository Git tingkat lanjut: rebase, cherry-pick.",
-      "bytes": 915,
+      "bytes": 935,
       "has_extras": false
     },
     {
@@ -2190,7 +2599,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/golang-concurrency/SKILL.md",
       "description": "Pengembangan microservice dan tool jaringan berkecepatan tinggi.",
-      "bytes": 901,
+      "bytes": 921,
       "has_extras": false
     },
     {
@@ -2198,7 +2607,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/graphql-api-design/SKILL.md",
       "description": "Perancangan skema API GraphQL, resolusi query/mutation.",
-      "bytes": 942,
+      "bytes": 962,
       "has_extras": false
     },
     {
@@ -2206,7 +2615,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/group-policy-hardening/SKILL.md",
       "description": "Penerapan kebijakan Group Policy (GPO) lokal untuk mengunci celah.",
-      "bytes": 916,
+      "bytes": 936,
       "has_extras": false
     },
     {
@@ -2214,7 +2623,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/grpc-protobuf-rpc/SKILL.md",
       "description": "Komunikasi antar-layanan microservice berlatensi mikrodetik.",
-      "bytes": 943,
+      "bytes": 963,
       "has_extras": false
     },
     {
@@ -2222,7 +2631,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/gta-script-hook/SKILL.md",
       "description": "Pengembangan skrip trainer dan plugin C++/Lua menggunakan Script Hook.",
-      "bytes": 898,
+      "bytes": 918,
       "has_extras": false
     },
     {
@@ -2230,7 +2639,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/hlsl-glsl-shader-dev/SKILL.md",
       "description": "Pembuatan efek visual, pencahayaan PBR (Physically Based Rendering).",
-      "bytes": 963,
+      "bytes": 983,
       "has_extras": false
     },
     {
@@ -2238,7 +2647,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/honeypot-deployment/SKILL.md",
       "description": "Penyusunan sensor perangkap serangan (honeypot) untuk merekam taktik.",
-      "bytes": 960,
+      "bytes": 980,
       "has_extras": false
     },
     {
@@ -2246,7 +2655,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/huggingface-transformers/SKILL.md",
       "description": "Fine-tuning dan inferensi model bahasa transformer.",
-      "bytes": 945,
+      "bytes": 965,
       "has_extras": false
     },
     {
@@ -2254,7 +2663,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/infographic-data-visualizer/SKILL.md",
       "description": "Modul visualisasi data dan infografis keteknikan grafika tingkat lanjut. Mengonversi tabel angka, alur operasional bengkel, dan data telemetri mesin ke dalam visualisasi berstandar infografis modern (KPI Hero Cards, Pipeline Stepper, Radar/Gauge Meter, and Diagnostic Overlays).",
-      "bytes": 1247,
+      "bytes": 1266,
       "has_extras": false
     },
     {
@@ -2262,7 +2671,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/iot-firmware-hacking/SKILL.md",
       "description": "Ekstraksi firmware IoT menggunakan Binwalk, emulasi QEMU MIPS/ARM.",
-      "bytes": 956,
+      "bytes": 976,
       "has_extras": false
     },
     {
@@ -2270,7 +2679,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/iptables-ufw-firewall/SKILL.md",
       "description": "Konfigurasi firewall Linux iptables dan UFW untuk filtrasi paket.",
-      "bytes": 905,
+      "bytes": 925,
       "has_extras": false
     },
     {
@@ -2278,7 +2687,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/java-jvm-internals/SKILL.md",
       "description": "Arsitektur JVM Java, bytecode engineering, garbage collection tuning.",
-      "bytes": 907,
+      "bytes": 927,
       "has_extras": false
     },
     {
@@ -2286,7 +2695,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/javascript-nodejs-pro/SKILL.md",
       "description": "Pengembangan backend Node.js non-blocking I/O, event loop profiling.",
-      "bytes": 923,
+      "bytes": 943,
       "has_extras": false
     },
     {
@@ -2294,7 +2703,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/kafka-event-streaming/SKILL.md",
       "description": "Arsitektur pemrosesan streaming pesan berkapasitas jutaan event per.",
-      "bytes": 959,
+      "bytes": 979,
       "has_extras": false
     },
     {
@@ -2302,7 +2711,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/keyboard-60-ergonomic-shortcuts/SKILL.md",
       "description": "Pemetaan shortcut cerdas keyboard 60 persen pengganti F1-F12 dan numpad.",
-      "bytes": 2310,
+      "bytes": 2375,
       "has_extras": false
     },
     {
@@ -2310,7 +2719,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/kubernetes-k8s-cluster/SKILL.md",
       "description": "Orkestrasikan pod container, deployment rollouts, service mesh.",
-      "bytes": 953,
+      "bytes": 973,
       "has_extras": false
     },
     {
@@ -2318,7 +2727,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/langchain-agentic-flows/SKILL.md",
       "description": "Pembangunan alur agen AI autonomous, chaining tools, memory buffer.",
-      "bytes": 958,
+      "bytes": 978,
       "has_extras": false
     },
     {
@@ -2326,7 +2735,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/linux-kernel-tuning/SKILL.md",
       "description": "Tuning parameter kernel Linux via sysctl.",
-      "bytes": 902,
+      "bytes": 922,
       "has_extras": false
     },
     {
@@ -2334,7 +2743,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/lora-fine-tuning/SKILL.md",
       "description": "Fine-tuning efisien parameter rendah (LoRA / QLoRA) pada model LLM.",
-      "bytes": 965,
+      "bytes": 985,
       "has_extras": false
     },
     {
@@ -2342,7 +2751,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/love2d-engine-hacking/SKILL.md",
       "description": "Ekstraksi, dekompilasi bytecode Lua 5.1.",
-      "bytes": 874,
+      "bytes": 894,
       "has_extras": false
     },
     {
@@ -2350,7 +2759,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/lua-embedded-scripting/SKILL.md",
       "description": "Penulisan skrip Lua ringkas dan berkecepatan tinggi untuk embedding.",
-      "bytes": 912,
+      "bytes": 932,
       "has_extras": false
     },
     {
@@ -2358,7 +2767,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/magisk-root-modules/SKILL.md",
       "description": "Manajemen modul root Magisk/KernelSU, zygisk injection.",
-      "bytes": 905,
+      "bytes": 925,
       "has_extras": false
     },
     {
@@ -2366,7 +2775,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/mcp-app-integrator-pro/SKILL.md",
       "description": "Arsitektur integrasi server Model Context Protocol (MCP) ke aplikasi.",
-      "bytes": 985,
+      "bytes": 1002,
       "has_extras": false
     },
     {
@@ -2374,7 +2783,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/mcp-sequential-thinking/SKILL.md",
       "description": "Protokol penalaran berurutan dinamis.",
-      "bytes": 1146,
+      "bytes": 1166,
       "has_extras": false
     },
     {
@@ -2382,7 +2791,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/media-creative-suite-mcp/SKILL.md",
       "description": "Automasi aplikasi multimedia & desain kreatif.",
-      "bytes": 700,
+      "bytes": 713,
       "has_extras": false
     },
     {
@@ -2390,7 +2799,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/metasploit-framework/SKILL.md",
       "description": "Framework penetrasi keamanan Metasploit untuk audit celah sistem.",
-      "bytes": 919,
+      "bytes": 939,
       "has_extras": false
     },
     {
@@ -2398,7 +2807,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/mimikatz-lsass-defense/SKILL.md",
       "description": "Analisis proteksi proses LSASS, audit Windows Credential Guard.",
-      "bytes": 915,
+      "bytes": 935,
       "has_extras": false
     },
     {
@@ -2406,7 +2815,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/minecraft-forge-fabric/SKILL.md",
       "description": "Pengembangan dan konfigurasi mod Minecraft Java Edition.",
-      "bytes": 899,
+      "bytes": 919,
       "has_extras": false
     },
     {
@@ -2414,7 +2823,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/mongodb-nosql-sharding/SKILL.md",
       "description": "Desain skema dokumen fleksibel, pipeline agregasi data.",
-      "bytes": 931,
+      "bytes": 951,
       "has_extras": false
     },
     {
@@ -2422,7 +2831,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/multitalent-autonomous-core/SKILL.md",
       "description": "Core serbaguna taktis untuk Komandan DAFFA. Mencakup scripting, automasi Windows/Linux, modding, forensic ADB/Android, reverse engineering, dan efisiensi token maksimal.",
-      "bytes": 1524,
+      "bytes": 1547,
       "has_extras": false
     },
     {
@@ -2430,7 +2839,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/mysql-innodb-optimizer/SKILL.md",
       "description": "Optimasi query SQL kompleks, index b-tree tuning.",
-      "bytes": 945,
+      "bytes": 965,
       "has_extras": false
     },
     {
@@ -2438,7 +2847,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/neo4j-graph-database/SKILL.md",
       "description": "Pemodelan graf relasional menggunakan Cypher query language.",
-      "bytes": 958,
+      "bytes": 978,
       "has_extras": false
     },
     {
@@ -2446,7 +2855,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/nmap-port-scanner/SKILL.md",
       "description": "Pemindaian port jaringan, deteksi versi layanan.",
-      "bytes": 887,
+      "bytes": 907,
       "has_extras": false
     },
     {
@@ -2454,7 +2863,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ntfs-file-permissions/SKILL.md",
       "description": "Manajemen Access Control List (ACL) NTFS.",
-      "bytes": 885,
+      "bytes": 905,
       "has_extras": false
     },
     {
@@ -2462,7 +2871,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/obs-studio-streaming-tuner/SKILL.md",
       "description": "Optimalisasi konfigurasi encoder OBS Studio (AMD AMF encoder).",
-      "bytes": 922,
+      "bytes": 942,
       "has_extras": false
     },
     {
@@ -2470,7 +2879,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ocr-tesseract-computer-vision/SKILL.md",
       "description": "Ekstraksi teks dari gambar dan tangkapan layar menggunakan engine OCR.",
-      "bytes": 913,
+      "bytes": 933,
       "has_extras": false
     },
     {
@@ -2478,7 +2887,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ollama-local-llm-tuning/SKILL.md",
       "description": "Konfigurasi model AI lokal Ollama (Hermes, Llama).",
-      "bytes": 899,
+      "bytes": 919,
       "has_extras": false
     },
     {
@@ -2486,7 +2895,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/opencv-image-processing/SKILL.md",
       "description": "Pemrosesan citra digital OpenCV: filter warna, deteksi kontur.",
-      "bytes": 914,
+      "bytes": 934,
       "has_extras": false
     },
     {
@@ -2494,7 +2903,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/opengl-shader-programming/SKILL.md",
       "description": "Pemrograman pipeline grafis OpenGL modern, Vertex/Fragment shaders.",
-      "bytes": 958,
+      "bytes": 978,
       "has_extras": false
     },
     {
@@ -2502,7 +2911,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/osint-reconnaissance/SKILL.md",
       "description": "Teknik pengumpulan intelijen sumber terbuka (OSINT) untuk pemetaan.",
-      "bytes": 926,
+      "bytes": 946,
       "has_extras": false
     },
     {
@@ -2510,7 +2919,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/packet-injection-defense/SKILL.md",
       "description": "Analisis integritas paket raw socket: deteksi serangan ARP spoofing.",
-      "bytes": 722,
+      "bytes": 739,
       "has_extras": false
     },
     {
@@ -2518,7 +2927,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/pe-header-analyzer/SKILL.md",
       "description": "Analisis struktur file PE (Portable Executable), section headers.",
-      "bytes": 926,
+      "bytes": 946,
       "has_extras": false
     },
     {
@@ -2526,7 +2935,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/perl-regex-mastery/SKILL.md",
       "description": "Pemrosesan teks skala besar dan parsing log menggunakan regular.",
-      "bytes": 890,
+      "bytes": 910,
       "has_extras": false
     },
     {
@@ -2534,7 +2943,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/phishing-header-triage/SKILL.md",
       "description": "Analisis forensik header email phishing, verifikasi autentikasi SPF.",
-      "bytes": 924,
+      "bytes": 944,
       "has_extras": false
     },
     {
@@ -2542,7 +2951,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/php-web-backend/SKILL.md",
       "description": "Pengembangan backend PHP 8+, optimasi OPcache, composer packaging.",
-      "bytes": 908,
+      "bytes": 928,
       "has_extras": false
     },
     {
@@ -2550,7 +2959,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/physics-engine-bullet-physx/SKILL.md",
       "description": "Integrasi simulasi fisika rigid-body, collision detection, raycasting.",
-      "bytes": 964,
+      "bytes": 984,
       "has_extras": false
     },
     {
@@ -2558,7 +2967,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ponytail-senior-pragmatism/SKILL.md",
       "description": "Filosofi arsitektur minimalis pragmatis dari DietrichGebert/ponytail.",
-      "bytes": 1188,
+      "bytes": 1208,
       "has_extras": false
     },
     {
@@ -2566,7 +2975,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/postgresql-dba-master/SKILL.md",
       "description": "Administrasi PostgreSQL, tuning vacuuming.",
-      "bytes": 935,
+      "bytes": 955,
       "has_extras": false
     },
     {
@@ -2574,7 +2983,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/powershell-automation-pro/SKILL.md",
       "description": "Skrip PowerShell tingkat lanjut, pipeline opt, WMI/CIM querying.",
-      "bytes": 910,
+      "bytes": 930,
       "has_extras": false
     },
     {
@@ -2582,7 +2991,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/presentation-aesthetic-visual-hierarchy/SKILL.md",
       "description": "Standar estetika desain grafis dan hierarki visual tingkat lanjut untuk slide presentasi akademik dan profesional. Meliputi aturan rasio warna 60-30-10, ruang negatif (negative space), dynamic visual rhythm, kartu bertingkat (layered cards), dan eliminasi tampilan kaku.",
-      "bytes": 1763,
+      "bytes": 1790,
       "has_extras": false
     },
     {
@@ -2590,7 +2999,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/privilege-escalation/SKILL.md",
       "description": "Analisis jalur eskalasi hak akses sistem (PrivEsc) pada Windows.",
-      "bytes": 911,
+      "bytes": 931,
       "has_extras": false
     },
     {
@@ -2598,7 +3007,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/procedural-generation-noise/SKILL.md",
       "description": "Pembuatan dunia, peta, dan dungeon tak terbatas menggunakan algoritma.",
-      "bytes": 983,
+      "bytes": 1003,
       "has_extras": false
     },
     {
@@ -2606,7 +3015,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/prompt-engineering-pro/SKILL.md",
       "description": "Perancangan prompt sistem AI berstruktur tinggi.",
-      "bytes": 896,
+      "bytes": 916,
       "has_extras": false
     },
     {
@@ -2614,7 +3023,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/pwa-service-workers/SKILL.md",
       "description": "Implementasi Progressive Web Apps (PWA), offline caching.",
-      "bytes": 953,
+      "bytes": 973,
       "has_extras": false
     },
     {
@@ -2622,7 +3031,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/python-core-mastery/SKILL.md",
       "description": "Pemrograman Python tingkat mahir: generator, decorator.",
-      "bytes": 911,
+      "bytes": 931,
       "has_extras": false
     },
     {
@@ -2630,7 +3039,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/pytorch-deep-learning/SKILL.md",
       "description": "Pengembangan model neural network, tensor computation.",
-      "bytes": 941,
+      "bytes": 961,
       "has_extras": false
     },
     {
@@ -2638,7 +3047,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/radare2-binary-analysis/SKILL.md",
       "description": "Framework reverse engineering Radare2/Rizin berbasis command line.",
-      "bytes": 896,
+      "bytes": 916,
       "has_extras": false
     },
     {
@@ -2646,7 +3055,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ram-speed-timing-optimizer/SKILL.md",
       "description": "Analisis alokasi memory RAM 16GB dual-channel.",
-      "bytes": 900,
+      "bytes": 920,
       "has_extras": false
     },
     {
@@ -2654,7 +3063,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/react-nextjs-pro/SKILL.md",
       "description": "Pengembangan frontend React modern.",
-      "bytes": 924,
+      "bytes": 944,
       "has_extras": false
     },
     {
@@ -2662,7 +3071,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/redis-inmemory-caching/SKILL.md",
       "description": "Penerapan caching latensi mikrodetik.",
-      "bytes": 928,
+      "bytes": 948,
       "has_extras": false
     },
     {
@@ -2670,7 +3079,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/retro-emulator-romhack/SKILL.md",
       "description": "Modifikasi ROM game retro (NES, SNES, GBA, PS1), patching IPS/UPS.",
-      "bytes": 895,
+      "bytes": 915,
       "has_extras": false
     },
     {
@@ -2678,7 +3087,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/rop-chain-builder/SKILL.md",
       "description": "Penyusunan Return-Oriented Programming (ROP) chains untuk mem-bypass.",
-      "bytes": 949,
+      "bytes": 969,
       "has_extras": false
     },
     {
@@ -2686,7 +3095,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ruby-automation-gem/SKILL.md",
       "description": "Automasi skrip dan pengolahan data menggunakan sintaks elegan Ruby.",
-      "bytes": 888,
+      "bytes": 908,
       "has_extras": false
     },
     {
@@ -2694,7 +3103,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/rust-memory-safety/SKILL.md",
       "description": "Pemrograman Rust dengan ownership model, zero-cost abstractions.",
-      "bytes": 918,
+      "bytes": 938,
       "has_extras": false
     },
     {
@@ -2702,7 +3111,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/scrcpy-screen-mirroring/SKILL.md",
       "description": "Mirroring layar Android berlatensi sangat rendah ke PC dan kontrol.",
-      "bytes": 902,
+      "bytes": 922,
       "has_extras": false
     },
     {
@@ -2710,7 +3119,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/secure-code-review-pro/SKILL.md",
       "description": "Audit kode statis (SAST): identifikasi kerentanan injeksi.",
-      "bytes": 724,
+      "bytes": 741,
       "has_extras": false
     },
     {
@@ -2718,7 +3127,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/selenium-playwright-automation/SKILL.md",
       "description": "Otomasi browser headless untuk scraping konten JavaScript dinamis.",
-      "bytes": 915,
+      "bytes": 935,
       "has_extras": false
     },
     {
@@ -2726,7 +3135,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/service-background-optimizer/SKILL.md",
       "description": "Penyusunan profil Windows Services, penonaktifan service telemetri.",
-      "bytes": 918,
+      "bytes": 938,
       "has_extras": false
     },
     {
@@ -2734,7 +3143,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/skyrim-creation-kit/SKILL.md",
       "description": "Manajemen mod Bethesda, penulisan script Papyrus.",
-      "bytes": 892,
+      "bytes": 912,
       "has_extras": false
     },
     {
@@ -2742,7 +3151,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/smart-disk-health-monitor/SKILL.md",
       "description": "Pemantauan atribut S.M.A.R.T drive SSD/HDD, deteksi bad sector.",
-      "bytes": 919,
+      "bytes": 939,
       "has_extras": false
     },
     {
@@ -2750,7 +3159,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/soc-incident-response/SKILL.md",
       "description": "Prosedur mitigasi insiden keamanan siber, live memory triage.",
-      "bytes": 958,
+      "bytes": 978,
       "has_extras": false
     },
     {
@@ -2758,7 +3167,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/source-engine-modding/SKILL.md",
       "description": "Pembuatan skrip, mod model, dan console command tuning untuk game.",
-      "bytes": 906,
+      "bytes": 926,
       "has_extras": false
     },
     {
@@ -2766,7 +3175,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/sql-injection-defense/SKILL.md",
       "description": "Analisis kerentanan SQL Injection, teknik parameterized queries.",
-      "bytes": 920,
+      "bytes": 940,
       "has_extras": false
     },
     {
@@ -2774,15 +3183,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ssh-server-hardening/SKILL.md",
       "description": "Pengamanan server OpenSSH, konfigurasi key-based authentication.",
-      "bytes": 917,
-      "has_extras": false
-    },
-    {
-      "name": "stable-diffusion-comfyui",
-      "tier": "archived-unused",
-      "path": "archived-unused/stable-diffusion-comfyui/SKILL.md",
-      "description": "Generasi gambar AI beresolusi tinggi, checkpoint pruning, ControlNet.",
-      "bytes": 968,
+      "bytes": 937,
       "has_extras": false
     },
     {
@@ -2790,7 +3191,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/stardew-smapi-modding/SKILL.md",
       "description": "Pembuatan mod C# dan pengelolaan plugin SMAPI untuk game Stardew.",
-      "bytes": 908,
+      "bytes": 928,
       "has_extras": false
     },
     {
@@ -2798,7 +3199,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/steganography-expert/SKILL.md",
       "description": "Penyembunyian dan ekstraksi pesan rahasia di dalam file media.",
-      "bytes": 904,
+      "bytes": 924,
       "has_extras": false
     },
     {
@@ -2806,7 +3207,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/subdomain-takeover-auditor/SKILL.md",
       "description": "Pendeteksian dangling DNS records (CNAME).",
-      "bytes": 896,
+      "bytes": 916,
       "has_extras": false
     },
     {
@@ -2814,7 +3215,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/superpowers-tdd-methodology/SKILL.md",
       "description": "Metodologi rekayasa perangkat lunak agen TDD.",
-      "bytes": 1147,
+      "bytes": 1167,
       "has_extras": false
     },
     {
@@ -2822,7 +3223,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/sysinternals-troubleshooting/SKILL.md",
       "description": "Diagnostik sistem Windows menggunakan Sysinternals suite.",
-      "bytes": 915,
+      "bytes": 935,
       "has_extras": false
     },
     {
@@ -2830,7 +3231,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/systemd-service-manager/SKILL.md",
       "description": "Pembuatan unit service systemd Linux, timer background.",
-      "bytes": 888,
+      "bytes": 908,
       "has_extras": false
     },
     {
@@ -2838,7 +3239,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/tailwind-css-architect/SKILL.md",
       "description": "Perancangan sistem desain web modular, atomic utility styling.",
-      "bytes": 950,
+      "bytes": 970,
       "has_extras": false
     },
     {
@@ -2846,7 +3247,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/task-scheduler-automation/SKILL.md",
       "description": "Pembuatan dan pengelolaan tugas terjadwal Windows (Task Scheduler).",
-      "bytes": 927,
+      "bytes": 947,
       "has_extras": false
     },
     {
@@ -2854,7 +3255,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/tauri-rust-desktop/SKILL.md",
       "description": "Pembangunan aplikasi desktop ultra-ringan dan aman.",
-      "bytes": 942,
+      "bytes": 962,
       "has_extras": false
     },
     {
@@ -2862,7 +3263,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/tensorflow-keras-neural/SKILL.md",
       "description": "Perancangan arsitektur deep learning, layer convolutional/recurrent.",
-      "bytes": 957,
+      "bytes": 977,
       "has_extras": false
     },
     {
@@ -2870,7 +3271,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/terraform-iac-automation/SKILL.md",
       "description": "Penyusunan deklarasi infrastruktur cloud otomatis.",
-      "bytes": 934,
+      "bytes": 954,
       "has_extras": false
     },
     {
@@ -2878,7 +3279,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/threat-hunting-sysmon/SKILL.md",
       "description": "Pendeteksian aktivitas mencurigakan berbasis telemetri Sysmon.",
-      "bytes": 944,
+      "bytes": 964,
       "has_extras": false
     },
     {
@@ -2886,7 +3287,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/threat-modeling-stride/SKILL.md",
       "description": "Pemodelan ancaman arsitektur aplikasi menggunakan metodologi STRIDE.",
-      "bytes": 692,
+      "bytes": 709,
       "has_extras": false
     },
     {
@@ -2894,7 +3295,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/threejs-webgl-3d/SKILL.md",
       "description": "Rendering grafis 3D interaktif di browser web menggunakan Three.js.",
-      "bytes": 954,
+      "bytes": 974,
       "has_extras": false
     },
     {
@@ -2902,15 +3303,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/token-compressor-optimizer/SKILL.md",
       "description": "Metodologi pemadatan konteks (token compression).",
-      "bytes": 1375,
-      "has_extras": false
-    },
-    {
-      "name": "typescript-advanced",
-      "tier": "archived-unused",
-      "path": "archived-unused/typescript-advanced/SKILL.md",
-      "description": "Pengembangan TypeScript dengan type system ketat.",
-      "bytes": 917,
+      "bytes": 1398,
       "has_extras": false
     },
     {
@@ -2918,7 +3311,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/ue4-unreal-modding/SKILL.md",
       "description": "Modifikasi game Unreal Engine 4 dan 5 menggunakan UE4SS.",
-      "bytes": 1690,
+      "bytes": 1725,
       "has_extras": false
     },
     {
@@ -2926,7 +3319,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/unity-bepinex-modding/SKILL.md",
       "description": "Modifikasi game Unity berbasis C# dan Mono/IL2CPP menggunakan BepInEx.",
-      "bytes": 910,
+      "bytes": 930,
       "has_extras": false
     },
     {
@@ -2934,7 +3327,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/unreal-cpp-gameplay/SKILL.md",
       "description": "Penulisan logika gameplay performa tinggi menggunakan Unreal Engine.",
-      "bytes": 954,
+      "bytes": 974,
       "has_extras": false
     },
     {
@@ -2942,7 +3335,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/vector-database-rag/SKILL.md",
       "description": "Arsitektur Retrieval-Augmented Generation (RAG) menggunakan vector.",
-      "bytes": 973,
+      "bytes": 993,
       "has_extras": false
     },
     {
@@ -2950,7 +3343,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/video-gameplay-recording-tuner/SKILL.md",
       "description": "Optimalisasi encoder OBS Studio dan AMD AMF hardware encoder 60FPS tanpa lag.",
-      "bytes": 1921,
+      "bytes": 1963,
       "has_extras": false
     },
     {
@@ -2958,7 +3351,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/video-upscaling-enhancement/SKILL.md",
       "description": "Peningkatan resolusi dan ketajaman video menggunakan AI upscaler.",
-      "bytes": 914,
+      "bytes": 934,
       "has_extras": false
     },
     {
@@ -2966,7 +3359,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/vim-terminal-editor/SKILL.md",
       "description": "Navigasi kilat dan pengeditan teks kode di dalam terminal Linux.",
-      "bytes": 898,
+      "bytes": 918,
       "has_extras": false
     },
     {
@@ -2974,7 +3367,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/vue-nuxt-framework/SKILL.md",
       "description": "Pembangunan antarmuka reaktif menggunakan Vue 3 Composition API.",
-      "bytes": 938,
+      "bytes": 958,
       "has_extras": false
     },
     {
@@ -2982,7 +3375,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/vulkan-compute-shaders/SKILL.md",
       "description": "Pemrograman komputasi paralel GPU berbasis Vulkan compute shaders.",
-      "bytes": 959,
+      "bytes": 979,
       "has_extras": false
     },
     {
@@ -2990,7 +3383,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/web-scraping-crawler/SKILL.md",
       "description": "Pembuatan web scraper tangguh menggunakan BeautifulSoup, requests.",
-      "bytes": 911,
+      "bytes": 931,
       "has_extras": false
     },
     {
@@ -2998,7 +3391,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/wifi-security-analysis/SKILL.md",
       "description": "Analisis keamanan jaringan nirkabel (WPA2/WPA3), deteksi rogue AP.",
-      "bytes": 911,
+      "bytes": 931,
       "has_extras": false
     },
     {
@@ -3006,7 +3399,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/wifi-wpa-handshake-cracking/SKILL.md",
       "description": "Analisis tangkapan 4-way handshake WPA/WPA2, ekstraksi PMKID.",
-      "bytes": 908,
+      "bytes": 928,
       "has_extras": false
     },
     {
@@ -3014,7 +3407,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/wsl-linux-terminal-master/SKILL.md",
       "description": "Tingkat lanjut untuk mengelola subsistem Linux WSL2 (Ubuntu).",
-      "bytes": 1396,
+      "bytes": 1426,
       "has_extras": false
     },
     {
@@ -3022,7 +3415,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/xxe-xml-injection-defense/SKILL.md",
       "description": "Identifikasi kerentanan XML External Entity (XXE).",
-      "bytes": 910,
+      "bytes": 930,
       "has_extras": false
     },
     {
@@ -3030,7 +3423,7 @@
       "tier": "archived-unused",
       "path": "archived-unused/zero-day-analysis/SKILL.md",
       "description": "Metodologi analisis kerentanan zero-day.",
-      "bytes": 927,
+      "bytes": 947,
       "has_extras": false
     },
     {
@@ -3038,209 +3431,8 @@
       "tier": "archived-unused",
       "path": "archived-unused/zero-hallucination-precision/SKILL.md",
       "description": "Protokol verifikasi berbasis data nyata (Ground-Truth Validation).",
-      "bytes": 1569,
+      "bytes": 1590,
       "has_extras": false
-    },
-    {
-      "name": "fastapi-rest-api",
-      "tier": "on-demand",
-      "description": "Production FastAPI REST API with Pydantic v2, async SQLAlchemy, JWT auth, Docker",
-      "tags": [
-        "python",
-        "fastapi",
-        "rest-api",
-        "backend",
-        "jwt",
-        "docker"
-      ]
-    },
-    {
-      "name": "nextjs-fullstack",
-      "tier": "on-demand",
-      "description": "Next.js 14+ App Router with Server Components, Prisma, NextAuth v5",
-      "tags": [
-        "nextjs",
-        "react",
-        "typescript",
-        "fullstack",
-        "prisma"
-      ]
-    },
-    {
-      "name": "python-web-scraping",
-      "tier": "on-demand",
-      "description": "Python web scraping with httpx async, Playwright, BeautifulSoup, anti-bot techniques",
-      "tags": [
-        "python",
-        "scraping",
-        "playwright",
-        "httpx",
-        "async"
-      ]
-    },
-    {
-      "name": "telegram-bot-python",
-      "tier": "on-demand",
-      "description": "Telegram bot with python-telegram-bot v20+, ConversationHandler FSM, webhooks",
-      "tags": [
-        "telegram",
-        "bot",
-        "python",
-        "fsm",
-        "webhook"
-      ]
-    },
-    {
-      "name": "docker-compose-devops",
-      "tier": "on-demand",
-      "description": "Docker Compose production stacks with health checks, multi-stage Dockerfiles",
-      "tags": [
-        "docker",
-        "docker-compose",
-        "devops",
-        "production"
-      ]
-    },
-    {
-      "name": "github-actions-cicd",
-      "tier": "on-demand",
-      "description": "GitHub Actions CI/CD with matrix builds, Docker GHCR push, SSH deploy",
-      "tags": [
-        "github-actions",
-        "cicd",
-        "docker",
-        "devops"
-      ]
-    },
-    {
-      "name": "supabase-backend",
-      "tier": "on-demand",
-      "description": "Supabase backend with RLS policies, Auth, Realtime, Storage",
-      "tags": [
-        "supabase",
-        "postgresql",
-        "rls",
-        "auth",
-        "realtime"
-      ]
-    },
-    {
-      "name": "flutter-dart-mobile",
-      "tier": "on-demand",
-      "description": "Flutter mobile app with Riverpod, go_router, Dio HTTP, Hive local storage",
-      "tags": [
-        "flutter",
-        "dart",
-        "mobile",
-        "riverpod",
-        "dio"
-      ]
-    },
-    {
-      "name": "redis-caching-patterns",
-      "tier": "on-demand",
-      "description": "Redis patterns: cache-aside, pub/sub, rate limiting, streams, distributed locks",
-      "tags": [
-        "redis",
-        "caching",
-        "pubsub",
-        "rate-limiting"
-      ]
-    },
-    {
-      "name": "git-advanced-workflow",
-      "tier": "on-demand",
-      "description": "Advanced Git: interactive rebase, bisect, hooks, conventional commits, monorepo",
-      "tags": [
-        "git",
-        "workflow",
-        "rebase",
-        "bisect",
-        "hooks"
-      ]
-    },
-    {
-      "name": "postgresql-advanced-sql",
-      "tier": "on-demand",
-      "description": "Advanced PostgreSQL CTEs, window functions, JSONB, full-text search, indexing",
-      "tags": [
-        "postgresql",
-        "sql",
-        "window-functions",
-        "jsonb"
-      ]
-    },
-    {
-      "name": "langchain-rag-pipeline",
-      "tier": "on-demand",
-      "description": "LangChain RAG pipeline with LCEL, vector stores, conversational retrieval, agents",
-      "tags": [
-        "langchain",
-        "rag",
-        "llm",
-        "vector-store",
-        "openai"
-      ]
-    },
-    {
-      "name": "cybersecurity-ctf-solver",
-      "tier": "on-demand",
-      "description": "CTF toolkit: pwntools, format string, RSA attacks, SSTI, XOR analysis",
-      "tags": [
-        "ctf",
-        "pwntools",
-        "exploit",
-        "crypto",
-        "rsa",
-        "web"
-      ]
-    },
-    {
-      "name": "vim-neovim-mastery",
-      "tier": "on-demand",
-      "description": "Vim/Neovim motions, macros, lazy.nvim, LSP, Telescope, productivity",
-      "tags": [
-        "vim",
-        "neovim",
-        "lua",
-        "lsp",
-        "telescope"
-      ]
-    },
-    {
-      "name": "selenium-browser-automation",
-      "tier": "on-demand",
-      "description": "Browser automation with Playwright (sync/async), Selenium, anti-detection",
-      "tags": [
-        "selenium",
-        "playwright",
-        "automation",
-        "browser"
-      ]
-    },
-    {
-      "name": "graphql-api-server",
-      "tier": "on-demand",
-      "description": "GraphQL API with Strawberry Python, Apollo Server JS, DataLoader batching",
-      "tags": [
-        "graphql",
-        "strawberry",
-        "apollo",
-        "dataloader"
-      ]
-    },
-    {
-      "name": "rust-systems-programming",
-      "tier": "on-demand",
-      "description": "Rust ownership, lifetimes, traits, async Tokio, error handling",
-      "tags": [
-        "rust",
-        "systems",
-        "ownership",
-        "async",
-        "tokio"
-      ]
     }
-  ],
-  "updated": "2026-11-29"
+  ]
 }
