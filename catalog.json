@@ -1,11 +1,11 @@
 {
   "repo": "zordanjimbak0-art/astra-skills-vault",
-  "updated_at": "2026-11-29T16:42:37+07:00",
+  "updated_at": "2026-11-29T17:41:37+07:00",
   "counts": {
     "core": 12,
-    "on-demand": 232,
+    "on-demand": 238,
     "archived-unused": 156,
-    "total": 400
+    "total": 406
   },
   "skills": [
     {
@@ -220,9 +220,18 @@
       "name": "api-security-auditing",
       "tier": "on-demand",
       "path": "on-demand/api-security-auditing/SKILL.md",
-      "description": "Audit keamanan endpoint REST & GraphQL: deteksi broken object-level.",
-      "bytes": 734,
-      "has_extras": false
+      "description": "REST and GraphQL API security architecture audit aligned with OWASP API Security Top 10",
+      "bytes": 2109,
+      "has_extras": false,
+      "tags": [
+        "api-security",
+        "owasp-api",
+        "rest",
+        "graphql",
+        "bola",
+        "rate-limiting",
+        "access-control"
+      ]
     },
     {
       "name": "apk-reverse-engineering",
@@ -247,6 +256,24 @@
       "description": "Transkripsi suara otomatis ke teks berbasis AI model OpenAI Whisper.",
       "bytes": 947,
       "has_extras": false
+    },
+    {
+      "name": "auth-rbac-security-review",
+      "tier": "on-demand",
+      "path": "on-demand/auth-rbac-security-review/SKILL.md",
+      "description": "Reviewing authentication, JWT signature verification, OAuth 2.0 state/PKCE, and object-level RBAC/ABAC authorization in code",
+      "bytes": 3043,
+      "has_extras": false,
+      "tags": [
+        "auth",
+        "jwt",
+        "oauth2",
+        "rbac",
+        "bola",
+        "idor",
+        "access-control",
+        "code-audit"
+      ]
     },
     {
       "name": "autogen-conversable-agents",
@@ -339,6 +366,22 @@
       "description": "Analisis memory corruption, penyusunan shellcode, pembajakan EIP/RIP.",
       "bytes": 984,
       "has_extras": false
+    },
+    {
+      "name": "bug-bounty-scope-and-triage",
+      "tier": "on-demand",
+      "path": "on-demand/bug-bounty-scope-and-triage/SKILL.md",
+      "description": "Bug bounty program scope governance, Safe Harbor rules, Python scope matcher, duplicate avoidance, and impact triage workflow",
+      "bytes": 3044,
+      "has_extras": false,
+      "tags": [
+        "bug-bounty",
+        "scope",
+        "triage",
+        "safe-harbor",
+        "security-audit",
+        "governance"
+      ]
     },
     {
       "name": "burp-suite-web-proxy",
@@ -1001,6 +1044,23 @@
       "has_extras": false
     },
     {
+      "name": "http-security-headers-csp",
+      "tier": "on-demand",
+      "path": "on-demand/http-security-headers-csp/SKILL.md",
+      "description": "Auditing and hardening HTTP security headers including CSP, HSTS, strict CORS origin allowlists, and secure session cookies",
+      "bytes": 3275,
+      "has_extras": false,
+      "tags": [
+        "http-headers",
+        "csp",
+        "cors",
+        "hsts",
+        "cookies",
+        "csrf",
+        "web-hardening"
+      ]
+    },
+    {
       "name": "hyper-v-virtualization",
       "tier": "on-demand",
       "path": "on-demand/hyper-v-virtualization/SKILL.md",
@@ -1364,6 +1424,23 @@
       "has_extras": false
     },
     {
+      "name": "owasp-asvs-source-audit",
+      "tier": "on-demand",
+      "path": "on-demand/owasp-asvs-source-audit/SKILL.md",
+      "description": "Source-code security auditing against OWASP ASVS using Semgrep/Bandit static analysis rules and secure remediation patterns",
+      "bytes": 3285,
+      "has_extras": false,
+      "tags": [
+        "owasp",
+        "asvs",
+        "sast",
+        "semgrep",
+        "bandit",
+        "code-review",
+        "static-analysis"
+      ]
+    },
+    {
       "name": "packaging-lab-quality-testing",
       "tier": "on-demand",
       "path": "on-demand/packaging-lab-quality-testing/SKILL.md",
@@ -1378,6 +1455,23 @@
       "description": "Manipulasi dan analisis data tabular Python Pandas.",
       "bytes": 5560,
       "has_extras": false
+    },
+    {
+      "name": "passive-osint-attack-surface",
+      "tier": "on-demand",
+      "path": "on-demand/passive-osint-attack-surface/SKILL.md",
+      "description": "Passive OSINT asset inventory and web architecture mapping using Certificate Transparency, DNS records, and public API specifications",
+      "bytes": 2816,
+      "has_extras": false,
+      "tags": [
+        "osint",
+        "asset-inventory",
+        "attack-surface",
+        "dns",
+        "ct-logs",
+        "openapi",
+        "architecture"
+      ]
     },
     {
       "name": "pbr-texture-baking-mapping",
@@ -1781,6 +1875,23 @@
       "has_extras": false
     },
     {
+      "name": "ssrf-csrf-file-upload-defense",
+      "tier": "on-demand",
+      "path": "on-demand/ssrf-csrf-file-upload-defense/SKILL.md",
+      "description": "Architectural security review and defensive patterns against SSRF, CSRF, and unsafe file upload pipelines",
+      "bytes": 3000,
+      "has_extras": false,
+      "tags": [
+        "ssrf",
+        "csrf",
+        "file-upload",
+        "web-security",
+        "defense",
+        "architecture",
+        "owasp"
+      ]
+    },
+    {
       "name": "ssrf-exploitation-defense",
       "tier": "on-demand",
       "path": "on-demand/ssrf-exploitation-defense/SKILL.md",
@@ -2038,9 +2149,17 @@
       "name": "vulnerability-disclosure-reporting",
       "tier": "on-demand",
       "path": "on-demand/vulnerability-disclosure-reporting/SKILL.md",
-      "description": "Penyusunan laporan audit keamanan berstandar CVSS v3.1: dokumentasi.",
-      "bytes": 771,
-      "has_extras": false
+      "description": "Writing clear, high-signal Bug Bounty and Vulnerability Disclosure reports with CVSS triage criteria and remediation guidance",
+      "bytes": 2342,
+      "has_extras": false,
+      "tags": [
+        "bug-bounty",
+        "vulnerability-disclosure",
+        "reporting",
+        "triage",
+        "cvss",
+        "remediation"
+      ]
     },
     {
       "name": "wasm-edge-runtime",
@@ -2062,9 +2181,17 @@
       "name": "web-security-owasp-audit",
       "tier": "on-demand",
       "path": "on-demand/web-security-owasp-audit/SKILL.md",
-      "description": "Audit kerentanan aplikasi web berbasis OWASP Top 10.",
-      "bytes": 1615,
-      "has_extras": false
+      "description": "Web application security assessment and remediation guide aligned with OWASP Top 10",
+      "bytes": 1994,
+      "has_extras": false,
+      "tags": [
+        "owasp",
+        "web-security",
+        "security-audit",
+        "code-review",
+        "remediation",
+        "hardening"
+      ]
     },
     {
       "name": "webassembly-wasm",

@@ -1,17 +1,36 @@
 ---
 name: api-security-auditing
-description: "Audit keamanan endpoint REST & GraphQL: deteksi broken object-level."
+description: REST and GraphQL API security architecture audit aligned with OWASP API Security Top 10
+tags: [api-security, owasp-api, rest, graphql, bola, rate-limiting, access-control]
+tier: on-demand
+version: 2.0.0
 ---
 
-# 🛡️ API Security Auditing & BOLA Defense
+# API Security Auditing — OWASP API Top 10
 
-Modul keahlian pengujian keamanan API modern untuk mengidentifikasi celah otorisasi dan kebocoran endpoint.
+## 1. Key Assessment Areas
+- **Broken Object Level Authorization (BOLA / API1):** Confirm every resource lookup filters by authenticated owner/tenant ID, not solely the requested resource ID.
+- **Broken Authentication (API2):** Audit token lifetimes, refresh token rotation, strict JWT `algorithms` verification, and account-recovery flows.
+- **Broken Object Property Level Authorization (API3):** Prevent mass assignment by binding request inputs through explicit allowlist DTOs/schemas and excluding internal fields from response models.
+- **Unrestricted Resource Consumption (API4):** Enforce rate limits, pagination upper bounds (`limit <= 100`), GraphQL query depth/complexity caps, and payload size limits.
+- **Broken Function Level Authorization (API5):** Separate administrative endpoints behind explicit role guards instead of relying on hidden routes.
+- **Unsafe API Consumption & SSRF (API7/API10):** Validate outbound webhook URLs and enforce timeouts/schema checks on third-party API responses.
 
-## 1. Fokus Keahlian
-- Audit OWASP API Security Top 10 (BOLA, broken authentication, mass assignment).
-- Analisis integritas token JWT dan pengecekan otorisasi berbasis peran (RBAC).
-- Pengujian rate limiting dan mitigasi automated credential stuffing.
+## 2. GraphQL Hardening Checklist
+```python
+# Enforce max query depth and disable schema introspection in production
+import strawberry
+from strawberry.extensions import QueryDepthLimiter
 
-## 2. Praktik Terbaik
-1. Gunakan Burp Suite atau Postman untuk merekam lalu lintas request API.
-2. Selalu terapkan parameterized request dan validasi ketat pada setiap parameter input.
+schema = strawberry.Schema(
+    query=Query,
+    extensions=[QueryDepthLimiter(max_depth=6)],
+)
+```
+- Disable GraphQL introspection and GraphiQL UI in production environments unless intentionally public.
+- Enforce authorization checks inside resolvers/service layer, not only at top-level routes.
+
+## 3. Remediation Checklist
+- Apply strict schema validation on all JSON request bodies (`extra="forbid"` in Pydantic where appropriate).
+- Return consistent `401`/`403`/`404` responses without leaking internal stack traces or database schema names.
+- Enforce centralized API gateway throttling per user ID and IP.

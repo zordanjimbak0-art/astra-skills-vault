@@ -1,11 +1,11 @@
 # ASTRA Skills Vault
 
-> **400 production-ready AI agent skills** — open source, cross-platform, organized in 3 token-efficient tiers.
+> **406 production-ready AI agent skills** — open source, cross-platform, organized in 3 token-efficient tiers.
 
 A curated library of practical skills for AI coding agents (Antigravity / Gemini, Claude Code, Cursor, Copilot, OpenCode, Ollama). Each skill is a self-contained `SKILL.md` file with workflows, patterns, and production-ready code snippets.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-400-blue)](catalog.json)
+[![Skills](https://img.shields.io/badge/Skills-406-blue)](catalog.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 ---
@@ -77,9 +77,9 @@ python skill_activator.py --use "fastapi"
 | Tier | Location | Count | Description |
 |------|----------|-------|-------------|
 | **Core** | `core/` | 12 | Always-on essential workflows |
-| **On-Demand** | `on-demand/` | 232 | Fetched when needed, auto-cleaned on `--done` |
+| **On-Demand** | `on-demand/` | 238 | Fetched when needed, auto-cleaned on `--done` |
 | **Archived** | `archived-unused/` | 156 | Legacy/niche templates preserved in vault |
-| **Total** | | **400** | Indexed in `catalog.json` |
+| **Total** | | **406** | Indexed in `catalog.json` |
 
 ---
 
@@ -121,7 +121,20 @@ python skill_activator.py --use "fastapi"
 | `selenium-browser-automation` | Playwright sync/async, Selenium, stealth, downloads |
 | `telegram-bot-python` | `python-telegram-bot` v20+, FSM `ConversationHandler`, webhooks |
 
-### Systems, Git & Security
+### Web Security Auditing, Bug Bounty & Hardening
+| Skill | Description |
+|-------|-------------|
+| `bug-bounty-scope-and-triage` | Program scope governance, Safe Harbor, Python scope filter, triage workflow |
+| `passive-osint-attack-surface` | Passive CT log (`crt.sh`), DNS posture, and OpenAPI asset inventory |
+| `owasp-asvs-source-audit` | Source-code review against OWASP ASVS + Semgrep/Bandit SAST rules |
+| `http-security-headers-csp` | CSP, HSTS, strict CORS allowlists, secure cookies, header auditor |
+| `auth-rbac-security-review` | JWT validation hygiene, OAuth2 `state`/PKCE, object-level RBAC/BOLA review |
+| `ssrf-csrf-file-upload-defense` | SSRF egress IP allowlisting, CSRF tokens, and safe file upload design |
+| `web-security-owasp-audit` | OWASP Top 10 web application audit & remediation workflow |
+| `api-security-auditing` | OWASP API Top 10 security audit (BOLA, mass assignment, GraphQL limits) |
+| `vulnerability-disclosure-reporting` | High-signal Bug Bounty / disclosure report structure & triage checklist |
+
+### Systems, Git & Tooling
 | Skill | Description |
 |-------|-------------|
 | `rust-systems-programming` | Ownership, lifetimes, traits, async Tokio, `reqwest` |
@@ -148,12 +161,12 @@ Add this 3-step lifecycle to your `AGENTS.md`, `GEMINI.md`, or `CLAUDE.md`:
 ```text
 astra-skills-vault/
 ├── skill_activator.py          # Universal cross-platform CLI (v5.1)
-├── catalog.json                # Full machine-readable index (400 skills)
+├── catalog.json                # Full machine-readable index (406 skills)
 ├── README.md                   # Documentation
 ├── CONTRIBUTING.md             # Contribution guidelines
 ├── LICENSE                     # MIT License
 ├── core/                       # 12 permanent core skills
-├── on-demand/                  # 232 on-demand skills
+├── on-demand/                  # 238 on-demand skills
 └── archived-unused/            # 156 archived skills
 ```
 
