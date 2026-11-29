@@ -4,7 +4,9 @@
   "counts": {
     "core": 12,
     "on-demand": 209,
-    "archived-unused": 158
+    "archived-unused": 158,
+    "total": 396,
+    "on_demand": 17
   },
   "skills": [
     {
@@ -3038,6 +3040,207 @@
       "description": "Protokol verifikasi berbasis data nyata (Ground-Truth Validation).",
       "bytes": 1569,
       "has_extras": false
+    },
+    {
+      "name": "fastapi-rest-api",
+      "tier": "on-demand",
+      "description": "Production FastAPI REST API with Pydantic v2, async SQLAlchemy, JWT auth, Docker",
+      "tags": [
+        "python",
+        "fastapi",
+        "rest-api",
+        "backend",
+        "jwt",
+        "docker"
+      ]
+    },
+    {
+      "name": "nextjs-fullstack",
+      "tier": "on-demand",
+      "description": "Next.js 14+ App Router with Server Components, Prisma, NextAuth v5",
+      "tags": [
+        "nextjs",
+        "react",
+        "typescript",
+        "fullstack",
+        "prisma"
+      ]
+    },
+    {
+      "name": "python-web-scraping",
+      "tier": "on-demand",
+      "description": "Python web scraping with httpx async, Playwright, BeautifulSoup, anti-bot techniques",
+      "tags": [
+        "python",
+        "scraping",
+        "playwright",
+        "httpx",
+        "async"
+      ]
+    },
+    {
+      "name": "telegram-bot-python",
+      "tier": "on-demand",
+      "description": "Telegram bot with python-telegram-bot v20+, ConversationHandler FSM, webhooks",
+      "tags": [
+        "telegram",
+        "bot",
+        "python",
+        "fsm",
+        "webhook"
+      ]
+    },
+    {
+      "name": "docker-compose-devops",
+      "tier": "on-demand",
+      "description": "Docker Compose production stacks with health checks, multi-stage Dockerfiles",
+      "tags": [
+        "docker",
+        "docker-compose",
+        "devops",
+        "production"
+      ]
+    },
+    {
+      "name": "github-actions-cicd",
+      "tier": "on-demand",
+      "description": "GitHub Actions CI/CD with matrix builds, Docker GHCR push, SSH deploy",
+      "tags": [
+        "github-actions",
+        "cicd",
+        "docker",
+        "devops"
+      ]
+    },
+    {
+      "name": "supabase-backend",
+      "tier": "on-demand",
+      "description": "Supabase backend with RLS policies, Auth, Realtime, Storage",
+      "tags": [
+        "supabase",
+        "postgresql",
+        "rls",
+        "auth",
+        "realtime"
+      ]
+    },
+    {
+      "name": "flutter-dart-mobile",
+      "tier": "on-demand",
+      "description": "Flutter mobile app with Riverpod, go_router, Dio HTTP, Hive local storage",
+      "tags": [
+        "flutter",
+        "dart",
+        "mobile",
+        "riverpod",
+        "dio"
+      ]
+    },
+    {
+      "name": "redis-caching-patterns",
+      "tier": "on-demand",
+      "description": "Redis patterns: cache-aside, pub/sub, rate limiting, streams, distributed locks",
+      "tags": [
+        "redis",
+        "caching",
+        "pubsub",
+        "rate-limiting"
+      ]
+    },
+    {
+      "name": "git-advanced-workflow",
+      "tier": "on-demand",
+      "description": "Advanced Git: interactive rebase, bisect, hooks, conventional commits, monorepo",
+      "tags": [
+        "git",
+        "workflow",
+        "rebase",
+        "bisect",
+        "hooks"
+      ]
+    },
+    {
+      "name": "postgresql-advanced-sql",
+      "tier": "on-demand",
+      "description": "Advanced PostgreSQL CTEs, window functions, JSONB, full-text search, indexing",
+      "tags": [
+        "postgresql",
+        "sql",
+        "window-functions",
+        "jsonb"
+      ]
+    },
+    {
+      "name": "langchain-rag-pipeline",
+      "tier": "on-demand",
+      "description": "LangChain RAG pipeline with LCEL, vector stores, conversational retrieval, agents",
+      "tags": [
+        "langchain",
+        "rag",
+        "llm",
+        "vector-store",
+        "openai"
+      ]
+    },
+    {
+      "name": "cybersecurity-ctf-solver",
+      "tier": "on-demand",
+      "description": "CTF toolkit: pwntools, format string, RSA attacks, SSTI, XOR analysis",
+      "tags": [
+        "ctf",
+        "pwntools",
+        "exploit",
+        "crypto",
+        "rsa",
+        "web"
+      ]
+    },
+    {
+      "name": "vim-neovim-mastery",
+      "tier": "on-demand",
+      "description": "Vim/Neovim motions, macros, lazy.nvim, LSP, Telescope, productivity",
+      "tags": [
+        "vim",
+        "neovim",
+        "lua",
+        "lsp",
+        "telescope"
+      ]
+    },
+    {
+      "name": "selenium-browser-automation",
+      "tier": "on-demand",
+      "description": "Browser automation with Playwright (sync/async), Selenium, anti-detection",
+      "tags": [
+        "selenium",
+        "playwright",
+        "automation",
+        "browser"
+      ]
+    },
+    {
+      "name": "graphql-api-server",
+      "tier": "on-demand",
+      "description": "GraphQL API with Strawberry Python, Apollo Server JS, DataLoader batching",
+      "tags": [
+        "graphql",
+        "strawberry",
+        "apollo",
+        "dataloader"
+      ]
+    },
+    {
+      "name": "rust-systems-programming",
+      "tier": "on-demand",
+      "description": "Rust ownership, lifetimes, traits, async Tokio, error handling",
+      "tags": [
+        "rust",
+        "systems",
+        "ownership",
+        "async",
+        "tokio"
+      ]
     }
-  ]
+  ],
+  "updated": "2026-11-29"
 }

@@ -1,248 +1,206 @@
-# ASTRA AI — Cloud Skills Vault (`zordanjimbak0-art/astra-skills-vault`)
+# 🚀 ASTRA Skills Vault
 
-Gudang terpusat seluruh **Skill ASTRA AI** milik **Komandan DAFFA** untuk menghemat *Customization Token Budget* Antigravity hingga **~87%**.
+> **396 production-ready AI agent skills** — open source, community usable, organized in 3 tiers.
 
-## Ringkasan Kasta Skill
-- **`core/` (12 skill):** Aktif permanen di `D:\Game\.agents\skills` (~350 token total).
-- **`on-demand/` (209 skill):** Skill teknis berguna (Reverse Engineering, Modding, Godot, Video, Prepress, Security, Cloud) — dipanggil langsung dari GitHub kapan saja dibutuhkan (0 token saat *idle*).
-- **`archived-unused/` (158 skill):** Arsip *boilerplate* / teknologi yang jarang dipakai — tersimpan aman di GitHub tanpa membebani SSD & konteks AI.
+A curated library of expert-level skills for AI coding agents (Gemini, Claude, GPT, Cursor, Copilot, etc.). Each skill is a `SKILL.md` file with best practices, code patterns, and production-ready snippets.
 
-## Cara Pakai Cepat (Tanpa Makan Token Permanen)
-```powershell
-# Baca instruksi skill langsung dari GitHub tanpa memasang ke folder lokal (0 token permanen!)
-python D:\Game\DAFFA_PROJECTS\astra_skill_activator.py --read godot-gdscript-game-dev
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Skills](https://img.shields.io/badge/Skills-396-blue)](catalog.json)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-# Cari skill di katalog GitHub
-python D:\Game\DAFFA_PROJECTS\astra_skill_activator.py --search x64dbg
+---
 
-# Pasang sementara skill dari GitHub ke D:\Game\.agents\skills
-python D:\Game\DAFFA_PROJECTS\astra_skill_activator.py godot-gdscript-game-dev
+## 📦 Quick Start
 
-# Kembalikan folder lokal hanya ke 12 Core Skills (Hemat Token Maksimal)
-python D:\Game\DAFFA_PROJECTS\astra_skill_activator.py --prune-to-core
+### Option 1: Automated (Recommended)
+
+```bash
+# Download the universal skill activator
+curl -O https://raw.githubusercontent.com/zordanjimbak0-art/astra-skills-vault/main/skill_activator.py
+
+# Use a skill (fetches from GitHub on-demand, zero bloat)
+python skill_activator.py --use "fastapi"
+# → Fetches the most relevant skill to %TEMP%/astra_github_skills/
+
+# After completing your task, turn it off
+python skill_activator.py --done
+
+# Search available skills
+python skill_activator.py --search "docker"
+
+# List all skills
+python skill_activator.py --list
 ```
 
-## Daftar 12 Core Skills Aktif
-- **`academic-humanizer-anti-ai`** — Parafrase ilmiah anti-Turnitin/GPTZero, burstiness tinggi, dan istilah bengkel grafika PNJ.
-- **`academic-journal-hunter`** — Pencarian jurnal bereputasi Scopus/Sinta/Crossref, verifikasi DOI ground-truth, dan sitasi APA/IEEE.
-- **`adb-phone-automation-companion`** — Automasi ADB Samsung Galaxy A16 (RR8XC026JND), sinkronisasi file, dan Termux Ubuntu.
-- **`blender-game-asset-pipeline`** — Pipeline aset 3D Blender berbasis skrip bpy metrik nyata, shader PBR, LOD, dan ekspor GLTF/FBX.
-- **`cheat-engine-memory-pro`** — Rekayasa memori runtime game, pointer scan, AOB signature, dan Win32 memory hooking.
-- **`daffa-ai-brain`** — Integrasi pusat kendali DAFFA AI Brain V5 dan orkestrasi ekosistem lokal ASTRA.
-- **`game-modder-trainer`** — Pembuatan mod menu, trainer game, dekode save biner, dan injeksi hook kompatibel keyboard 60%.
-- **`illustrator-vector-asset-prep`** — Automasi Adobe Illustrator via JSX/COM untuk outline font, audit CMYK, dan pisau pond cetak.
-- **`msword-academic-automator`** — Otomasi laporan Microsoft Word (.docx) margin PNJ 4-4-3-3, tabel netral, COM PDF, zero blank page.
-- **`pnj-academic-thesis-paper-writer`** — Penyusunan proposal TA, skripsi, dan jurnal Sinta/Scopus standar TGP Politeknik Negeri Jakarta.
-- **`tcg706-quality-improvement-dmaic`** — Prosedur 16 Lembar Praktikum (LP01-LP16) Manajemen Kualitas TCG706, DMAIC, Pareto, FMEA, A3.
-- **`vram-memory-governor-rx580`** — Manajemen batas 4GB VRAM Radeon RX 580 dan optimasi beban kerja AI/grafis anti-stutter.
+### Option 2: Manual Clone
 
-## Daftar On-Demand Useful Skills (`on-demand/`)
-- **`a3-report-dmaic-poster`** — Modul perancangan poster eksekutif A3 Landscape (420 x 297 mm) satu halaman berstandar industri grafika (Toyota & Heidelberg A3 Report) untuk UAS dan Sidang Proyek Akhir Praktikum TCG706.
-- **`adb-platform-tools-pro`** — Automasi perintah ADB tingkat lanjut: dumping bugreport.
-- **`additive-manufacturing-3d-print`** — Modul rekayasa manufaktur aditif 3D printing (FDM & SLA/Resin), parameter slicing (layer height, infill gyroid, wall thickness), toleransi dimensi kemasan, shrinkage allowance polimer, dan kalkulasi biaya prototipe 3D untuk Program Studi TRCDG 3D PNJ.
-- **`after-effects-motion`** — Motion graphics Adobe After Effects, expression scripting.
-- **`ai-report-paper-generator`** — Pembuatan dokumen laporan magang, karya ilmiah, dan Word docx otomatis berstruktur rapi.
-- **`ai-voice-cloning-rvc`** — Pelatihan model sintesis vokal dan voice cloning berbasis AI.
-- **`airflow-orchestration`** — Orkestrasi workflow data Apache Airflow, DAG scheduling.
-- **`amd-radeon-rx580-diagnostics`** — Pemantauan status sensor, clock speed VRAM.
-- **`amd-ryzen-cpu-tuning`** — Manajemen power state prosesor AMD Ryzen 5 5600.
-- **`amsi-patching-analysis`** — Analisis arsitektur AMSI Windows, scanning buffer, dan mitigasi patch memori.
-- **`android-termux-controller`** — Eksekusi terminal jarak jauh, kontrol Termux & Proot Ubuntu Linux.
-- **`anti-debug-bypasser`** — Teknik deteksi dan bypass anti-debugging Windows.
-- **`aob-signature-maker`** — Pembuatan signature Array of Bytes (AOB) unik dengan wildcards.
-- **`apache-spark-bigdata`** — Pemrosesan data besar Apache Spark, RDD transformations, Spark SQL.
-- **`api-security-auditing`** — Audit keamanan endpoint REST & GraphQL: deteksi broken object-level.
-- **`apk-reverse-engineering`** — Dekomplikasi file APK Android menggunakan Apktool dan JADX.
-- **`audio-dsp-vst-plugin`** — Pengembangan plugin audio DSP VST3/CLAP C++ JUCE, biquad filter, dan reverb.
-- **`audio-whisper-speech-transcription`** — Transkripsi suara otomatis ke teks berbasis AI model OpenAI Whisper.
-- **`autogen-conversable-agents`** — Arsitektur agen multi-percakapan Microsoft AutoGen.
-- **`automated-testing-tdd-pytest`** — Modul pengujian perangkat lunak otomatis, Test-Driven Development (TDD Red-Green-Refactor), arsitektur PyTest & Unittest kelas dunia, mocking & dependency isolation, property-based testing, dan uji regresi zero-flakiness.
-- **`aws-cloud-architect`** — Cloud AWS.
-- **`axolotl-llm-trainer`** — Pelatihan model LLM berbasis konfigurasi YAML Axolotl.
-- **`azure-devops-pipeline`** — Pembuatan pipeline CI/CD Azure DevOps, container registry.
-- **`bitlocker-disk-encryption`** — Manajemen volume BitLocker, unlocking skrip otomatis, proteksi TPM.
-- **`blender-mcp-3d-automation`** — Automasi Blender 3D via Python bpy API & MCP: pembuatan mesh.
-- **`blender-procedural-modeling`** — Pemodelan prosedural Blender menggunakan Geometry Nodes.
-- **`blockchain-smart-contracts`** — Pengembangan smart contract Solidity untuk Ethereum.
-- **`buffer-overflow-exploitation`** — Analisis memory corruption, penyusunan shellcode, pembajakan EIP/RIP.
-- **`burp-suite-web-proxy`** — Intercept proxy Burp Suite untuk analisis lalu lintas HTTP/HTTPS.
-- **`bytecode-dotnet-decompiler`** — Dekomplikasi assembly .NET / C# menggunakan dnSpy dan ILSpy.
-- **`capcut-video-automation`** — Automasi CapCut Desktop Pro Suite via MCP & Python draft bridge: inspeksi timeline, auto-relink missing media, auto-edit montase dinamis, AI Script-to-Video (neural voiceover Edge-TTS + subtitle sync), Beat-Sync auto-cut on music drops, silence removal jump-cuts, dan peluncuran aplikasi.
-- **`certificate-ssl-tls`** — Manajemen sertifikat SSL/TLS, Let's Encrypt automation.
-- **`character-rigging-animation-3d`** — Rigging karakter dan mekanikal 3D, weight painting presisi, Inverse Kinematics (IK), armature hierarchy, dan animasi siklus tempur.
-- **`chat-history-auto-backup`** — Pencadangan otomatis bulanan riwayat chat Antigravity ke format arsip ZIP.
-- **`chathistory-token-pruning`** — Kompresi konteks riwayat percakapan LLM, mitigasi Lost-in-the-Middle.
-- **`cicd-github-actions`** — Automasi pipeline CI/CD menggunakan GitHub Actions, workflow matrix.
-- **`clean-code-refactoring-mastery`** — Standar rekayasa kode bersih (Clean Code), refaktorisasi arsitektur, eliminasi code smells, penataan indentasi & estetika sintaks, penerapan prinsip SOLID/DRY/KISS, pengetikan statis (Type Annotations), optimasi performa algoritma, serta protokol audit dan dokumentasi kode kelas dunia.
-- **`cmake-build-systems`** — Konfigurasi sistem build CMake untuk proyek C/C++ multi-platform.
-- **`cobalt-strike-analysis`** — Analisis artefak Cobalt Strike Beacon, dekode konfigurasi C2.
-- **`code-performance-memory-optimizer`** — Modul rekayasa optimasi performa kode, efisiensi memori RAM & VRAM, profiling CPU (cProfile, line_profiler), eliminasi memory leaks (tracemalloc), caching cerdas (LRU/memoization), konkurensi asinkron (asyncio/multiprocessing), serta optimasi kompleksitas algoritma Big-O.
-- **`color-management-prepress-icc`** — Modul teknologi manajemen warna grafika, kalibrasi profil ICC, kalkulasi perbedaan warna Delta E (CIEDE2000), densitometri Status E/T, kalkulasi dot gain (Murray-Davies), trapping pra-cetak, dan sudut raster CMYK untuk mata kuliah Pengantar Teknologi Warna dan Pre-press TRCDG PNJ.
-- **`computer-vision-yolo`** — Deteksi objek real-time menggunakan YOLOv8/YOLOv9.
-- **`crewai-hierarchical-crews`** — Orkestrasi tim agen AI otonom berbasis peran (CrewAI).
-- **`crystal-high-perf`** — Bahasa Crystal dengan sintaks Ruby dan performa C, type inference.
-- **`davinci-resolve-editing`** — Video editing & color grading DaVinci Resolve, Fusion compositing.
-- **`dbt-data-transformation`** — Transformasi data warehouse menggunakan dbt (data build tool).
-- **`deepseek-coder-math-opt`** — Optimasi inferensi model DeepSeek Coder V2 & Math.
-- **`defensive-coding-error-handling`** — Standar rekayasa kode defensif (Defensive Programming), pencegahan crash total, penanganan eksepsi bertarget (Specific Exception Handling), validasi input ketat (Pydantic / Guard Clauses), fail-safe default, dan sistem audit logging terstruktur.
-- **`desktop-automation-hud`** — Merancang dan mengotomasi antarmuka GUI Windows (Tkinter/PyQt).
-- **`dialogue-quest-narrative-system`** — Pohon dialog bercabang (branching dialogue trees), graf misi berbasis node (quest graph), pelacakan objektif, kondisi percabangan reputasi/item, dan event dispatcher naratif.
-- **`disk-forensics-autopsy`** — Forensik disk menggunakan Autopsy/Sleuth Kit, recovery file terhapus.
-- **`django-web-framework`** — Pengembangan web Python Django, ORM query optimization, middleware.
-- **`dns-bind-server`** — Konfigurasi authoritative DNS server BIND9, zone file management.
-- **`dspy-algorithmic-prompting`** — Pemrograman prompt deklaratif dan optimasi algoritmik Stanford DSPy.
-- **`ebpf-network-observability`** — Observabilitas kernel Linux eBPF, XDP packet filtering, dan tracepoint profiling.
-- **`emulator-debugging`** — Debugging game melalui emulator (RetroArch, PCSX2, Dolphin).
-- **`etw-event-tracing-windows`** — Arsitektur Event Tracing for Windows (ETW), ETW-ti provider, dan audit telemetri.
-- **`express-nodejs-api`** — Pembuatan RESTful API dengan Express.js, middleware chain.
-- **`fastapi-async-backend`** — Backend API Python ultra-cepat dengan FastAPI, async/await.
-- **`fastembed-lightweight-embeddings`** — Pembangkitan embedding vektor ringan berbasis ONNX FastEmbed Qdrant.
-- **`figma-ui-design`** — Desain antarmuka pengguna Figma, auto layout, component variants.
-- **`flowchart-iso5807-standardizer`** — Standar resmi notasi diagram alir industri grafika & rekayasa proses berbasis ISO 5807:1985 / ANSI, panduan makna bentuk geometri (terminator, proses, keputusan belah ketupat, I/O jajaran genjang, dokumen gelombang, konektor), aturan panah alir, dan pencegahan kesalahan logika diagram untuk tugas PPIC dan SOP bengkel.
-- **`flutter-mobile-dev`** — Pengembangan aplikasi mobile cross-platform menggunakan Flutter &.
-- **`fmea-ishikawa-diagrammer`** — Modul pembangkit diagram tulang ikan (Fishbone / Ishikawa 5M+1E), pohon analisis 5-Why, dan kalkulasi Risk Priority Number (RPN) Failure Mode and Effects Analysis (FMEA) untuk fase ANALYZE LP09-LP12 TCG706.
-- **`fsharp-dotnet-functional`** — Pemrograman fungsional F# pada .NET, computation expressions.
-- **`fuzzing-win-harness-driver`** — Fuzzing driver kernel Windows dengan harness IOCTL kustom dan Driver Verifier.
-- **`game-3d-modeling-retopology`** — Pemodelan 3D hard-surface & organik game-ready, alur kerja high-to-low poly, retopologi mesh, edge loop flow, dan kontrol polycount budget.
-- **`game-ai-behavior-tree-fsm`** — Perancangan kecerdasan buatan AI musuh game, Finite State Machine (FSM), Behavior Tree, deteksi target cone, dan logika bos bertahap.
-- **`game-asset-ripper`** — Ekstraksi asset game.
-- **`game-audio-modding`** — Modifikasi audio game (Wwise, FMOD bank extraction).
-- **`game-audio-music-adaptive-fmod`** — Sistem musik adaptif & interaktif game (vertical layering, horizontal re-sequencing), transisi intensitas tempur dinamis, audio ducking, low-pass filter saat darah kritis/jeda, dan Web Audio API spatial 3D.
-- **`game-audio-sfx-sound-design`** — Desain audio game dan sintesis efek suara prosedural (laser blaster, ledakan sub-bass, mesin jet plasma, spatial 3D audio) Web Audio API.
-- **`game-camera-cinematic-controller`** — Pengontrol kamera 3D canggih (third-person chase, cockpit, orbit, lock-on framing), pegas inersia lerp, pencegahan tabrakan dinding geometri (occlusion raycast), FOV kick dinamis, dan screen shake multi-frekuensi.
-- **`game-fps-latency-optimizer`** — Tuning timer resolution 0.5ms, DPC latency, dan eliminasi stuttering GPU AMD RX 580.
-- **`game-inventory-loot-economy`** — Sistem inventaris grid (Diablo/Resident Evil), tingkatan kelangkaan item (rarity tiers), tabel drop berbobot, slot perlengkapan, pembuatan modifikasi affix/prefix, dan penyeimbangan ekonomi game.
-- **`game-optimization-profiling-drawcalls`** — Optimasi performa game tingkat lanjut, pemangkasan draw calls GPU, instanced rendering, level of detail (LOD), frustum & occlusion culling, serta profil alokasi VRAM untuk AMD Radeon RX 580 dan Ryzen 5 5600.
-- **`game-save-reverse-engineering`** — Reverse engineering format save file game.
-- **`game-shader-materials-glsl`** — Rekayasa shader material kustom (GLSL/HLSL/Three.js), Fresnel energy shield, hologram scanline, PBR BRDF, dan post-processing bloom.
-- **`game-ui-hud-ux-design`** — Perancangan antarmuka visual UI/HUD game responsif, bilah darah/energi dinamis, teks kerusakan mengambang (floating combat numbers), kompas/radar taktis, menu radial, dan batching render UI performa tinggi.
-- **`game-vfx-particle-systems`** — Perancangan efek visual (VFX) game aksi & sci-fi, sistem partikel GPU, laser trails, ledakan shockwave, dan plasma thruster effects.
-- **`gameplay-combat-systems-design`** — Perancangan sistem pertarungan aksi game, hitbox/hurtbox presisi, combo chains, frame data, invulnerability frames (i-frames), poise/stagger, parry timing, dan dampak visual audio (hitstop).
-- **`gan-image-generation`** — Generative Adversarial Networks (GAN) untuk sintesis gambar.
-- **`gcp-firebase-backend`** — Pengembangan backend serverless Google Cloud Platform & Firebase.
-- **`gemini-autonomous-skill-router`** — Autonomous background skill activation and dynamic token governor for Gemini. Activates on-demand skills silently without prompting the user, maintains low context token consumption, and auto-deactivates when done.
-- **`gemini-filter-aware-engineer`** — Protokol rekayasa cerdas mitigasi false-positive filter Gemini AI, translasi terminologi hacking/modding ke rekayasa perangkat lunak legal & aman, eksekusi zero-censorship tanpa terblokir, dan panduan taktis untuk Komandan DAFFA.
-- **`gemini-speed-execution-engine`** — Ultra-fast single-run batch execution framework for Gemini. Combines multi-step code generation, testing, PDF export, and automatic backup into unified Python scripts. Eliminates back-and-forth exploration loops and spinner hangs.
-- **`gguf-llama-cpp-quantization`** — Kuantisasi model LLM GGUF, llama.cpp kompilasi Vulkan AMD, dan benchmark perplexity.
-- **`ghidra-decompilation`** — Ghidra NSA decompiler untuk reverse engineering binary executable.
-- **`godot-engine-modding`** — Pembedahan dan modifikasi game Godot Engine menggunakan GDScript.
-- **`godot-gdscript-game-dev`** — Pengembangan game lengkap menggunakan Godot Engine 4 (GDScript 2.0), struktur node tree, signals, CharacterBody2D/3D physics, AnimationPlayer/Tree, dan ekspor ringan mandiri.
-- **`graphic-cost-estimator-hpp`** — Modul estimasi biaya produksi grafika, penentuan Harga Pokok Produksi (HPP/COGS) cetak kemasan sablon cup silindris, kalkulasi konsumsi tinta per cm2, biaya afval susut 2%, tarif mesin dan tenaga kerja, penetapan harga jual katalog, dan analisis Break-Even Point (BEP).
-- **`guardrails-ai-validation`** — Validasi deterministik dan penjaga keamanan LLM Guardrails AI & NeMo.
-- **`hardsurface-scifi-vehicle-weapon`** — Pemodelan 3D kendaraan tempur luar angkasa (starfighter, mech) dan senjata futuristik dengan boolean workflow, weighted normals, dan greebles.
-- **`hyper-v-virtualization`** — Manajemen mesin virtual Hyper-V, snapshot, nested virtualization.
-- **`ida-pro-disassembly`** — Disassembler interaktif IDA Pro untuk analisis kode mesin.
-- **`ida-python-scripting`** — Automasi IDA Pro menggunakan IDAPython, scripted analysis.
-- **`instructor-structured-outputs`** — Ekstraksi data terstruktur JSON/Pydantic dari model LLM.
-- **`internship-defense-slide-deck`** — Modul pembuatan slide presentasi sidang magang/praktik industri (PowerPoint .pptx) berstandar eksekutif akademis PNJ, dilengkapi bank pertanyaan dan simulasi tanya jawab (Defense Q&A Simulator) untuk dosen penguji PPIC dan Manajemen Kualitas.
-- **`json-yaml-toml-config`** — Parsing dan validasi file konfigurasi JSON, YAML, TOML.
-- **`jwt-token-cracker-auditor`** — Audit keamanan JSON Web Token (JWT): deteksi kelemahan alg:none.
-- **`k3-safety-graphic-environment`** — Modul keselamatan dan kesehatan kerja (K3) industri percetakan dan pengemasan, analisis risiko HIRADC, Job Safety Analysis (JSA), penanganan bahan kimia berbahaya (B3 solvent/thinner/emulsi), pencegahan bahaya mekanis nip-point mesin cetak, dan pengelolaan limbah lingkungan untuk mata kuliah K3 TRCDG PNJ.
-- **`kernel-driver-exploit`** — Analisis kerentanan ring 0 driver Windows (BYOVD).
-- **`langgraph-multi-agent`** — Orkestrasi multi-agen berbasis state machine grafis siklik.
-- **`laravel-php-framework`** — Full-stack development PHP Laravel, Eloquent ORM, Blade templating.
-- **`latex-typesetting`** — Penyusunan dokumen ilmiah LaTeX, formula matematika, tabel kompleks.
-- **`ldap-directory-services`** — Konfigurasi LDAP directory (OpenLDAP/AD LDS), query filter LDIF.
-- **`lisp-scheme-racket`** — Pemrograman Lisp/Scheme/Racket, homoiconic macro system.
-- **`litellm-proxy-gateway`** — Gateway proxy universal LiteLLM untuk 100+ LLM APIs, load balancing.
-- **`llama-index-advanced-rag`** — Pipeline RAG tingkat lanjut LlamaIndex.
-- **`local-ai-knowledge-rag-vault`** — RAG lokal offline pembaca dokumen pribadi Komandan tanpa internet dan 100% rahasia.
-- **`lockfree-concurrency-atomics`** — Struktur data lock-free, atomic CAS ring buffer, dan model memori acquire-release.
-- **`long-form-docx-writer`** — Skill untuk menghasilkan dokumen Word (.docx) laporan magang panjang, lengkap, dan akademis menggunakan python-docx. Mencakup arsitektur konten DNA Storytelling PNJ TCG706, pola pembuatan tabel presisi, paragraf justified, kop 3-kolom, dan eksport PDF via session bypass trick. Skill ini memastikan Claude menghasilkan konten PANJANG dan LENGKAP (tidak diringkas) untuk setiap LP yang diminta Komandan DAFFA.
-- **`lsass-memory-protection`** — Konfigurasi proteksi LSASS Windows, RunAsPPL, Credential Guard, dan audit token.
-- **`malware-analyst`** — Pengetahuan dan pedoman keamanan siber (Cybersecurity) tingkat lanjut.
-- **`markdown-documentation`** — Penulisan dokumentasi teknis Markdown, MkDocs, Docusaurus.
-- **`mcp-protocol-server-dev`** — Pembuatan server kustom Model Context Protocol (MCP) Python &.
-- **`mem0-personalized-ai-memory`** — Lapisan memori cerdas persisten lintas sesi Mem0.
-- **`memory-dump-forensics`** — Analisis dump RAM proses game untuk ekstraksi data kriptografi.
-- **`memory-forensics-volatility`** — Forensik memori RAM menggunakan Volatility 3, profil OS.
-- **`modular-level-design-kitbash`** — Perancangan level modular kitbash (lorong sci-fi, stasiun antariksa, arena tempur), grid snapping, trim sheets, dan collision generation.
-- **`motion-graphics-by-nalarka`** — Pembuat video explainer motion graphics yang durasinya menyesuaikan voiceover, maksimal 60 detik (MP4, H.264 + AAC, 30 fps), dari sebuah topik. Claude menulis naskah voiceover lebih dulu, lalu menawarkan dan menanyakan aset (suara voiceover, gambar pendukung, video referensi, musik latar), menyinkronkan semuanya, me-render MP4, dan memverifikasi durasi file hasil render. Gunakan skill ini setiap kali user ingin membuat video motion graphic, video explainer animasi, kinetic typography, video penjelasan singkat dari sebuah topik, atau menyebut "buatkan motion graphic tentang ...", "video penjelasan singkat", atau mengunggah file bernama "Referensi Motion Graphic", "gambar1/gambar2", "Suara Voiceover" untuk dijadikan video, meskipun user tidak menyebut nama skill ini. Seluruh komunikasi dengan user memakai Bahasa Indonesia.
-- **`network-anti-censorship`** — Konfigurasi jaringan anti-blokir ISP.
-- **`network-segmentation-audit`** — Audit segmentasi jaringan internal: pengujian isolasi VLAN.
-- **`networking-rollback-netcode`** — Arsitektur sinkronisasi game multiplayer kompetitif berbasis.
-- **`nginx-load-balancer-ha`** — Arsitektur load balancing multi-server dengan Nginx upstream.
-- **`nginx-web-reverse-proxy`** — Konfigurasi server web Nginx sebagai reverse proxy performa tinggi.
-- **`nim-metaprogramming`** — Bahasa Nim untuk metaprogramming, macro hygenic.
-- **`nlp-text-processing`** — Natural Language Processing (NLP) dengan spaCy/NLTK, tokenisasi, NER.
-- **`numpy-scientific-computing`** — Komputasi numerik NumPy, operasi array multidimensi, aljabar linear.
-- **`oauth2-jwt-authentication`** — Implementasi autentikasi OAuth 2.0, JWT token management.
-- **`ocaml-functional`** — Pemrograman fungsional OCaml, pattern matching, algebraic data types.
-- **`offset-litho-press-troubleshooting`** — Modul teknologi dan pemecahan masalah cetak offset litografi (Heidelberg Speedmaster SM 74 / GTO 52), kendali kesetimbangan tinta-air (ink-water balance), parameter air pembasah (fountain solution pH & konduktivitas), dan kalkulasi plano kertas untuk Praktikum Cetak Offset TRCDG PNJ.
-- **`open-interpreter-os-agent`** — Agen eksekusi sistem lokal Open Interpreter.
-- **`outlines-guided-generation`** — Generasi terstruktur FSM regex dan skema JSON bebas error berbasis Outlines.
-- **`packaging-lab-quality-testing`** — Standar operasional dan evaluasi laboratorium kendali mutu kemasan plastik: uji adhesi tinta ASTM D3359 Cross-Hatch Tape Test, tegangan permukaan Dyne pen ASTM D2578 (cup PP vs PET), viskositas tinta sablon Zahn/Ford Cup, dan ketahanan gesek Sutherland Rub Test ASTM D5264.
-- **`pandas-data-analysis`** — Manipulasi dan analisis data tabular Python Pandas.
-- **`pbr-texture-baking-mapping`** — Baking tekstur PBR industri (Normal map, AO, Curvature, Roughness, Metalness), UV unwrapping tanpa distorsi, texel density, dan texture packing.
-- **`pdf-export-win-session`** — Skill bypass Word COM session isolation di Windows. Saat AI background task tidak bisa mengakses sesi GUI pengguna (error RPC, hang), gunakan teknik 'cmd /c start' untuk spawn proses Python baru di sesi desktop interaktif, sehingga win32com Word COM dapat mengakses GUI tanpa hang.
-- **`pentesting-methodology`** — Metodologi penetration testing terstruktur.
-- **`photoshop-automation`** — Automasi Adobe Photoshop via ExtendScript/UXP, batch processing layer.
-- **`physics-jolt-engine`** — Integrasi physics engine Jolt C++, rigid body collision, dan character virtual.
-- **`podman-container-rootless`** — Container runtime tanpa root daemon menggunakan Podman.
-- **`powershell-offensive`** — Skrip PowerShell untuk audit keamanan ofensif, AMSI analysis.
-- **`ppic-scheduling-mrp-calculator`** — Modul perencanaan produksi grafika (PPIC), Master Production Schedule (MPS), Material Requirement Planning (MRP), kalkulasi Economic Order Quantity (EOQ), Safety Stock & Reorder Point (ROP), penjadwalan mesin (Gantt Chart), dan Line Balancing stasiun sablon kemasan silindris untuk praktikum PPIC TCG PNJ.
-- **`procedural-dungeon-world-generation`** — Pembangkitan level prosedural (PCG), pembagian ruang BSP tree, cellular automata untuk gua alami, Voronoi noise biomes, deterministic seed, dan tilemap autotiling.
-- **`process-hollowing-injection`** — Analisis mekanisme process hollowing, Early Bird APC, dan deteksi unmapping memori.
-- **`prolog-logic-programming`** — Pemrograman logika Prolog, unifikasi, backtracking.
-- **`protobuf-flatbuffers`** — Serialisasi data biner efisien Protocol Buffers & FlatBuffers.
-- **`qemu-kvm-emulation`** — Emulasi arsitektur multi-platform QEMU/KVM (ARM, MIPS, RISC-V).
-- **`quic-http3-transport`** — Protokol transport QUIC UDP, HTTP/3 0-RTT handshake, dan multiplexing stream.
-- **`ragatouille-colbert-rag`** — Implementasi RAG berkecepatan tinggi dengan RAGatouille ColBERT.
-- **`raycasting-25d-retro-fps-engine`** — Pembuatan engine game pseudo-3D 2.5D retro (gaya DOOM dan Wolfenstein 3D) berbasis algoritma DDA raycasting, perataan distorsi mata ikan (fisheye correction), tekstur dinding, dan sprite billboarding.
-- **`react-native-mobile`** — Pembuatan aplikasi mobile React Native dengan hot reload.
-- **`regex-pattern-matching`** — Penguasaan Regular Expression lintas bahasa.
-- **`reinforcement-learning`** — Pembelajaran penguatan (RL) dengan Gymnasium/Stable-Baselines3.
-- **`reranker-colbert-late-interaction`** — Sistem pencarian semantik late-interaction token-level ColBERTv2.
-- **`reverse-proxy-tunneling`** — Konfigurasi reverse tunnel.
-- **`reverse-shell-payload-gen`** — Penyusunan reverse shell multi-platform.
-- **`rpg-maker-modding`** — Modifikasi game RPG Maker (MV/MZ), plugin JavaScript.
-- **`save-game-auto-backup-cloud`** — Daemon pemantau save game real-time, auto-versioning ZIP, dan proteksi korupsi file.
-- **`scikit-learn-ml`** — Machine learning klasik Scikit-learn, preprocessing.
-- **`serious-sam-2-expert`** — Pengetahuan mendalam tentang struktur folder, engine, dan modding untuk game Serious Sam 2. Gunakan skill ini setiap kali USER meminta untuk menganalisis, memodifikasi, atau membedah Serious Sam 2.
-- **`simd-avx2-vectorization`** — Vektorisasi SIMD AVX2/SSE intrinsics C++ dan paralelisasi data komputasi intensif.
-- **`six-sigma-spc-analytics`** — Modul kalkulasi statistika kendali mutu industri grafika (SPC), analisis Pareto 80/20, peta kendali atribut p-chart/np-chart, kapabilitas proses Cp/Cpk, DPMO, dan plotting grafik resolusi tinggi untuk LP05-LP08 TCG706.
-- **`smali-dex-bytecode-patcher`** — Pengeditan instruksi bytecode Smali/DEX Android untuk modifikasi.
-- **`snmp-network-monitoring`** — Pemantauan jaringan SNMP v2c/v3, MIB browsing, trap receiver.
-- **`social-engineering-defense`** — Analisis dan pertahanan terhadap serangan social engineering.
-- **`solidity-defi-protocol`** — Pengembangan protokol DeFi Solidity, yield farming, AMM, flash loans.
-- **`speculative-decoding-draft`** — Spekulasi decoding akselerasi inferensi LLM 2x-3x via model draft dan Medusa.
-- **`spring-boot-java`** — Arsitektur microservices Java Spring Boot, dependency injection.
-- **`sqlite-database-forensics`** — Query dan ekstraksi data dari file database SQLite (*.db) lokal.
-- **`ssrf-exploitation-defense`** — Deteksi dan remediasi Server-Side Request Forgery (SSRF) terhadap.
-- **`suricata-ids-rule-engine`** — Engine deteksi intrusi jaringan Suricata IDS/IPS, ruleset signature, dan EVE JSON.
-- **`svelte-sveltekit`** — Framework web reaktif Svelte & SvelteKit, compile-time optimization.
-- **`system-file-purger-uninstaller`** — Protokol penghapusan file permanen, shredder data, uninstaller game/aplikasi tuntas, pembersihan sisa cache/registry, dan force-delete file terkunci untuk sistem Komandan DAFFA.
-- **`system-tuner-optimizer`** — Optimasi performa tingkat lanjut untuk Windows 11.
-- **`temporal-workflow-orchestration`** — Orkestrasi alur kerja terdistribusi Temporal.io, durable execution, dan saga pattern.
-- **`termux-linux-poweruser`** — Pemanfaatan maksimal Termux Android: kompilasi C/Python.
-- **`text-embeddings-inference-tei`** — Serving embedding teks ultra-cepat Hugging Face TEI dengan dynamic batching.
-- **`texture-upscaling-ai`** — Upscaling tekstur game menggunakan AI (ESRGAN, Real-ESRGAN).
-- **`tpm-oee-machine-maintenance`** — Modul rekayasa perawatan mesin grafika, Total Productive Maintenance (TPM 8 Pilar), Autonomous Maintenance (Jishu Hozen), kalkulasi Overall Equipment Effectiveness (OEE), MTBF, MTTR, dan jadwal preventif pelumasan untuk Praktikum Perawatan Mesin TRCDG PNJ.
-- **`trainer-maker-autohotkey`** — Pembuatan game trainer AutoHotkey, hotkey-driven memory editing.
-- **`triton-custom-gpu-kernels`** — Pemrograman kernel GPU OpenAI Triton, fused attention, dan optimasi memori SRAM.
-- **`unity-csharp-game-dev`** — Pengembangan game Unity C# dari nol, physics system.
-- **`unreal-blueprint-visual`** — Pemrograman visual Unreal Engine Blueprint, event graph.
-- **`unsloth-efficient-finetuning`** — Fine-tuning LLM ultra-cepat 5x lebih hemat VRAM dengan Unsloth.
-- **`v-lang-rapid-dev`** — Bahasa V untuk rapid development, compile instan.
-- **`vagrant-dev-environment`** — Provisi lingkungan development otomatis Vagrant.
-- **`vllm-high-throughput-inference`** — Engine inferensi LLM throughput ekstrem dengan PagedAttention.
-- **`vulkan-ray-tracing-vkray`** — Pipeline ray tracing Vulkan KHR, struktur akselerasi BLAS/TLAS, dan hit shaders.
-- **`vulnerability-disclosure-reporting`** — Penyusunan laporan audit keamanan berstandar CVSS v3.1: dokumentasi.
-- **`wasm-edge-runtime`** — Runtime WASM di edge computing (WasmEdge, Wasmer).
-- **`web-performance-core-vitals`** — Audit dan optimasi performa web (LCP, FID, CLS, TTFB), tree-shaking.
-- **`web-security-owasp-audit`** — Audit kerentanan aplikasi web berbasis OWASP Top 10.
-- **`webassembly-wasm`** — Kompilasi dan eksekusi modul WebAssembly (WASM) untuk performa native.
-- **`websocket-realtime-comm`** — Implementasi komunikasi real-time WebSocket.
-- **`whisperx-forced-alignment`** — Transkripsi suara akurasi tinggi dengan WhisperX.
-- **`windows-auto-cleaner-debloat`** — Pembersihan cache DirectX, file temp, dan debloat background Windows 11 otomatis.
-- **`windows-defender-config`** — Konfigurasi lanjutan Windows Defender, exclusion rules, ASR rules.
-- **`windows-registry-architect`** — Manipulasi dan optimalisasi hive Windows Registry.
-- **`windows-sandbox-isolation`** — Konfigurasi Windows Sandbox (.wsb) untuk eksekusi aman file.
-- **`windows-wmi-automation`** — Automasi sistem Windows via WMI/CIM queries.
-- **`wireguard-kernel-mesh`** — Jaringan mesh VPN WireGuard kernel, crypto-key routing, dan tunnel keepalive.
-- **`wireshark-packet-sniffer`** — Analisis protokol paket jaringan real-time, inspeksi payload TCP/UDP.
-- **`x64dbg-debugger`** — Debugging dinamis x64/x32 menggunakan x64dbg, breakpoint hardware.
-- **`xss-payload-bypass-filter`** — Konstruksi payload XSS berbasis konteks, audit filter WAF.
-- **`yara-rules-malware-detection`** — Penulisan YARA rules untuk identifikasi malware, scanning binary.
-- **`zfs-btrfs-filesystem`** — Administrasi filesystem modern ZFS/Btrfs, snapshot otomatis.
-- **`zig-systems-programming`** — Pemrograman sistem Zig, compile-time evaluation, interop C.
+```bash
+git clone https://github.com/zordanjimbak0-art/astra-skills-vault.git
+cd astra-skills-vault
+# Point your agent to the SKILL.md files
+```
+
+---
+
+## ⚙️ Configuration
+
+The activator uses `ASTRA_SKILLS_DIR` env var or defaults to `~/.agents/skills`.
+
+**Windows:**
+```cmd
+set ASTRA_SKILLS_DIR=C:\Users\YourName\.agents\skills
+python skill_activator.py --use "fastapi"
+```
+
+**Linux/Mac:**
+```bash
+export ASTRA_SKILLS_DIR=~/.agents/skills
+python skill_activator.py --use "fastapi"
+```
+
+**Requirements:** Python 3.9+. No external dependencies for core usage. Optionally `gh` CLI for private forks.
+
+---
+
+## 📂 Skill Tiers
+
+| Tier | Location | Count | Description |
+|------|----------|-------|-------------|
+| **Core** | `core/` | ~12 | Always-on permanent skills |
+| **On-Demand** | `on-demand/` | ~200+ | Fetched when needed, auto-unloaded |
+| **Archived** | `archived-unused/` | ~180+ | Inactive, restorable |
+
+---
+
+## 🗂️ Skills Catalog (On-Demand — New Additions)
+
+### Backend & APIs
+| Skill | Description |
+|-------|-------------|
+| `fastapi-rest-api` | FastAPI + Pydantic v2 + JWT + async SQLAlchemy |
+| `nextjs-fullstack` | Next.js 14 App Router + Prisma + NextAuth v5 |
+| `supabase-backend` | Supabase RLS + Auth + Realtime + Storage |
+| `graphql-api-server` | Strawberry (Python) + Apollo (JS) + DataLoader |
+
+### DevOps & Cloud
+| Skill | Description |
+|-------|-------------|
+| `docker-compose-devops` | Multi-service stacks, health checks, secrets |
+| `github-actions-cicd` | Matrix builds, Docker GHCR, SSH deploy |
+| `aws-cloud-architect` | CDK Python, Lambda, S3 boto3, IAM best practices |
+
+### Data & AI
+| Skill | Description |
+|-------|-------------|
+| `langchain-rag-pipeline` | LCEL, vector stores, conversational retrieval, agents |
+| `stable-diffusion-comfyui` | ComfyUI API, LoRA, SDXL workflow automation |
+| `postgresql-advanced-sql` | CTEs, window functions, JSONB, full-text search |
+| `redis-caching-patterns` | Cache-aside, pub/sub, rate limiting, streams, locks |
+
+### Mobile & Frontend
+| Skill | Description |
+|-------|-------------|
+| `flutter-dart-mobile` | Riverpod + go_router + Dio + Hive |
+| `typescript-advanced` | Generics, mapped types, conditional types, decorators |
+
+### Scraping & Automation
+| Skill | Description |
+|-------|-------------|
+| `python-web-scraping` | httpx async, Playwright, selectolax, anti-bot |
+| `selenium-browser-automation` | Playwright sync/async, Selenium, anti-detection |
+| `telegram-bot-python` | python-telegram-bot v20+, FSM, webhooks |
+
+### Systems & Security
+| Skill | Description |
+|-------|-------------|
+| `rust-systems-programming` | Ownership, lifetimes, traits, async Tokio |
+| `cybersecurity-ctf-solver` | pwntools, format string, RSA, SSTI, XOR |
+| `git-advanced-workflow` | Rebase, bisect, hooks, conventional commits |
+| `vim-neovim-mastery` | Motions, macros, lazy.nvim, LSP, Telescope |
+
+---
+
+## 🤖 Agent Integration Examples
+
+### With Gemini CLI (Antigravity)
+```
+# In your AGENTS.md or GEMINI.md, add the skill lifecycle:
+# 1. FETCH: python skill_activator.py --use "<topic>"
+# 2. EXECUTE: Follow the SKILL.md in %TEMP%/astra_github_skills/
+# 3. DONE: python skill_activator.py --done
+```
+
+### With Claude Code
+```bash
+# Add to .claude.json instructions
+python skill_activator.py --use "fastapi" && cat $TMPDIR/astra_github_skills/*/SKILL.md
+```
+
+### With any agent (read and inject)
+```python
+import subprocess, os, glob
+
+def use_skill(topic: str) -> str:
+    subprocess.run(["python", "skill_activator.py", "--use", topic], check=True)
+    files = glob.glob(os.path.join(os.environ.get("TEMP", "/tmp"), "astra_github_skills", "*", "SKILL.md"))
+    return open(files[0]).read() if files else ""
+```
+
+---
+
+## 📁 Repository Structure
+
+```
+astra-skills-vault/
+├── skill_activator.py          # Universal cross-platform skill manager
+├── catalog.json                # Full skill index (396 skills)
+├── README.md                   # This file
+├── core/                       # Always-active core skills
+│   ├── python-dev/SKILL.md
+│   ├── linux-bash/SKILL.md
+│   └── ...
+├── on-demand/                  # Loaded on request
+│   ├── fastapi-rest-api/SKILL.md
+│   ├── docker-compose-devops/SKILL.md
+│   └── ...
+└── archived-unused/            # Inactive skills
+    └── ...
+```
+
+---
+
+## 🤝 Contributing
+
+Pull requests welcome! To add a new skill:
+
+1. Fork this repo
+2. Create `on-demand/<your-skill-name>/SKILL.md`
+3. Follow the SKILL.md format (YAML frontmatter + markdown body)
+4. Update `catalog.json`
+5. Submit PR
+
+**SKILL.md Format:**
+```yaml
+---
+name: your-skill-name
+description: One-line description
+tags: [tag1, tag2, tag3]
+tier: on-demand
+version: 1.0.0
+---
+
+# Your Skill Title
+
+## Section 1
+...content with code examples...
+```
+
+---
+
+## 📄 License
+
+MIT License — Free to use, modify, and distribute.
+
+---
+
+> **396 skills and growing.** Star ⭐ the repo if you find it useful!
