@@ -23,7 +23,10 @@ Skill ini membekali agen dengan keahlian mendalam untuk memodifikasi, membuat ch
 3. **Apple Plist / XML (Contoh: KR Vengeance):**
    - Parse menggunakan pustaka plistlib bawaan Python untuk membaca dan menulis ulang data tanpa merusak format dictionary.
 
-## 3. Integrasi DAFFA MASTER CENTER
+## 3. Native Rust Trainer & DLL Injection (`D:\Rust`)
+- Untuk trainer eksternal berkecepatan tinggi atau internal hook (`cdylib` `.dll`), gunakan `cargo` (`x86_64-pc-windows-gnu`) dengan crate `windows-sys` (`OpenProcess`, `ReadProcessMemory`, `WriteProcessMemory`, `VirtualProtectEx`) dan AOB signature scanner native.
+
+## 4. Integrasi DAFFA MASTER CENTER
 Setiap tool cheat baru harus:
 - Memiliki wrapper `.bat` di `D:\Game\DAFFA_PROJECTS\` dan di folder gamenya.
 - Terdaftar di database `GAMES_DB` di dalam `D:\Game\DAFFA_SYSTEM\Daffa_Master_GUI.py`.

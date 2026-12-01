@@ -1,11 +1,11 @@
 {
   "repo": "zordanjimbak0-art/astra-skills-vault",
-  "updated_at": "2026-11-29T17:41:37+07:00",
+  "updated_at": "2026-12-02T00:31:39+07:00",
   "counts": {
     "core": 12,
-    "on-demand": 238,
+    "on-demand": 242,
     "archived-unused": 156,
-    "total": 406
+    "total": 410
   },
   "skills": [
     {
@@ -61,7 +61,7 @@
       "tier": "core",
       "path": "core/game-modder-trainer/SKILL.md",
       "description": "Pembuatan mod menu, trainer game, dekode save biner, dan injeksi hook kompatibel keyboard 60%.",
-      "bytes": 1981,
+      "bytes": 2273,
       "has_extras": false
     },
     {
@@ -1744,21 +1744,88 @@
       "has_extras": false
     },
     {
+      "name": "rust-cloud-s3-stream-uploader",
+      "tier": "on-demand",
+      "path": "on-demand/rust-cloud-s3-stream-uploader/SKILL.md",
+      "description": "Arsitektur streaming uploader S3/Archive.org skala puluhan GB dengan Body::sized, Smart Adaptive ZIP, dan HUD telemetri lokal.",
+      "bytes": 1503,
+      "has_extras": false,
+      "tags": [
+        "rust",
+        "s3",
+        "archive-org",
+        "streaming",
+        "zip",
+        "cloud",
+        "uploader"
+      ]
+    },
+    {
+      "name": "rust-offensive-security-cli",
+      "tier": "on-demand",
+      "path": "on-demand/rust-offensive-security-cli/SKILL.md",
+      "description": "Pembangunan security scanner async kecepatan tinggi, fuzzer HTTP, audit JWT/hash paralel, dan CLI pentest otorisasi penuh.",
+      "bytes": 1729,
+      "has_extras": false,
+      "tags": [
+        "rust",
+        "security",
+        "pentest",
+        "scanner",
+        "tokio",
+        "fuzzer",
+        "cli"
+      ]
+    },
+    {
+      "name": "rust-python-pyo3-accelerator",
+      "tier": "on-demand",
+      "path": "on-demand/rust-python-pyo3-accelerator/SKILL.md",
+      "description": "Akselerasi skrip Python 50x-100x bebas GIL menggunakan ekstensi native Rust (PyO3/maturin atau ctypes cdylib DLL).",
+      "bytes": 1352,
+      "has_extras": false,
+      "tags": [
+        "rust",
+        "python",
+        "pyo3",
+        "ffi",
+        "ctypes",
+        "performance",
+        "dll"
+      ]
+    },
+    {
       "name": "rust-systems-programming",
       "tier": "on-demand",
       "path": "on-demand/rust-systems-programming/SKILL.md",
-      "description": "Rust ownership, lifetimes, traits, async Tokio, error handling, reqwest HTTP",
-      "bytes": 2796,
+      "description": "Rust toolchain Windows GNU (D:\\Rust + MinGW64), ownership, Rayon multi-threading, Tokio async, dan profil LTO release.",
+      "bytes": 1657,
       "has_extras": false,
       "tags": [
         "rust",
         "systems",
-        "ownership",
-        "async",
+        "cargo",
         "tokio",
-        "traits",
-        "error-handling",
-        "cargo"
+        "rayon",
+        "mingw64",
+        "lto"
+      ]
+    },
+    {
+      "name": "rust-windows-game-hacking-dll",
+      "tier": "on-demand",
+      "path": "on-demand/rust-windows-game-hacking-dll/SKILL.md",
+      "description": "Pembuatan trainer eksternal Win32 (RPM/WPM), AOB signature scanner native, dan internal DLL injection (cdylib) ramah keyboard 60%.",
+      "bytes": 2236,
+      "has_extras": false,
+      "tags": [
+        "rust",
+        "game-hacking",
+        "trainer",
+        "dll-injection",
+        "windows-sys",
+        "aob",
+        "memory"
       ]
     },
     {

@@ -1,11 +1,11 @@
 # ASTRA Skills Vault
 
-> **406 production-ready AI agent skills** — open source, cross-platform, organized in 3 token-efficient tiers.
+> **410 production-ready AI agent skills** — open source, cross-platform, organized in 3 token-efficient tiers.
 
 A curated library of practical skills for AI coding agents (Antigravity / Gemini, Claude Code, Cursor, Copilot, OpenCode, Ollama). Each skill is a self-contained `SKILL.md` file with workflows, patterns, and production-ready code snippets.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-406-blue)](catalog.json)
+[![Skills](https://img.shields.io/badge/Skills-410-blue)](catalog.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 ---
@@ -77,7 +77,7 @@ python skill_activator.py --use "fastapi"
 | Tier | Location | Count | Description |
 |------|----------|-------|-------------|
 | **Core** | `core/` | 12 | Always-on essential workflows |
-| **On-Demand** | `on-demand/` | 238 | Fetched when needed, auto-cleaned on `--done` |
+| **On-Demand** | `on-demand/` | 242 | Fetched when needed, auto-cleaned on `--done` |
 | **Archived** | `archived-unused/` | 156 | Legacy/niche templates preserved in vault |
 | **Total** | | **406** | Indexed in `catalog.json` |
 

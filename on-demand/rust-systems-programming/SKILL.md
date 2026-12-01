@@ -1,107 +1,46 @@
 ---
 name: rust-systems-programming
-description: Rust ownership, lifetimes, traits, async Tokio, error handling, reqwest HTTP
-tags: [rust, systems, ownership, async, tokio, traits, error-handling, cargo]
+description: Rust toolchain Windows GNU (D:\Rust + MinGW64), ownership, Rayon multi-threading, Tokio async, dan profil LTO release.
+tags: [rust, systems, cargo, tokio, rayon, mingw64, lto]
 tier: on-demand
-version: 1.0.0
+version: 2.0.0
 ---
 
-# Rust Systems Programming
+# Rust Systems Programming (ASTRA Windows GNU Edition)
 
-## Ownership
-```rust
-let s1 = String::from("hello");
-let s2 = s1;             // s1 moved -- no longer valid
-let s3 = s2.clone();     // deep copy
-let len = calc_len(&s2); // borrow (read-only)
+## 1. Environment & Zero-C-Drive Bloat Setup
+- `RUSTUP_HOME` = `D:\Rust\.rustup`
+- `CARGO_HOME`  = `D:\Rust\.cargo`
+- Target Host  = `x86_64-pc-windows-gnu` (Linker: `C:\msys64\mingw64\bin\gcc.exe`, tanpa 6 GB Visual Studio Build Tools).
+- Saklar ON/OFF = `python D:\Game\DAFFA_PROJECTS\astra_rust_switch.py --on` / `--off`.
 
-fn calc_len(s: &String) -> usize { s.len() }
+## 2. Optimized Release Profile (`Cargo.toml`)
+```toml
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
 ```
 
-## Traits
+## 3. Multi-Core Parallelism (Ryzen 5 5600 - 12 Threads via `rayon`)
 ```rust
-trait Drawable {
-    fn draw(&self);
-    fn area(&self) -> f64;
-}
+use rayon::prelude::*;
 
-struct Circle { radius: f64 }
-impl Drawable for Circle {
-    fn draw(&self) { println!("Circle r={}", self.radius); }
-    fn area(&self) -> f64 { std::f64::consts::PI * self.radius.powi(2) }
-}
-
-fn print_shapes(shapes: &[Box<dyn Drawable>]) {
-    for s in shapes { s.draw(); }
+fn hash_chunks(chunks: &[Vec<u8>]) -> Vec<u32> {
+    chunks.par_iter().map(|c| crc32fast::hash(c)).collect()
 }
 ```
 
-## Error Handling
-```rust
-use thiserror::Error;
-
-#[derive(Error, Debug)]
-enum AppError {
-    #[error("Parse: {0}")] Parse(#[from] std::num::ParseIntError),
-    #[error("IO: {0}")] Io(#[from] std::io::Error),
-    #[error("Not found: {0}")] NotFound(String),
-}
-
-fn parse(input: &str) -> Result<u32, AppError> {
-    let v: u32 = input.trim().parse()?;
-    if v == 0 { Err(AppError::NotFound("zero".into())) } else { Ok(v) }
-}
-```
-
-## Async Tokio
-```rust
-use tokio::net::TcpListener;
-use tokio::io::{AsyncReadExt, AsyncWriteExt};
-
-#[tokio::main]
-async fn main() -> anyhow::Result<()> {
-    let listener = TcpListener::bind("0.0.0.0:8080").await?;
-    loop {
-        let (mut socket, _) = listener.accept().await?;
-        tokio::spawn(async move {
-            let mut buf = vec![0u8; 1024];
-            if let Ok(n) = socket.read(&mut buf).await {
-                let _ = socket.write_all(&buf[..n]).await;
-            }
-        });
-    }
-}
-```
-
-## reqwest HTTP
-```rust
-use reqwest::Client;
-use serde::Deserialize;
-#[derive(Deserialize)] struct User { id: u32, name: String }
-
-#[tokio::main]
-async fn main() -> anyhow::Result<()> {
-    let users: Vec<User> = Client::new()
-        .get("https://jsonplaceholder.typicode.com/users")
-        .send().await?.json().await?;
-    for u in &users { println!("{}: {}", u.id, u.name); }
-    Ok(())
-}
-```
-
-## Cargo.toml
+## 4. Pure-Rust TLS HTTP Client (`reqwest` + `rustls-tls`)
+Hindari OpenSSL C-header error di Windows GNU dengan `default-features = false` dan `rustls-tls`:
 ```toml
 [dependencies]
-tokio = { version = "1", features = ["full"] }
-reqwest = { version = "0.12", features = ["json"] }
-serde = { version = "1", features = ["derive"] }
-serde_json = "1"
-anyhow = "1"
-thiserror = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "blocking"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
 ```
 
-## Tips
-- anyhow for apps (easy), thiserror for libraries (typed)
-- cargo clippy for linting, cargo flamegraph for profiling
-- Arc<Mutex<T>> for shared mutable state across threads
-- Prefer Arc<RwLock<T>> when reads outnumber writes
+## 5. Thread-Safe State (`Arc<Mutex<T>>`) & High-Speed Buffered I/O
+- Selalu bungkus `File` besar dengan `BufReader::with_capacity(4 * 1024 * 1024, f)` dan `BufWriter::with_capacity(8 * 1024 * 1024, out)`.
+- Gunakan `Arc<Mutex<State>>` untuk berbagi telemetri antar thread worker dan local HTTP server.
